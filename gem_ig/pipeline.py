@@ -14,7 +14,7 @@ from gem_ig.content import (
     reel_template,
 )
 from gem_ig.paths import ROOT, SECRET_NAMES
-from gem_ig.render import render_slides
+from gem_ig.render import render_slides, render_story, visual_theme
 from gem_ig.store import load_json, save_json
 from gem_ig.video import compose_recording, find_recording, reel_from_frames
 
@@ -59,17 +59,18 @@ def render_package(
     fmt: str,
     template: str | None,
     folder: Path,
+    theme: str,
 ) -> dict:
     caption = build_caption(topic, brand)
     folder.mkdir(parents=True, exist_ok=True)
     _write_caption(folder / "caption.txt", caption)
     frame_seconds = float(settings.get("reel_frame_seconds", 4.3))
     if fmt == "carousel":
-        files = render_slides(topic, brand, folder / "build", "square", 1080, 1080, True)
-        return {"format": fmt, "files": [str(path) for path in files], "caption": str(folder / "caption.txt")}
+        files = render_slides(topic, brand, folder / "build", "square", theme, 1080, 1080, True)
+        return {"format": fmt, "theme": theme, "files": [str(path) for path in files], "caption": str(folder / "caption.txt")}
     if fmt == "image":
-        files = render_slides(topic, brand, folder / "build", "image", 1080, 1350, True)
-        return {"format": fmt, "files": [str(path) for path in files], "caption": str(folder / "caption.txt")}
+        files = render_slides(topic, brand, folder / "build", "image", theme, 1080, 1350, True)
+        return {"format": fmt, "theme": theme, "files": [str(path) for path in files], "caption": str(folder / "caption.txt")}
     chosen = template or "kinetic"
     if chosen == "screen":
         recording = find_recording(root)
@@ -79,6 +80,7 @@ def render_package(
             checked = compose_recording(recording, captions, video, root, frame_seconds)
             return {
                 "format": "reel",
+                "theme": theme,
                 "template": "screen",
                 "recording": str(recording),
                 "files": [str(video)],
@@ -90,6 +92,7 @@ def render_package(
         brand,
         folder / "build",
         "screen" if chosen == "screen" else "kinetic",
+        theme,
         1080,
         1920,
         False,
@@ -98,6 +101,7 @@ def render_package(
     checked = reel_from_frames(frames, video, root, frame_seconds)
     return {
         "format": "reel",
+        "theme": theme,
         "template": chosen,
         "files": [str(video)],
         "frames": [str(path) for path in frames],
@@ -112,16 +116,16 @@ def demo(root: Path = ROOT) -> dict:
     out = root / "output" / "demo"
     packages = {
         "carousel": render_package(
-            root, by_id[DEMO_TOPICS["carousel"]], brand, settings, "carousel", None, out / "carousel"
+            root, by_id[DEMO_TOPICS["carousel"]], brand, settings, "carousel", None, out / "carousel", "atelier"
         ),
         "kinetic": render_package(
-            root, by_id[DEMO_TOPICS["kinetic"]], brand, settings, "reel", "kinetic", out / "reels" / "kinetic"
+            root, by_id[DEMO_TOPICS["kinetic"]], brand, settings, "reel", "kinetic", out / "reels" / "kinetic", "midnight"
         ),
         "screen": render_package(
-            root, by_id[DEMO_TOPICS["screen"]], brand, settings, "reel", "screen", out / "reels" / "screen-guide"
+            root, by_id[DEMO_TOPICS["screen"]], brand, settings, "reel", "screen", out / "reels" / "screen-guide", "split"
         ),
         "image": render_package(
-            root, by_id[DEMO_TOPICS["image"]], brand, settings, "image", None, out / "image"
+            root, by_id[DEMO_TOPICS["image"]], brand, settings, "image", None, out / "image", "ticket"
         ),
     }
     manifest = {
@@ -168,7 +172,8 @@ def dry_run(root: Path, day: date | None) -> dict:
         save_json(folder / "result.json", result)
         return result
     template = reel_template(history) if fmt == "reel" else None
-    rendered = render_package(root, topic, brand, settings, fmt, template, folder)
+    theme = visual_theme(today)
+    rendered = render_package(root, topic, brand, settings, fmt, template, folder, theme)
     result = {
         "mode": "dry-run",
         "date": today.isoformat(),
@@ -217,6 +222,92 @@ def _record_stop(root: Path, day: date, reason: str, extra: dict | None = None) 
     return {"date": day.isoformat(), "status": "stopped", "reason": reason}
 
 
+def _ensure_story(root, ledger, client, slot, day, topic, brand, settings, fmt, template) -> str:
+    from gem_ig.publish import PublishError, quota_state
+
+    if slot.get("story_media_id"):
+        return str(slot["story_media_id"])
+    if quota_state(client.publishing_limit()) != "ok":
+        raise PublishError("Story için yayın hakkı uygun değil.")
+    theme = slot.get("theme") or visual_theme(day)
+    folder = root / "output" / "live" / day.isoformat()
+    container_id = slot.get("story_container_id")
+    if container_id:
+        remote = (client.container_status(container_id) or "").upper()
+        if remote == "IN_PROGRESS":
+            remote = client.wait_until_ready(container_id)
+        if remote == "PUBLISHED":
+            slot["story_media_id"] = container_id
+            slot["story_status"] = "published"
+            _save_ledger(root, ledger)
+            return str(container_id)
+        if remote == "FINISHED":
+            media_id = client.publish_container(container_id)
+            slot["story_media_id"] = media_id
+            slot["story_status"] = "published"
+            slot.pop("story_detail", None)
+            _save_ledger(root, ledger)
+            return media_id
+        if remote in {"ERROR", "EXPIRED"} and not slot.get("story_retried"):
+            slot["story_retried"] = True
+            slot.pop("story_container_id", None)
+            _save_ledger(root, ledger)
+            container_id = None
+        elif remote != "FINISHED":
+            raise PublishError(f"Story durumu belirsiz: {remote or 'bilinmiyor'}. Yeni story açılmadı.")
+    if fmt == "reel":
+        video = folder / "reel.mp4"
+        if not video.exists():
+            rendered = render_package(root, topic, brand, settings, fmt, template, folder, theme)
+            video = Path(rendered["files"][0])
+        container_id = client.create_story_video_session()
+        slot.update({"story_container_id": container_id, "story_status": "uploading"})
+        _save_ledger(root, ledger)
+        client.upload_reel_bytes(container_id, video)
+    else:
+        image = render_story(topic, brand, folder / "story", theme)
+        public_url = client.upload_unpublished_photo(image)
+        container_id = client.create_story_image(public_url)
+        slot.update({"story_container_id": container_id, "story_status": "container_ready"})
+        _save_ledger(root, ledger)
+    ready = client.wait_until_ready(container_id)
+    slot["story_remote_status"] = ready
+    _save_ledger(root, ledger)
+    if ready == "PUBLISHED":
+        slot["story_media_id"] = container_id
+        slot["story_status"] = "published"
+        _save_ledger(root, ledger)
+        return str(container_id)
+    if ready != "FINISHED":
+        raise PublishError(f"Story hazır değil: {ready}. Yeni story açılmadı.")
+    media_id = client.publish_container(container_id)
+    slot["story_media_id"] = media_id
+    slot["story_status"] = "published"
+    slot.pop("story_detail", None)
+    _save_ledger(root, ledger)
+    return media_id
+
+
+def _attach_story(root, ledger, client, slot, day, topic, brand, settings, fmt, template, result) -> dict:
+    from gem_ig.publish import PublishError, story_pending
+
+    if slot.get("story_media_id"):
+        result["story_media_id"] = slot["story_media_id"]
+        return result
+    if topic is None or not story_pending(slot):
+        return result
+    try:
+        result["story_media_id"] = _ensure_story(
+            root, ledger, client, slot, day, topic, brand, settings, fmt, template
+        )
+    except PublishError as error:
+        slot["story_status"] = "failed"
+        slot["story_detail"] = str(error)[:700]
+        _save_ledger(root, ledger)
+        result["story_status"] = "failed"
+    return result
+
+
 def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
     load_env(root)
     brand, schedule, settings, topics = load_bundle(root)
@@ -248,7 +339,19 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
     ledger = _ledger(root)
     slot = ledger.setdefault("slots", {}).setdefault(today.isoformat(), {})
     if slot.get("status") == "published":
-        return {"date": today.isoformat(), "status": "already_published", "media_id": slot.get("media_id")}
+        posted = {
+            "date": today.isoformat(),
+            "status": "already_published",
+            "media_id": slot.get("media_id"),
+            "topic_id": slot.get("topic_id"),
+        }
+        if slot.get("story_media_id"):
+            posted["story_media_id"] = slot["story_media_id"]
+            return posted
+        known = next((item for item in topics if item["id"] == slot.get("topic_id")), None)
+        return _attach_story(
+            root, ledger, client, slot, today, known, brand, settings, fmt, slot.get("template"), posted
+        )
 
     remote = None
     if slot.get("container_id"):
@@ -260,7 +363,25 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
     if action == "stop_published":
         slot["status"] = "published"
         _save_ledger(root, ledger)
-        return {"date": today.isoformat(), "status": "already_published"}
+        known = next((item for item in topics if item["id"] == slot.get("topic_id")), None)
+        return _attach_story(
+            root,
+            ledger,
+            client,
+            slot,
+            today,
+            known,
+            brand,
+            settings,
+            fmt,
+            slot.get("template"),
+            {
+                "date": today.isoformat(),
+                "status": "already_published",
+                "media_id": slot.get("media_id"),
+                "topic_id": slot.get("topic_id"),
+            },
+        )
     if action == "stop_wait":
         return _record_stop(root, today, "container_processing", {"container_id": slot.get("container_id")})
     if action == "stop_uncertain":
@@ -302,7 +423,19 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
             slot.update({"status": "published", "topic_id": topic["id"], "reason": "found_on_account"})
             _save_ledger(root, ledger)
             _remember(root, today, topic, fmt, slot.get("template"), slot.get("media_id"))
-            return {"date": today.isoformat(), "status": "already_published", "topic_id": topic["id"]}
+            return _attach_story(
+                root,
+                ledger,
+                client,
+                slot,
+                today,
+                topic,
+                brand,
+                settings,
+                fmt,
+                slot.get("template"),
+                {"date": today.isoformat(), "status": "already_published", "topic_id": topic["id"]},
+            )
     if topic is None:
         return _record_stop(root, today, "status_uncertain", {"detail": "Konu kaydı bulunamadı."})
 
@@ -316,7 +449,19 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
                 slot["status"] = "published"
                 _save_ledger(root, ledger)
                 _remember(root, today, topic, fmt, slot.get("template"), slot.get("media_id"))
-                return {"date": today.isoformat(), "status": "already_published", "topic_id": topic["id"]}
+                return _attach_story(
+                    root,
+                    ledger,
+                    client,
+                    slot,
+                    today,
+                    topic,
+                    brand,
+                    settings,
+                    fmt,
+                    slot.get("template"),
+                    {"date": today.isoformat(), "status": "already_published", "topic_id": topic["id"]},
+                )
             if ready != "FINISHED":
                 return _record_stop(
                     root,
@@ -337,11 +482,24 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
         slot.update({"status": "published", "media_id": media_id})
         _save_ledger(root, ledger)
         _remember(root, today, topic, fmt, slot.get("template"), media_id)
-        return {"date": today.isoformat(), "status": "published", "media_id": media_id, "topic_id": topic["id"]}
+        return _attach_story(
+            root,
+            ledger,
+            client,
+            slot,
+            today,
+            topic,
+            brand,
+            settings,
+            fmt,
+            slot.get("template"),
+            {"date": today.isoformat(), "status": "published", "media_id": media_id, "topic_id": topic["id"]},
+        )
 
     template = slot.get("template") or (reel_template(history) if fmt == "reel" else None)
     folder = root / "output" / "live" / today.isoformat()
-    rendered = render_package(root, topic, brand, settings, fmt, template, folder)
+    theme = visual_theme(today)
+    rendered = render_package(root, topic, brand, settings, fmt, template, folder, theme)
     caption = (folder / "caption.txt").read_text(encoding="utf-8").strip()
     slot.update(
         {
@@ -350,6 +508,7 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
             "pillar": topic["pillar"],
             "format": fmt,
             "template": template,
+            "theme": theme,
             "status": "rendered",
             "updated_at": datetime.now(ZoneInfo("UTC")).isoformat(),
         }
@@ -389,7 +548,19 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
             slot["status"] = "published"
             _save_ledger(root, ledger)
             _remember(root, today, topic, fmt, template, slot.get("media_id"))
-            return {"date": today.isoformat(), "status": "already_published", "topic_id": topic["id"]}
+            return _attach_story(
+                root,
+                ledger,
+                client,
+                slot,
+                today,
+                topic,
+                brand,
+                settings,
+                fmt,
+                template,
+                {"date": today.isoformat(), "status": "already_published", "topic_id": topic["id"]},
+            )
         if ready != "FINISHED":
             raise PublishError(f"Yayın durumu hazır değil: {ready}. Yeni gönderi açılmadı.")
         media_id = client.publish_container(container_id)
@@ -406,7 +577,19 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
     slot.update({"status": "published", "media_id": media_id})
     _save_ledger(root, ledger)
     _remember(root, today, topic, fmt, template, media_id)
-    return {"date": today.isoformat(), "status": "published", "media_id": media_id, "topic_id": topic["id"]}
+    return _attach_story(
+        root,
+        ledger,
+        client,
+        slot,
+        today,
+        topic,
+        brand,
+        settings,
+        fmt,
+        template,
+        {"date": today.isoformat(), "status": "published", "media_id": media_id, "topic_id": topic["id"]},
+    )
 
 
 def doctor(root: Path = ROOT) -> dict:

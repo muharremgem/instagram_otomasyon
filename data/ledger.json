@@ -18,7 +18,11 @@
         "17967084462239242"
       ],
       "remote_status": "FINISHED",
-      "media_id": "18380674729243056"
+      "media_id": "18380674729243056",
+      "story_container_id": "17967088920239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18019993919970239"
     }
   }
 }

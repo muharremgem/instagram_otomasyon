@@ -3,6 +3,7 @@ import unittest
 from datetime import date, timedelta
 from pathlib import Path
 
+from gem_ig.render import THEMES, visual_theme
 from gem_ig.content import (
     choose_topic,
     format_for,
@@ -12,7 +13,7 @@ from gem_ig.content import (
     suggested_cron,
 )
 from gem_ig.paths import ROOT
-from gem_ig.publish import already_posted, next_action, quota_state
+from gem_ig.publish import already_posted, next_action, quota_state, story_pending
 from gem_ig.store import load_json
 
 
@@ -21,6 +22,18 @@ class PlannerTests(unittest.TestCase):
         self.topics = load_topics(ROOT / "content" / "topics.json")
         self.schedule = load_json(ROOT / "config" / "schedule.json", {})
         self.pillars = self.schedule["pillars"]
+
+    def test_story_follows_the_feed_post(self):
+        self.assertFalse(story_pending({}))
+        self.assertFalse(story_pending({"status": "rendered"}))
+        self.assertTrue(story_pending({"status": "published"}))
+        self.assertFalse(story_pending({"status": "published", "story_media_id": "1"}))
+
+    def test_visual_themes_cover_four_days(self):
+        start = date(2026, 11, 27)
+        seen = [visual_theme(start + timedelta(days=offset)) for offset in range(4)]
+        self.assertEqual(set(seen), set(THEMES))
+        self.assertEqual(visual_theme(start), seen[0])
 
     def test_week_has_three_reels_three_carousels_one_image(self):
         counts = {}

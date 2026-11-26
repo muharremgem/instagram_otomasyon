@@ -2,9 +2,12 @@ import re
 import shutil
 import struct
 import subprocess
+from datetime import date
 from pathlib import Path
 
 from gem_ig.paths import PILLAR_LABELS, ROOT
+
+THEMES = ("atelier", "midnight", "split", "ticket")
 
 HEX_COLOR = re.compile(r"^#[0-9a-fA-F]{6}$")
 
@@ -42,6 +45,10 @@ def png_size(path: Path) -> tuple[int, int]:
     return struct.unpack(">II", header[16:24])
 
 
+def visual_theme(day: date) -> str:
+    return THEMES[day.toordinal() % len(THEMES)]
+
+
 def color(brand: dict, name: str, fallback: str) -> str:
     value = (brand.get("colors") or {}).get(name, fallback)
     return value if HEX_COLOR.match(value or "") else fallback
@@ -65,18 +72,17 @@ def stage_assets(build: Path) -> None:
     shutil.copy(ROOT / "assets" / "brand" / "logo.png", build / "logo.png")
 
 
-def stylesheet(brand: dict, width: int, height: int, template: str) -> str:
-    ink = color(brand, "ink", "#1a1b1e")
+def stylesheet(brand: dict, width: int, height: int) -> str:
     orange = color(brand, "orange", "#ff3900")
-    amber = color(brand, "amber", "#ff7100")
     navy = color(brand, "navy", "#2a284f")
+    ink = color(brand, "ink", "#1a1b1e")
     blue = color(brand, "blue", "#2966be")
     paper = color(brand, "paper", "#fef4f0")
-    muted = color(brand, "muted", "#d9d3ce")
     white = color(brand, "white", "#ffffff")
     display = brand.get("fonts", {}).get("display", "Livvic")
     body = brand.get("fonts", {}).get("body", "Nunito Sans")
-    pad_bottom = 300 if height > width else 72
+    title = 60 if height >= 1600 else (56 if height > width else 52)
+    reel_pad = 210 if height >= 1600 else 0
     return f"""
 @font-face {{
   font-family: "Nunito Sans";
@@ -106,38 +112,30 @@ html, body {{
   height: {height}px;
   overflow: hidden;
   background: {ink};
-  color: {paper};
-  font-family: "{body}", "Segoe UI", sans-serif;
-  -webkit-font-smoothing: antialiased;
 }}
 .frame {{
   width: {width}px;
   height: {height}px;
   position: relative;
-  padding: {86 if height > width else 68}px 78px {pad_bottom}px;
   display: flex;
   flex-direction: column;
-  background:
-    radial-gradient(circle at 88% 8%, rgba(255,57,0,0.42), transparent 36%),
-    radial-gradient(circle at 0% 100%, rgba(41,102,190,0.38), transparent 42%),
-    {ink};
+  overflow: hidden;
+  font-family: "{body}", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
 }}
-.frame.screen {{
-  background:
-    linear-gradient(180deg, {navy} 0%, {ink} 42%),
-    {ink};
-}}
-.top {{
+.slab {{
   display: flex;
   align-items: center;
-  gap: 18px;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 64px 72px 0;
 }}
+.top {{ display: flex; align-items: center; gap: 16px; min-width: 0; }}
 .mark {{
-  width: 84px;
-  height: 84px;
-  border-radius: 22px;
+  width: 78px;
+  height: 78px;
+  border-radius: 20px;
   overflow: hidden;
-  border: 2px solid {orange};
   flex: 0 0 auto;
   background: #000;
 }}
@@ -145,124 +143,247 @@ html, body {{
 .brand {{
   font-family: "{display}", sans-serif;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  font-size: 28px;
-  color: {white};
-}}
-.sub {{ color: {muted}; font-size: 20px; margin-top: 2px; }}
-.kicker {{
-  margin-top: 42px;
-  color: {amber};
-  font-weight: 800;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   font-size: 22px;
+}}
+.sub {{ font-size: 18px; margin-top: 4px; }}
+.num {{
+  font-family: "{display}", sans-serif;
+  font-weight: 700;
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+}}
+.pillar {{ display: none; }}
+.copyblock {{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 36px 72px 56px;
+}}
+.kicker {{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 18px;
+}}
+.dash {{
+  width: 28px;
+  height: 4px;
+  border-radius: 99px;
+  background: {orange};
+  display: inline-block;
 }}
 h1 {{
   margin: 18px 0 0;
   font-family: "{display}", sans-serif;
   font-weight: 700;
-  font-size: {64 if height > width else 58}px;
+  font-size: {title}px;
   line-height: 1.05;
-  letter-spacing: -0.03em;
-  color: {white};
+  letter-spacing: -0.035em;
   max-width: 920px;
 }}
-.rule {{
-  width: 120px;
-  height: 8px;
-  border-radius: 99px;
-  background: {orange};
-  margin-top: 28px;
-}}
-.idea {{
-  margin-top: 28px;
+.copy {{
+  margin: 26px 0 0;
   font-size: 30px;
-  line-height: 1.35;
-  color: {paper};
-  max-width: 900px;
-}}
-.num {{
-  font-family: "{display}", sans-serif;
-  font-weight: 700;
-  font-size: 92px;
-  color: {orange};
-  line-height: 0.9;
-  margin-top: 36px;
-}}
-.body {{
-  margin-top: 18px;
-  font-size: 32px;
   line-height: 1.4;
-  color: {paper};
-  max-width: 900px;
+  max-width: 860px;
 }}
 .foot {{
-  position: absolute;
-  left: 78px;
-  right: 78px;
-  bottom: {210 if height > width else 48}px;
+  margin-top: auto;
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
   gap: 24px;
-  color: {muted};
-  font-size: 22px;
+  padding-top: 28px;
+  font-size: 20px;
 }}
-.foot strong {{ color: {white}; font-family: "{display}", sans-serif; font-size: 26px; }}
-.progress {{
-  position: absolute;
-  left: 0;
-  top: 0;
-  height: 10px;
-  background: {orange};
+.foot strong {{
+  font-family: "{display}", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
 }}
 .window {{
-  margin-top: 36px;
-  background: {paper};
+  margin-top: 8px;
+  background: {white};
   color: {ink};
   border-radius: 28px;
   overflow: hidden;
-  box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+  border: 1px solid rgba(22, 18, 40, 0.08);
+  box-shadow: 0 22px 50px rgba(16, 12, 32, 0.16);
 }}
 .chrome-bar {{
-  height: 64px;
-  background: #efe8e3;
+  height: 62px;
+  background: #efe8e2;
   display: flex;
   align-items: center;
   gap: 10px;
   padding: 0 22px;
 }}
-.dot {{ width: 14px; height: 14px; border-radius: 50%; background: {orange}; display: inline-block; }}
-.dot:nth-child(2) {{ background: {amber}; }}
+.dot {{ width: 13px; height: 13px; border-radius: 50%; background: {orange}; display: inline-block; }}
+.dot:nth-child(2) {{ background: {navy}; }}
 .dot:nth-child(3) {{ background: {blue}; }}
 .url {{
   margin-left: 12px;
-  background: white;
+  background: {white};
   border-radius: 999px;
   padding: 8px 16px;
   font-size: 18px;
   color: #5c564f;
 }}
-.window-body {{ padding: 36px 36px 42px; }}
-.window-body .num {{ margin-top: 0; font-size: 72px; }}
-.window-body h1 {{ color: {ink}; font-size: 48px; }}
-.window-body .body {{ color: #3a342f; font-size: 28px; }}
-.frame.reel .top {{
+.window-body {{ padding: 36px 40px 42px; }}
+.win-num {{
+  font-family: "{display}", sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.14em;
+  color: {orange};
+}}
+.window-body h2 {{
+  margin: 14px 0 0;
+  font-family: "{display}", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: {ink};
+}}
+.window-body p {{
+  margin: 16px 0 0;
+  font-size: 28px;
+  line-height: 1.4;
+  color: #3c3844;
+}}
+.layout-deck .window {{ display: none; }}
+.layout-screen h1, .layout-screen .copy {{ display: none; }}
+.layout-screen.theme-atelier .num,
+.layout-screen.theme-midnight .num,
+.layout-screen.theme-ticket .num {{ display: none; }}
+
+.theme-atelier {{ background: #f4efe8; color: {navy}; }}
+.theme-atelier .brand {{ color: {navy}; }}
+.theme-atelier .sub {{ color: #6e6878; }}
+.theme-atelier .num {{ font-size: 132px; color: {orange}; }}
+.theme-atelier .kicker {{ color: {orange}; }}
+.theme-atelier h1 {{ color: {navy}; }}
+.theme-atelier .copy {{ color: #3a3646; }}
+.theme-atelier .foot {{ color: #6e6878; border-top: 1px solid rgba(42, 40, 79, 0.16); }}
+.theme-atelier .foot strong {{ color: {navy}; }}
+
+.theme-midnight {{ background: #12101c; color: {paper}; }}
+.theme-midnight::before {{
+  content: "";
   position: absolute;
-  top: 72px;
-  left: 78px;
-  right: 78px;
+  width: 640px;
+  height: 640px;
+  border: 1px solid rgba(255, 57, 0, 0.45);
+  border-radius: 50%;
+  right: -250px;
+  top: -210px;
 }}
-.frame.reel {{
+.theme-midnight .copyblock {{ position: relative; z-index: 1; }}
+.theme-midnight .brand, .theme-midnight h1, .theme-midnight .foot strong {{ color: {white}; }}
+.theme-midnight .sub, .theme-midnight .copy, .theme-midnight .foot {{ color: #d9d3ea; }}
+.theme-midnight .kicker {{ color: {orange}; }}
+.theme-midnight .num {{
+  position: absolute;
+  right: 36px;
+  bottom: 18px;
+  font-size: 200px;
+  color: transparent;
+  -webkit-text-stroke: 2px {orange};
+  z-index: 0;
+}}
+.theme-midnight .foot {{
+  justify-content: flex-start;
+  gap: 36px;
+  max-width: 68%;
+}}
+.theme-midnight.shape-reel .num {{ bottom: 170px; }}
+
+.theme-split {{
+  flex-direction: row;
+  background: #f6f1ea;
+  padding: 0;
+}}
+.theme-split .slab {{
+  width: 360px;
+  align-self: stretch;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 56px 40px;
+  background: {orange};
+  color: {white};
+}}
+.theme-split .brand, .theme-split .sub {{ color: {white}; }}
+.theme-split .sub {{ opacity: 0.86; }}
+.theme-split .num {{
+  font-size: 148px;
+  color: {white};
+  margin: 24px 0;
+}}
+.theme-split .pillar {{
+  display: block;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 18px;
+}}
+.theme-split .copyblock {{
+  background: #f6f1ea;
+  padding: 72px 64px 48px;
+}}
+.theme-split .kicker {{ display: none; }}
+.theme-split h1 {{ color: {navy}; }}
+.theme-split .copy {{ color: #3a3646; }}
+.theme-split .foot {{ color: #6e6878; }}
+.theme-split .foot strong {{ color: {navy}; }}
+
+.theme-ticket {{
+  background: linear-gradient(145deg, {orange} 0%, #2a1848 46%, {navy} 100%);
+  padding: 42px;
+}}
+.theme-ticket .slab {{
+  background: #fbf7f2;
+  border-radius: 32px 32px 0 0;
+  padding: 48px 56px 0;
+}}
+.theme-ticket .copyblock {{
+  background: #fbf7f2;
+  border-radius: 0 0 32px 32px;
+  padding: 28px 56px 44px;
+}}
+.theme-ticket .brand {{ color: {navy}; }}
+.theme-ticket .sub {{ color: #6e6878; }}
+.theme-ticket .num {{
+  width: 116px;
+  height: 116px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: {orange};
+  color: {white};
+  display: flex;
+  align-items: center;
   justify-content: center;
+  font-size: 40px;
+  letter-spacing: 0;
 }}
-.frame.reel .kicker {{
-  margin-top: 0;
-}}
-.frame.reel h1 {{
-  font-size: 68px;
-}}
+.theme-ticket .kicker {{ color: {orange}; }}
+.theme-ticket h1 {{ color: {navy}; }}
+.theme-ticket .copy {{ color: #3a3646; }}
+.theme-ticket .foot {{ color: #6e6878; border-top: 1px dashed rgba(255, 57, 0, 0.45); }}
+.theme-ticket .foot strong {{ color: {navy}; }}
+
+.shape-reel .slab {{ padding-top: {64 + reel_pad}px; }}
+.shape-reel .copyblock {{ padding-bottom: {56 + reel_pad}px; }}
+.shape-reel.theme-split .slab {{ padding-top: {48 + reel_pad}px; padding-bottom: {reel_pad}px; }}
+.shape-reel.theme-ticket {{ padding: 64px 48px; }}
+.shape-portrait .copy {{ font-size: 32px; }}
 """
 
 
@@ -270,7 +391,8 @@ def slide_document(
     brand: dict,
     width: int,
     height: int,
-    template: str,
+    theme: str,
+    mode: str,
     kind: str,
     kicker: str,
     title: str,
@@ -278,73 +400,60 @@ def slide_document(
     index: int,
     total: int,
 ) -> str:
-    progress = max(8, int(width * index / total))
-    footer = f"""
-    <div class="foot">
-      <div><strong>{escape(brand['website_display'])}</strong><br>@{escape(brand['instagram_handle'])}</div>
-      <div>{index:02d} / {total:02d}</div>
-    </div>
-    <div class="progress" style="width:{progress}px"></div>
-    """
-    top = f"""
-    <div class="top">
-      <div class="mark"><img src="logo.png" alt=""></div>
-      <div>
-        <div class="brand">{escape(brand['name'])}</div>
-        <div class="sub">{escape(brand['subtitle'])}</div>
+    chosen = theme if theme in THEMES else THEMES[0]
+    if height >= 1600:
+        shape = "reel"
+    elif height > width:
+        shape = "portrait"
+    else:
+        shape = "square"
+    layout = "screen" if mode == "screen" else "deck"
+    window = f"""
+    <div class="window">
+      <div class="chrome-bar">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="url">{escape(brand['website_display'])}</span>
+      </div>
+      <div class="window-body">
+        <div class="win-num">{index:02d} / {total:02d}</div>
+        <h2>{escape(title)}</h2>
+        <p>{escape(body)}</p>
       </div>
     </div>
     """
-    if template == "screen":
-        inner = f"""
-        <div class="window">
-          <div class="chrome-bar">
-            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-            <span class="url">{escape(brand['website_display'])}/kontrol</span>
-          </div>
-          <div class="window-body">
-            <div class="num">{index:02d}</div>
-            <h1>{escape(title)}</h1>
-            <p class="body">{escape(body)}</p>
-          </div>
-        </div>
-        """
-        main = top + f'<div class="kicker">{escape(kicker)}</div>' + inner
-    elif kind == "point":
-        main = top + f"""
-        <div class="kicker">{escape(kicker)}</div>
-        <div class="num">{index:02d}</div>
-        <h1>{escape(title)}</h1>
-        <p class="body">{escape(body)}</p>
-        """
-    else:
-        main = top + f"""
-        <div class="kicker">{escape(kicker)}</div>
-        <h1>{escape(title)}</h1>
-        <div class="rule"></div>
-        <p class="idea">{escape(body)}</p>
-        """
-    if template == "screen":
-        frame_class = "frame screen reel"
-    elif height > width:
-        frame_class = "frame reel"
-    else:
-        frame_class = "frame"
     return f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="utf-8">
-  <style>{stylesheet(brand, width, height, template)}</style>
+  <style>{stylesheet(brand, width, height)}</style>
 </head>
 <body>
-  <article class="{frame_class}">
-    {main}
-    {footer}
+  <article class="frame theme-{chosen} shape-{shape} layout-{layout} kind-{escape(kind)}">
+    <div class="slab">
+      <div class="top">
+        <div class="mark"><img src="logo.png" alt=""></div>
+        <div>
+          <div class="brand">{escape(brand['name'])}</div>
+          <div class="sub">{escape(brand['subtitle'])}</div>
+        </div>
+      </div>
+      <div class="num">{index:02d}</div>
+      <div class="pillar">{escape(kicker)}</div>
+    </div>
+    <div class="copyblock">
+      <p class="kicker"><span class="dash"></span>{escape(kicker)}</p>
+      <h1>{escape(title)}</h1>
+      <p class="copy">{escape(body)}</p>
+      {window}
+      <footer class="foot">
+        <div><strong>{escape(brand['website_display'])}</strong><br>@{escape(brand['instagram_handle'])}</div>
+        <div>{index:02d} / {total:02d}</div>
+      </footer>
+    </div>
   </article>
 </body>
 </html>
 """
-
 
 def screenshot(html_path: Path, png_path: Path, width: int, height: int) -> None:
     import os
@@ -440,7 +549,8 @@ def render_slides(
     topic: dict,
     brand: dict,
     build: Path,
-    template: str,
+    layout: str,
+    theme: str,
     width: int,
     height: int,
     as_jpeg: bool,
@@ -448,7 +558,8 @@ def render_slides(
     build.mkdir(parents=True, exist_ok=True)
     stage_assets(build)
     rendered = []
-    slide_kind = "image" if template == "image" else "deck"
+    slide_kind = "image" if layout == "image" else "deck"
+    mode = "screen" if layout == "screen" else "deck"
     for slide in frames_for(topic, brand, slide_kind):
         html_path = build / f"slide-{slide['index']:02d}.html"
         png_path = build / f"slide-{slide['index']:02d}.png"
@@ -457,7 +568,8 @@ def render_slides(
                 brand=brand,
                 width=width,
                 height=height,
-                template=template,
+                theme=theme,
+                mode=mode,
                 kind=slide["kind"],
                 kicker=slide["kicker"],
                 title=slide["title"],
@@ -475,3 +587,33 @@ def render_slides(
         else:
             rendered.append(png_path)
     return rendered
+
+
+def render_story(topic: dict, brand: dict, build: Path, theme: str) -> Path:
+    build.mkdir(parents=True, exist_ok=True)
+    stage_assets(build)
+    cover = dict(frames_for(topic, brand, "deck")[0])
+    cover["index"] = 1
+    cover["total"] = 1
+    html_path = build / "story.html"
+    png_path = build / "story.png"
+    jpeg_path = build / "story.jpg"
+    html_path.write_text(
+        slide_document(
+            brand=brand,
+            width=1080,
+            height=1920,
+            theme=theme,
+            mode="deck",
+            kind=cover["kind"],
+            kicker=cover["kicker"],
+            title=cover["title"],
+            body=cover["body"],
+            index=1,
+            total=1,
+        ),
+        encoding="utf-8",
+    )
+    screenshot(html_path, png_path, 1080, 1920)
+    to_jpeg(png_path, jpeg_path, 1080, 1920)
+    return jpeg_path

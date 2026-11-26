@@ -35,6 +35,10 @@ def already_posted(captions: list[str], hook: str, normalize) -> bool:
     return any(key in normalize(caption or "") for caption in captions)
 
 
+def story_pending(slot: dict) -> bool:
+    return slot.get("status") == "published" and not slot.get("story_media_id")
+
+
 def next_action(slot: dict, remote_status: str | None) -> str:
     status = (remote_status or "").upper()
     if slot.get("status") == "published" or status == "PUBLISHED":
@@ -223,6 +227,24 @@ class GraphClient:
         )
         if not created.get("id"):
             raise PublishError("Carousel kapsayıcısı oluşmadı.")
+        return str(created["id"])
+
+    def create_story_image(self, image_url: str) -> str:
+        created = self.post(
+            f"{self.ig_user_id}/media",
+            {"media_type": "STORIES", "image_url": image_url},
+        )
+        if not created.get("id"):
+            raise PublishError("Story görseli oluşmadı.")
+        return str(created["id"])
+
+    def create_story_video_session(self) -> str:
+        created = self.post(
+            f"{self.ig_user_id}/media",
+            {"media_type": "STORIES", "upload_type": "resumable"},
+        )
+        if not created.get("id"):
+            raise PublishError("Story videosu için oturum açılmadı.")
         return str(created["id"])
 
     def create_reel_session(self, caption: str) -> str:
