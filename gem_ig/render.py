@@ -82,7 +82,6 @@ def stylesheet(brand: dict, width: int, height: int) -> str:
     display = brand.get("fonts", {}).get("display", "Livvic")
     body = brand.get("fonts", {}).get("body", "Nunito Sans")
     title = 60 if height >= 1600 else (56 if height > width else 52)
-    reel_pad = 210 if height >= 1600 else 0
     return f"""
 @font-face {{
   font-family: "Nunito Sans";
@@ -183,15 +182,17 @@ h1 {{
   font-family: "{display}", sans-serif;
   font-weight: 700;
   font-size: {title}px;
-  line-height: 1.05;
+  line-height: 1.08;
   letter-spacing: -0.035em;
-  max-width: 920px;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }}
 .copy {{
   margin: 26px 0 0;
   font-size: 30px;
   line-height: 1.4;
-  max-width: 860px;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }}
 .foot {{
   margin-top: auto;
@@ -311,19 +312,21 @@ h1 {{
   padding: 0;
 }}
 .theme-split .slab {{
-  width: 360px;
+  width: 280px;
   align-self: stretch;
   flex-direction: column;
   align-items: flex-start;
   justify-content: space-between;
-  padding: 56px 40px;
+  padding: 48px 32px;
   background: {orange};
   color: {white};
 }}
+.theme-split .top {{ flex-direction: column; align-items: flex-start; gap: 16px; }}
+.theme-split .brand {{ letter-spacing: 0.06em; font-size: 22px; }}
 .theme-split .brand, .theme-split .sub {{ color: {white}; }}
-.theme-split .sub {{ opacity: 0.86; }}
+.theme-split .sub {{ opacity: 0.9; font-size: 16px; }}
 .theme-split .num {{
-  font-size: 148px;
+  font-size: 104px;
   color: {white};
   margin: 24px 0;
 }}
@@ -336,8 +339,9 @@ h1 {{
 }}
 .theme-split .copyblock {{
   background: #f6f1ea;
-  padding: 72px 64px 48px;
+  padding: 56px 52px 44px;
 }}
+.theme-split h1 {{ font-size: 46px; }}
 .theme-split .kicker {{ display: none; }}
 .theme-split h1 {{ color: {navy}; }}
 .theme-split .copy {{ color: #3a3646; }}
@@ -379,11 +383,53 @@ h1 {{
 .theme-ticket .foot {{ color: #6e6878; border-top: 1px dashed rgba(255, 57, 0, 0.45); }}
 .theme-ticket .foot strong {{ color: {navy}; }}
 
-.shape-reel .slab {{ padding-top: {64 + reel_pad}px; }}
-.shape-reel .copyblock {{ padding-bottom: {56 + reel_pad}px; }}
-.shape-reel.theme-split .slab {{ padding-top: {48 + reel_pad}px; padding-bottom: {reel_pad}px; }}
-.shape-reel.theme-ticket {{ padding: 64px 48px; }}
 .shape-portrait .copy {{ font-size: 32px; }}
+.shape-portrait .slab {{ padding: 72px 80px 0; }}
+.shape-portrait .copyblock {{ padding: 28px 80px 72px; }}
+.shape-reel .num,
+.shape-reel .pillar {{ display: none; }}
+.shape-reel .slab {{ padding: 300px 100px 0; }}
+.shape-reel .copyblock {{
+  padding: 28px 100px 360px;
+  justify-content: center;
+}}
+.shape-reel h1 {{ font-size: 58px; }}
+.shape-reel .copy {{ font-size: 32px; }}
+.shape-reel .foot {{ max-width: 100%; }}
+.shape-reel.theme-split {{
+  flex-direction: column;
+  background: #f6f1ea;
+  border-left: 22px solid {orange};
+}}
+.shape-reel.theme-split .slab {{
+  width: auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  background: transparent;
+  padding: 300px 100px 0;
+}}
+.shape-reel.theme-split .top {{ flex-direction: row; align-items: center; }}
+.shape-reel.theme-split .brand,
+.shape-reel.theme-split .sub {{ color: {navy}; }}
+.shape-reel.theme-split .copyblock {{
+  background: transparent;
+  padding: 28px 100px 360px;
+}}
+.shape-reel.theme-split .kicker {{ display: flex; }}
+.shape-reel.theme-split h1 {{ font-size: 58px; color: {navy}; }}
+.shape-reel.theme-midnight .num {{ display: none; }}
+.shape-reel.theme-ticket {{
+  padding: 270px 64px 300px;
+}}
+.shape-reel.theme-ticket .slab {{
+  padding: 40px 48px 0;
+  border-radius: 28px 28px 0 0;
+}}
+.shape-reel.theme-ticket .copyblock {{
+  padding: 24px 48px 40px;
+  border-radius: 0 0 28px 28px;
+}}
 """
 
 
