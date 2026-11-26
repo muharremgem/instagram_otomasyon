@@ -304,6 +304,11 @@ h1 {{
   font-weight: 700;
   font-size: 22px;
 }}
+.shape-square .bar {{ padding: 72px 156px 0; }}
+.shape-square .copyblock {{ padding: 8px 156px 0; }}
+.shape-square .foot {{ padding: 16px 156px 72px; }}
+.shape-square.kind-cover h1 {{ font-size: 68px; line-height: 1.04; }}
+.shape-square.kind-cover .copy {{ font-size: 26px; max-width: 100%; }}
 .shape-portrait .bar {{ padding: 84px 80px 0; }}
 .shape-portrait .copyblock {{ padding: 12px 84px 0; }}
 .shape-portrait .foot {{ padding: 20px 80px 72px; }}
