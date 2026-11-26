@@ -1,0 +1,15 @@
+{
+  "timezone": "Europe/Istanbul",
+  "post_time": "10:30",
+  "formats_by_weekday": {
+    "monday": "reel",
+    "tuesday": "carousel",
+    "wednesday": "reel",
+    "thursday": "carousel",
+    "friday": "reel",
+    "saturday": "carousel",
+    "sunday": "image"
+  },
+  "pillars": ["seo", "geo", "ads", "brand", "web", "software"],
+  "reel_templates": ["kinetic", "screen"]
+}

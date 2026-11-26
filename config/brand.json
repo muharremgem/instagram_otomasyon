@@ -1,0 +1,29 @@
+{
+  "name": "GEM AGENCY",
+  "subtitle": "Dijital pazarlama",
+  "site_name": "Gem Dijital Pazarlama Ajansı",
+  "instagram_handle": "mgemagency",
+  "instagram_url": "https://www.instagram.com/mgemagency/",
+  "website": "https://muharremgem.com/",
+  "website_display": "muharremgem.com",
+  "language": "tr",
+  "logo": "assets/brand/logo.png",
+  "logo_source": "https://muharremgem.com/assets/img/logo/logoturuncu.png",
+  "colors": {
+    "orange": "#ff3900",
+    "orange_deep": "#ff2500",
+    "amber": "#ff7100",
+    "navy": "#2a284f",
+    "ink": "#1a1b1e",
+    "blue": "#2966be",
+    "paper": "#fef4f0",
+    "muted": "#d9d3ce",
+    "white": "#ffffff"
+  },
+  "fonts": {
+    "display": "Livvic",
+    "body": "Nunito Sans",
+    "display_source": "https://github.com/google/fonts/tree/main/ofl/livvic",
+    "body_source": "https://github.com/google/fonts/tree/main/ofl/nunitosans"
+  }
+}

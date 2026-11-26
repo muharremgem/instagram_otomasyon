@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ads-form-boslugu",
+    "lang": "tr",
+    "pillar": "ads",
+    "hook": "Google Ads tıklama alıyor ama form neden gelmiyor?",
+    "idea": "Tıklama ile form aynı vaatte buluşmuyorsa bütçe sayfayı dolaşıp çıkar.",
+    "points": [
+      {"title": "Reklam cümlesini ilk ekrana koyun", "text": "Reklamda söylediğiniz iş, açılan sayfanın ilk ekranında aynı kelimelerle durmalı."},
+      {"title": "Tek teklif, tek sayfa", "text": "Kampanyayı ana sayfaya değil, o teklif için yazılmış tek bir sayfaya indirin."},
+      {"title": "Formu ilk bakışta gösterin", "text": "Ziyaretçi kaydırmadan formun başlığını ve en az bir alanı görmeli."},
+      {"title": "Tıklamayı değil formu sayın", "text": "Panelde başarı ölçütünü tıklama değil, gönderilen form olarak seçin."}
+    ],
+    "hashtags": ["GoogleAds", "DijitalPazarlama", "Reklam", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "ads-tek-sayfa",
+    "lang": "tr",
+    "pillar": "ads",
+    "hook": "Beş hizmeti bir reklama sığdırınca hangisi akılda kalır?",
+    "idea": "Bir reklam bir işi anlatır. Diğer hizmetler ayrı kampanyanın işidir.",
+    "points": [
+      {"title": "Hizmet başına bir kampanya", "text": "Web sitesi, reklam yönetimi ve SEO aynı görselde yarışmasın."},
+      {"title": "Başlıkta işi söyleyin", "text": "Marka sloganından önce müşterinin aradığı iş görünsün."},
+      {"title": "Buton da aynı işi söylesin", "text": "Detaylı bilgi yerine o hizmetin adını taşıyan bir sonraki adım yazın."},
+      {"title": "Diğer hizmeti altta bırakın", "text": "Sayfanın sonunda bağlantı olabilir. İlk ekranda ikinci teklif olmasın."}
+    ],
+    "hashtags": ["MetaAds", "GoogleAds", "Reklam", "Pazarlama", "GemAgency"]
+  },
+  {
+    "id": "ads-hedef-daralt",
+    "lang": "tr",
+    "pillar": "ads",
+    "hook": "Ucuz tıklama, doğru işletmeye gitmiyor olabilir mi?",
+    "idea": "Herkese açık reklam ucuz görünür. Teklif yanlış kişiye gidince form gelmez.",
+    "points": [
+      {"title": "Şehri ve işi birlikte yazın", "text": "Hizmet verdiğiniz yer ile aranan iş aynı hedefte durmalı."},
+      {"title": "İlgi alanını tek bırakın", "text": "Onlarca ilgi alanı eklemek kitleyi büyütür, niyeti seyreltir."},
+      {"title": "Dışlamayı da yazın", "text": "İş arayan, öğrenci veya rakip araması gibi istemediğiniz kitleyi çıkarın."},
+      {"title": "Üç gün sonra arama terimine bakın", "text": "Gelen aramalar teklifinizle aynı değilse kelimeleri durdurun."}
+    ],
+    "hashtags": ["ReklamHedefleme", "GoogleAds", "MetaAds", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "ads-ilk-uc-saniye",
+    "lang": "tr",
+    "pillar": "ads",
+    "hook": "Reklam videosu logo ile açılırsa izleyici neden kalsın?",
+    "idea": "İlk saniyeler soruyu sorar. Logo ve hizmet listesi sonra gelir.",
+    "points": [
+      {"title": "İlk karede soru olsun", "text": "Müşterinin kendi ağzıyla soracağı cümleyi ekrana yazın."},
+      {"title": "Sesi kapatınca da anlaşılsın", "text": "Kısa altyazı, konuşmadan da vaadi taşısın."},
+      {"title": "Tek sahne, tek iş", "text": "Üç hizmeti peş peşe saymak yerine bir kontrol adımı gösterin."},
+      {"title": "Son karede tek adres", "text": "Kapanışta web sitesi ya da profil. İkisi birden kalabalık eder."}
+    ],
+    "hashtags": ["Reels", "ReklamVideosu", "MetaAds", "İçerik", "GemAgency"]
+  },
+  {
+    "id": "ads-piksel-olay",
+    "lang": "tr",
+    "pillar": "ads",
+    "hook": "Form doluyor ama reklam paneli satış görmüyor mu?",
+    "idea": "Yanlış olay sayılırsa bütçe, işe yaramayan tıklamaya akar.",
+    "points": [
+      {"title": "Sayfa görüntülemeyi başarı sanmayın", "text": "Optimizasyon olayınız formun gönderildiği an olmalı."},
+      {"title": "Test kaydı gönderin", "text": "Kendi formunuzu doldurup panelde o kaydın düştüğünü görün."},
+      {"title": "Çift sayımı kontrol edin", "text": "Aynı form hem teşekkür sayfasında hem butonda sayılıyorsa rakam şişer."},
+      {"title": "Tarayıcı keserse sunucuya sorun", "text": "Dönüşüm sunucu tarafından da gidebiliyorsa pikselle aynı olayı eşleştirin."}
+    ],
+    "hashtags": ["ConversionAPI", "MetaAds", "GoogleAds", "Ölçüm", "GemAgency"]
+  },
+  {
+    "id": "ads-butce-topla",
+    "lang": "tr",
+    "pillar": "ads",
+    "hook": "Günlük bütçeyi on kampanyaya bölmek neden öğrenmeyi durdurur?",
+    "idea": "Az parça, çok kampanya olunca hiçbir teklif yeterince görünmez.",
+    "points": [
+      {"title": "Önce bir teklifi büyütün", "text": "Çalışan tek kampanya, aynı anda açılmış beş taslaktan değerlidir."},
+      {"title": "Benzer reklam setlerini birleştirin", "text": "Aynı sayfaya giden kopya setler birbirinin bütçesini yer."},
+      {"title": "Erken kapatmayın", "text": "Bir gün zayıf diye kampanyayı silmek, öğrenilen kitleyi de siler."},
+      {"title": "Yeni fikri ayrı deneyin", "text": "Yeni başlığı çalışan kampanyanın içine gömmeyin. Ayrı ve küçük tutun."}
+    ],
+    "hashtags": ["ReklamBütçesi", "GoogleAds", "MetaAds", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "seo-niyet",
+    "lang": "tr",
+    "pillar": "seo",
+    "hook": "Kelime sıralamada ama arayan kişi müşteri mi?",
+    "idea": "Sıra, niyet tutmuyorsa trafik getirir, iş getirmez.",
+    "points": [
+      {"title": "Aramayı üç gruba ayırın", "text": "Bilgi arayan, fiyat soran ve hizmet satın almak üzere olan aynı sayfaya çıkmamalı."},
+      {"title": "Sayfa vaadi aramayla aynı olsun", "text": "Başlıkta yazan iş, sayfanın ilk paragrafında da yapılabilen iş olarak durmalı."},
+      {"title": "Fiyat aramasına fiyat yolu", "text": "Fiyat soran kişiye yalnızca ajans hikâyesi göstermek aramayı kaçırır."},
+      {"title": "Bilgi yazısını satışa zorlamayın", "text": "Rehber yazının sonunda ilgili hizmete tek bir bağlantı yeter."}
+    ],
+    "hashtags": ["SEO", "AramaNiyeti", "İçerik", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "seo-baslik-sozu",
+    "lang": "tr",
+    "pillar": "seo",
+    "hook": "Title tıklanıyor, sayfa o sözü tutuyor mu?",
+    "idea": "Tıklanan başlık ile açılan ekran farklıysa ziyaretçi geri döner.",
+    "points": [
+      {"title": "Başlıkta iş ve yer olsun", "text": "Ne yaptığınız ve kime yaptığınız, süslü slogandan önce gelsin."},
+      {"title": "İlk ekran başlığı tekrarlasın", "text": "Arama sonucundaki cümle, sayfada da ilk bakışta görünmeli."},
+      {"title": "Her sayfaya ayrı title", "text": "Tüm hizmetlerde aynı başlık, aramanın hangi sayfayı seçeceğini belirsizleştirir."},
+      {"title": "Tıklama sonrası ilk kaydırmaya bakın", "text": "Kişi hemen çıkıyorsa metni değil, vaadi hizalayın."}
+    ],
+    "hashtags": ["SEO", "Title", "WebSitesi", "İçerik", "GemAgency"]
+  },
+  {
+    "id": "seo-sehir-sayfasi",
+    "lang": "tr",
+    "pillar": "seo",
+    "hook": "Şehir sayfanız ana sayfanın kopyası mı?",
+    "idea": "Yalnızca il adını değiştirmek yerel aramada sayfa üretmez.",
+    "points": [
+      {"title": "O şehirde yaptığınız işi yazın", "text": "Hizmetin o yerdeki hali, teslim şekli ve iletişim yolu farklı olmalı."},
+      {"title": "Mahalle listesi dökmeyin", "text": "Anlamsız yer adı yığını sayfayı uzatır, aramayı yanıtlamaz."},
+      {"title": "Harita profiliyle aynı adı kullanın", "text": "Google işletme adı, site adı ve sayfa başlığı birbirini tutmalı."},
+      {"title": "Tek şehirle başlayın", "text": "Hizmet vermediğiniz iller için sayfa açmayın."}
+    ],
+    "hashtags": ["YerelSEO", "GoogleHarita", "SEO", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "seo-hiz",
+    "lang": "tr",
+    "pillar": "seo",
+    "hook": "İyi yazılmış sayfa, geç açıldığı için mi geri düşer?",
+    "idea": "Arama, yavaş sayfayı sıralamada geriye iter. Metin tek başına yetmez.",
+    "points": [
+      {"title": "Kahraman görseli küçültün", "text": "İlk ekrandaki görsel, sayfanın en ağır dosyası olmasın."},
+      {"title": "Yazı tipini geciktirmeyin", "text": "Başlık görünene kadar boş ekran kalıyorsa fontu sadeleştirin."},
+      {"title": "Gereksiz kaydırmayı çıkarın", "text": "Açılışta kendi kendine oynayan slider ilk bakışı yavaşlatır."},
+      {"title": "Telefonda ölçün", "text": "Masaüstünde hızlı olan sayfa, asıl bakılan yer olan telefonda ayrı ölçülmeli."}
+    ],
+    "hashtags": ["SEO", "SayfaHızı", "WebSitesi", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "seo-ic-link",
+    "lang": "tr",
+    "pillar": "seo",
+    "hook": "Hizmet sayfalarınız birbirine hiç bağlanmıyor mu?",
+    "idea": "Bağlantısız sayfa, sitenin geri kalanından güç almaz.",
+    "points": [
+      {"title": "İlgili hizmeti cümle içinde bağlayın", "text": "Menü dışında, anlatının içinden bir sonraki hizmete çıkın."},
+      {"title": "Her sayfadan ana sayfaya yığmayın", "text": "Asıl bağlantı, konuyla ilgili kardeş sayfaya gitmeli."},
+      {"title": "Aynı metni her yere koymayın", "text": "Kopya paragraf, bağlantıyı da anlamsızlaştırır."},
+      {"title": "Rehber yazıdan hizmete bir kapı", "text": "Öğreten yazının sonundaki tek bağlantı satış sayfası olabilir."}
+    ],
+    "hashtags": ["SEO", "İçBağlantı", "WebSitesi", "İçerik", "GemAgency"]
+  },
+  {
+    "id": "seo-eski-sayfa",
+    "lang": "tr",
+    "pillar": "seo",
+    "hook": "Üç yıldır değişmeyen hizmet sayfası neden güven vermez?",
+    "idea": "Eski ekran görüntüsü ve bitmiş teklif, aramada duran sayfayı zayıflatır.",
+    "points": [
+      {"title": "Artık vermediğiniz işi silin", "text": "Listede duran eski hizmet, gelen talebi yanlış yere çeker."},
+      {"title": "Tarihi belli örnek kullanın", "text": "Örnek koyacaksanız hangi yıla ait olduğunu yazın. Uydurma sonuç yazmayın."},
+      {"title": "Fiyat yolu güncelse öyle söyleyin", "text": "Teklif şekli değiştiyse sayfadaki adımlar da değişmeli."},
+      {"title": "Yılda bir tur atın", "text": "Her hizmet sayfasını takvime bağlayıp hâlâ doğru mu diye okuyun."}
+    ],
+    "hashtags": ["SEO", "İçerik", "WebSitesi", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "geo-ai-cevap",
+    "lang": "tr",
+    "pillar": "geo",
+    "hook": "Müşteriniz sizi Google’da değil, yapay zekâya sorarak mı arıyor?",
+    "idea": "Cevap motoru markanızı kaynak göstermiyorsa o soruda yoksunuz.",
+    "points": [
+      {"title": "Soruyu müşterinin cümlesiyle yazın", "text": "Hizmet sayfasındaki ara başlık, ajans terimi değil, müşteri sorusu olsun."},
+      {"title": "İlk paragrafta işi tanımlayın", "text": "Ne yaptığınız, kime yaptığınız ve nerede yaptığınız tek bakışta durmalı."},
+      {"title": "Kaynak gösterilebilir olun", "text": "İddia yazacaksanız dayanağı aynı sayfada görünsün. Dayanak yoksa iddiayı koymayın."},
+      {"title": "Site ile profil aynı şeyi söylesin", "text": "Yapay zekâ, siteniz ve işletme profiliniz farklı hizmet sayarsa birini seçemez."}
+    ],
+    "hashtags": ["GEO", "YapayZeka", "SEO", "Görünürlük", "GemAgency"]
+  },
+  {
+    "id": "geo-ilk-paragraf",
+    "lang": "tr",
+    "pillar": "geo",
+    "hook": "Sayfanızın ilk cümlesi ne iş yaptığınızı söylüyor mu?",
+    "idea": "Karşılama paragrafı belirsizse hem insan hem cevap motoru sayfayı geçebilir.",
+    "points": [
+      {"title": "Bir cümlede üç bilgi", "text": "Hizmet, müşteri tipi ve şehir. Slogan bunların yerine geçmesin."},
+      {"title": "Biz kimiz diye başlamayın", "text": "Kuruluş yılından önce yapılan iş gelsin."},
+      {"title": "Kısaltmayı açın", "text": "GEO, SEO veya API geçiyorsa yanına düz Türkçesini yazın."},
+      {"title": "Aynı cümleyi menüde de kullanın", "text": "Sayfa başlığı ile ilk cümle birbirinin tersini söylemesin."}
+    ],
+    "hashtags": ["GEO", "WebMetni", "SEO", "İçerik", "GemAgency"]
+  },
+  {
+    "id": "geo-soru-baslik",
+    "lang": "tr",
+    "pillar": "geo",
+    "hook": "SSS başlığınız müşterinin sorduğu cümle mi?",
+    "idea": "İç başlık soru biçimindeyse cevap da o sayfadan alıntılanabilir.",
+    "points": [
+      {"title": "Gerçek soruyu yazın", "text": "Satış görüşmesinde duyduğunuz cümleyi başlık yapın."},
+      {"title": "Cevabı hemen altına koyun", "text": "Sorudan sonra iki cümle içinde yanıt gelsin, hikâye sonra gelsin."},
+      {"title": "Her soruya bir sayfa şart değil", "text": "Kısa cevaplar aynı hizmet sayfasında durabilir."},
+      {"title": "Bilmediğiniz sonucu yazmayın", "text": "Örnek cevap, ölçmediğiniz bir başarı cümlesi olmasın."}
+    ],
+    "hashtags": ["GEO", "SSS", "İçerik", "SEO", "GemAgency"]
+  },
+  {
+    "id": "geo-kaynak-cumle",
+    "lang": "tr",
+    "pillar": "geo",
+    "hook": "Sayfanızda iddia var, dayanak var mı?",
+    "idea": "Dayanaksız sayı, alıntılanmaya değer bir kaynak değildir.",
+    "points": [
+      {"title": "Sayının yerini yazın", "text": "Bir sonuç kullanacaksanız hangi işe ve hangi döneme ait olduğunu aynı satırda söyleyin."},
+      {"title": "Yoksa sayıyı çıkarın", "text": "Kaynağı gösteremediğiniz istatistiği hizmet sayfasına koymayın."},
+      {"title": "Yöntemi anlatın", "text": "Sonuç yerine, o işte izlediğiniz adımlar alıntılanabilir."},
+      {"title": "Müşteri adını izinsiz yazmayın", "text": "Proje linki varsa link yeter. Söz uydurmayın."}
+    ],
+    "hashtags": ["GEO", "Güven", "İçerik", "Marka", "GemAgency"]
+  },
+  {
+    "id": "geo-yazar",
+    "lang": "tr",
+    "pillar": "geo",
+    "hook": "Bu yazıyı kim yazdı, sayfada belli mi?",
+    "idea": "İmzasız metin, hem ziyaretçi hem cevap motoru için sahipsiz durur.",
+    "points": [
+      {"title": "Yazının sahibini koyun", "text": "Ajans adı yetmez. Metni hazırlayan kişinin görevi görünsün."},
+      {"title": "Hangi işi yaptığını yazın", "text": "Yazar satırı, o kişinin gerçekten uğraştığı işle sınırlı kalsın."},
+      {"title": "Tarihi güncelleyin", "text": "Gözden geçirilen yazıda son bakılma tarihi durmalı."},
+      {"title": "Ortak metni herkese atamayın", "text": "Aynı biyografi, hiç yapılmayan bir hizmetin altında durmasın."}
+    ],
+    "hashtags": ["GEO", "İçerik", "Marka", "SEO", "GemAgency"]
+  },
+  {
+    "id": "geo-ayni-anlatim",
+    "lang": "tr",
+    "pillar": "geo",
+    "hook": "Site, Instagram ve harita profili aynı işi mi anlatıyor?",
+    "idea": "Üç yüzey üç farklı vaat verirse hangisinin doğru olduğu belirsiz kalır.",
+    "points": [
+      {"title": "Tek hizmet cümlesi seçin", "text": "Bu cümle biyografide, site başlığında ve harita açıklamasında aynı olsun."},
+      {"title": "Eski hizmeti her yerden silin", "text": "Artık vermediğiniz iş bir profilde duruyorsa diğerlerini de bozar."},
+      {"title": "İletişim yolu tek olsun", "text": "Sitedeki form, profildeki bağlantı ve haritadaki telefon aynı ekibe gitsin."},
+      {"title": "Ayda bir üçlü kontrol", "text": "Üç yüzeyi yan yana açıp ilk cümleyi okumak yeter."}
+    ],
+    "hashtags": ["GEO", "GoogleHarita", "Instagram", "Marka", "GemAgency"]
+  },
+  {
+    "id": "brand-tek-cumle",
+    "lang": "tr",
+    "pillar": "brand",
+    "hook": "Markanızı bir cümlede anlatamıyorsanız reklam da dağılır mı?",
+    "idea": "Tek cümle yoksa her paylaşım yeni bir marka gibi görünür.",
+    "points": [
+      {"title": "Kime ne iş yaptığınızı yazın", "text": "Sektörün adı değil, müşterinin satın aldığı iş cümlede olsun."},
+      {"title": "Üç vaadi alt alta silin", "text": "Kalite, güven ve yenilik tek başına sizi ayırmaz."},
+      {"title": "Cümleyi profile koyun", "text": "Biyografi, site başlığı ve kartvizit aynı cümleyi taşısın."},
+      {"title": "Her gönderi bu cümleye hizmet etsin", "text": "Konu değişse de altta aynı iş kalsın."}
+    ],
+    "hashtags": ["Marka", "Konumlandırma", "İşletme", "DijitalPazarlama", "GemAgency"]
+  },
+  {
+    "id": "brand-teklif-hatti",
+    "lang": "tr",
+    "pillar": "brand",
+    "hook": "Herkes dijital pazarlama yazıyorsa sizin cümleniz ne?",
+    "idea": "Fark, süslü sonuçta değil, nasıl çalıştığınızı söylemekte.",
+    "points": [
+      {"title": "Yöntemi adlandırın", "text": "Ölçüm, sayfa ve reklamı ayrı satmak yerine nasıl bir araya getirdiğinizi söyleyin."},
+      {"title": "Sonuç uydurmayın", "text": "Henüz ölçmediğiniz bir artışı vaadin ortasına koymayın."},
+      {"title": "Kime olmadığını da söyleyin", "text": "Herkese uygun teklif, kimseye ait görünmez."},
+      {"title": "Teklif sayfasında tekrar edin", "text": "İlk görüşmede anlattığınız iş, sitedeki teklif satırıyla aynı olsun."}
+    ],
+    "hashtags": ["Marka", "Teklif", "Konumlandırma", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "brand-renk-duzeni",
+    "lang": "tr",
+    "pillar": "brand",
+    "hook": "Logonuz, siteniz ve gönderiniz aynı renkleri mi kullanıyor?",
+    "idea": "Her paylaşımda renk değişirse profil bir ajansa ait görünmez.",
+    "points": [
+      {"title": "İki renk seçin", "text": "Biri zemin, biri vurgu. Üçüncü rengi ancak küçük bir ayrıntıda kullanın."},
+      {"title": "Yazı tipini sabitleyin", "text": "Başlık fontu ile gövde fontu sitede neyse görselde de o olsun."},
+      {"title": "Logoyu eğip bozmayın", "text": "Filtre, gölge ve yeni renk logoyu başka marka yapar."},
+      {"title": "Şablonu iki kez kullanın", "text": "Aynı düzenin ikinci gönderide de tanınması, tek seferlik tasarımdan iyidir."}
+    ],
+    "hashtags": ["MarkaKimliği", "Tasarım", "SosyalMedya", "GemAgency"]
+  },
+  {
+    "id": "brand-musteri-dili",
+    "lang": "tr",
+    "pillar": "brand",
+    "hook": "Müşteri sizin teriminizi mi kullanıyor, kendi derdini mi?",
+    "idea": "Ajans diliyle yazılan gönderi, işletme sahibinin sorusunu ıskalar.",
+    "points": [
+      {"title": "Satış görüşmesini not edin", "text": "Müşterinin kullandığı cümleyi bir sonraki başlık yapın."},
+      {"title": "Kısaltmayı ikinci sıraya alın", "text": "Önce düz anlatım, sonra terim. Tersi ancak meslektaşa yazılır."},
+      {"title": "Sorunla açın", "text": "Hizmet listesinden önce, o hafta çözülecek tek bir sıkışma olsun."},
+      {"title": "Kapanışı işe bağlayın", "text": "Beğeni istemek yerine bugün bakılacak yeri söyleyin."}
+    ],
+    "hashtags": ["MarkaDili", "İçerik", "İşletme", "Pazarlama", "GemAgency"]
+  },
+  {
+    "id": "brand-profil-ilk-bakis",
+    "lang": "tr",
+    "pillar": "brand",
+    "hook": "Profiliniz ilk bakışta ne iş yaptığınızı söylüyor mu?",
+    "idea": "Fotoğraf, ad ve ilk ızgara aynı işi anlatmıyorsa ziyaretçi çıkar.",
+    "points": [
+      {"title": "Adda marka görünsün", "text": "Kişi adının yanında işin adı durmuyorsa biyografiye yük binmesin."},
+      {"title": "Fotoğraf logoyla aynı olsun", "text": "Profil görseli, sitedeki işaretle aynı olmalı."},
+      {"title": "İlk kareler aynı düzeni taşısın", "text": "Üst üste gelen gönderilerde renk ve başlık yeri değişmesin."},
+      {"title": "Bağlantı çalışan sayfaya gitsin", "text": "Kırık veya genel ana sayfa yerine ilgili hizmet sayfasını verin."}
+    ],
+    "hashtags": ["Instagram", "Marka", "Profil", "SosyalMedya", "GemAgency"]
+  },
+  {
+    "id": "brand-ad-alanadi",
+    "lang": "tr",
+    "pillar": "brand",
+    "hook": "Ajans adınız ile site adresiniz ilk bakışta bağlanıyor mu?",
+    "idea": "Ad ile adres farklıysa ziyaretçi yanlış yere gittiğini sanır.",
+    "points": [
+      {"title": "Adresi gönderide açık yazın", "text": "Yalnızca bağlantıya güvenmeyin. Adres görselin üzerinde de dursun."},
+      {"title": "Aynı yazımı kullanın", "text": "Ajans adı profilde, sitede ve faturada aynı sırayla yazılsın."},
+      {"title": "Eski adı yönlendirin", "text": "Kullanmadığınız adres duruyorsa yeni adrese gitsin, boş kalmasın."},
+      {"title": "Başka markanın adını öne çıkarmayın", "text": "Araç ve platform adları, kendi adınızın önüne geçmesin."}
+    ],
+    "hashtags": ["Marka", "AlanAdı", "WebSitesi", "GemAgency"]
+  },
+  {
+    "id": "web-ilk-ekran",
+    "lang": "tr",
+    "pillar": "web",
+    "hook": "Sitenizin ilk ekranında ne iş yaptığınız görünüyor mu?",
+    "idea": "Kaydırma gerekmeden iş, kime olduğu ve nasıl ulaşılacağı durmalı.",
+    "points": [
+      {"title": "Başlık bir iş söylesin", "text": "Hoş geldiniz yerine yapılan iş yazılsın."},
+      {"title": "Kime olduğunu ekleyin", "text": "Her işletme değil, asıl çalıştığınız müşteri tipi görünsün."},
+      {"title": "Ulaşım görünsün", "text": "Form, telefon veya takvim ilk ekranda kaybolmasın."},
+      {"title": "Slider ile gizlemeyin", "text": "Dönen görsel, asıl cümlenin üstünü kapatmasın."}
+    ],
+    "hashtags": ["WebTasarım", "WebSitesi", "Dönüşüm", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "web-kisa-form",
+    "lang": "tr",
+    "pillar": "web",
+    "hook": "Formunuz sekiz alandan uzun olduğu için mi yarım kalıyor?",
+    "idea": "İlk temasta gereken bilgi azdır. Gerisi görüşmede sorulur.",
+    "points": [
+      {"title": "Üç alan bırakın", "text": "Ad, iletişim ve neye ihtiyaç olduğu çoğu işletme için ilk adımda yeter."},
+      {"title": "Zorunlu yıldızı azaltın", "text": "Bütçe ve sektörü ilk formda zorunlu yapmak tamamlanmayı düşürür."},
+      {"title": "Teşekkürde sonraki adımı söyleyin", "text": "Gönderilince ne zaman döneceğiniz tek cümleyle yazsın."},
+      {"title": "Aynı formu telefonda doldurun", "text": "Parmakla zorlanan alan varsa kısaltın."}
+    ],
+    "hashtags": ["WebSitesi", "Form", "Dönüşüm", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "web-mobil-basparmak",
+    "lang": "tr",
+    "pillar": "web",
+    "hook": "Müşteriniz telefonda, menünüz masaüstüne mi göre?",
+    "idea": "Asıl bakılan ekran telefonsa tasarım orada bitmeli.",
+    "points": [
+      {"title": "Butonu başparmağın yanına alın", "text": "Ulaşılacak yer, ekranın altında ve tek elle erişilir olmalı."},
+      {"title": "Yazıyı küçültmeyin", "text": "Yakınlaştırmadan okunmayan satır, mobilde yok sayılır."},
+      {"title": "Menüyü hizmetle sınırlayın", "text": "On bağlantılık menü yerine asıl üç iş görünsün."},
+      {"title": "Yatay kaydırmayı silin", "text": "Taşan tablo ve geniş görsel, sayfayı yana kaçırır."}
+    ],
+    "hashtags": ["WebTasarım", "Mobil", "WebSitesi", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "web-gorsel-agirlik",
+    "lang": "tr",
+    "pillar": "web",
+    "hook": "Kapak görseliniz sayfanın açılmasını mı engelliyor?",
+    "idea": "Sıkıştırılmamış görsel, iyi tasarımı telefonda bekletir.",
+    "points": [
+      {"title": "Görseli ekran boyutunda verin", "text": "Telefonda gösterilen alandan kat kat büyük dosya yüklemeyin."},
+      {"title": "İlk ekranda bir görsel yeter", "text": "Açılışta arka arkaya üç büyük fotoğraf bekletir."},
+      {"title": "Yazıyı görselin içine gömmeyin", "text": "Asıl cümle metin olarak durursa hem okunur hem çevrilebilir."},
+      {"title": "Eski slaytı kaldırın", "text": "Kullanılmayan animasyon dosyası arka planda yüklenmeye devam eder."}
+    ],
+    "hashtags": ["WebSitesi", "Performans", "WebTasarım", "GemAgency"]
+  },
+  {
+    "id": "web-tek-cta",
+    "lang": "tr",
+    "pillar": "web",
+    "hook": "Hizmet sayfanızda bir sonraki adım tek mi?",
+    "idea": "Üç buton, ziyaretçiye seçim yaptırır ve hiçbiri seçilmez.",
+    "points": [
+      {"title": "Sayfa başına bir eylem", "text": "Ara, form doldur veya randevu al. Üçü birden ilk ekranda olmasın."},
+      {"title": "Buton işi söylesin", "text": "Gönder yazmak yerine neyin gönderildiğini yazın."},
+      {"title": "Aynı eylemi sonda tekrar edin", "text": "Uzun sayfanın sonunda yeni bir teklif değil, aynı adım durmalı."},
+      {"title": "Rakip butonu renkle ayırmayın", "text": "İki turuncu buton varsa ikisi de eşit görünür."}
+    ],
+    "hashtags": ["WebSitesi", "Dönüşüm", "WebTasarım", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "web-gercek-proje",
+    "lang": "tr",
+    "pillar": "web",
+    "hook": "Referans şeridiniz gerçek bir işe mi gidiyor?",
+    "idea": "Tıklanamayan logo dizisi, yapılmış bir projenin yerini tutmaz.",
+    "points": [
+      {"title": "Linki olan işi koyun", "text": "Ziyaretçi örneği açabiliyorsa o satır referanstır."},
+      {"title": "İzin yoksa adı yazmayın", "text": "Müşteri adı ve sonuç, ancak kullanma hakkınız varsa sayfada durur."},
+      {"title": "Sonuç uydurmayın", "text": "Ölçmediğiniz artışı projenin altına eklemeyin."},
+      {"title": "Yoksa yöntemi anlatın", "text": "Gösterilecek iş yokken sahte logo yerine nasıl çalıştığınızı yazın."}
+    ],
+    "hashtags": ["WebSitesi", "Referans", "Güven", "Marka", "GemAgency"]
+  },
+  {
+    "id": "software-tek-is",
+    "lang": "tr",
+    "pillar": "software",
+    "hook": "İlk yazılım sürümü tek bir işi çözüyor mu?",
+    "idea": "Platform vaadiyle açılan ilk sürüm, asıl işi erteler.",
+    "points": [
+      {"title": "Bir sıkışmayı seçin", "text": "Teklif, randevu veya stok. İlk ekran bunlardan yalnız birini bitirsin."},
+      {"title": "İkinci işi listeye yazın", "text": "Sonraki istek kaybolmasın ama ilk sürüme girmesin."},
+      {"title": "Elle yapılan hali yanına koyun", "text": "Yazılım, bugün Excel veya mesajla biten işin yerini almalı."},
+      {"title": "Bitmeden yeni modül açmayın", "text": "İlk iş günlük kullanılmadan ikinci ekrana geçmeyin."}
+    ],
+    "hashtags": ["ÖzelYazılım", "Ürün", "İşletme", "Yazılım", "GemAgency"]
+  },
+  {
+    "id": "software-form-kaydi",
+    "lang": "tr",
+    "pillar": "software",
+    "hook": "Form e-postada kalıyorsa satış ekibi onu görüyor mu?",
+    "idea": "Gelen kutusuna düşen talep, kimse sahip çıkmadan kaybolur.",
+    "points": [
+      {"title": "Tek listeye düşürün", "text": "Web formu, reklam formu ve telefon notu aynı listede birikmeli."},
+      {"title": "Sahip atanın", "text": "Her kaydın bir sorumlusu ve bir sonraki adımı olsun."},
+      {"title": "Aynı kişiyi iki kez açmayın", "text": "Telefon numarası varsa eski kayıtla eşleştirin."},
+      {"title": "Cevap süresini görün", "text": "Ne zaman düştüğü ile ne zaman dönüldüğü aynı satırda durmalı."}
+    ],
+    "hashtags": ["CRM", "ÖzelYazılım", "Satış", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "software-cift-yazim",
+    "lang": "tr",
+    "pillar": "software",
+    "hook": "Aynı müşteriyi iki yere elle mi yazıyorsunuz?",
+    "idea": "Çift yazılan kayıt, bir süre sonra iki farklı müşteriye dönüşür.",
+    "points": [
+      {"title": "İlk girişi tek yere alın", "text": "Sipariş bir yerde açılsın, diğeri oradan okusun."},
+      {"title": "Kopyalanan alanı bulun", "text": "Ad, telefon ve tutar iki kez giriliyorsa biri fazla."},
+      {"title": "Gece aktarımı kurmayın", "text": "Elle dosya taşımak, entegrasyonun ertelenmiş halidir."},
+      {"title": "Hata olursa kaynak belli olsun", "text": "Hangi sistemin güncel olduğu yazılı olmalı."}
+    ],
+    "hashtags": ["ÖzelYazılım", "Operasyon", "İşletme", "Veri", "GemAgency"]
+  },
+  {
+    "id": "software-yetki",
+    "lang": "tr",
+    "pillar": "software",
+    "hook": "Müşteri ile yönetici aynı ekranı mı görüyor?",
+    "idea": "Aynı panel, fiyatı ve iç notu yanlış kişiye açar.",
+    "points": [
+      {"title": "İki giriş ayırın", "text": "Müşteri kendi kaydını, ekip tüm işi görsün."},
+      {"title": "İç notu dışarı çıkarmayın", "text": "Teklifin hazırlık notu müşteri ekranında durmasın."},
+      {"title": "Silme hakkını sınırlayın", "text": "Herkes kayıt silebiliyorsa geçmiş de silinir."},
+      {"title": "Çıkan kişinin girişini kapatın", "text": "İşten ayrılan hesabı aynı gün kapatmak listenin parçası olsun."}
+    ],
+    "hashtags": ["ÖzelYazılım", "Yetki", "Güvenlik", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "software-olcum",
+    "lang": "tr",
+    "pillar": "software",
+    "hook": "Ölçmediğiniz bir işi yazılım hızlandırır mı?",
+    "idea": "Bugünkü adım belli değilse yeni ekran sadece o belirsizliği çoğaltır.",
+    "points": [
+      {"title": "Bugünkü süreyi yazın", "text": "İş şu an kaç adım ve kimin elinde, bunu not edin."},
+      {"title": "Tek ölçüt seçin", "text": "Süre, hata veya kaçan kayıt. Üçünü birden ilk sürümde kovalamayın."},
+      {"title": "Ekranı ölçüte göre sadeleştirin", "text": "Rapor, seçtiğiniz tek soruyu yanıtlamıyorsa erken."},
+      {"title": "Sayı uydurmayın", "text": "Yazılım vaadini henüz tutmadığınız bir yüzdeyle anlatmayın."}
+    ],
+    "hashtags": ["ÖzelYazılım", "Ölçüm", "Operasyon", "İşletme", "GemAgency"]
+  },
+  {
+    "id": "software-ayni-kayit",
+    "lang": "tr",
+    "pillar": "software",
+    "hook": "Reklam, site ve müşteri listesi aynı kaydı mı konuşuyor?",
+    "idea": "Üç sistem üç sayı veriyorsa rapor değil, üç ayrı hikâye vardır.",
+    "points": [
+      {"title": "Ortak bir kimlik verin", "text": "Form numarası reklam panelinde ve listede aynı kalsın."},
+      {"title": "Hangi sayının esas olduğuna karar verin", "text": "Toplantıda tek liste okunsun, diğerleri ona uysun."},
+      {"title": "Eksik kaydı gizlemeyin", "text": "Düşmeyen form, raporda sıfır diye değil, eksik diye görünsün."},
+      {"title": "Haftada bir eşleştirin", "text": "Üç ekranı yan yana açıp aynı günün kayıt sayısını karşılaştırın."}
+    ],
+    "hashtags": ["ÖzelYazılım", "Ölçüm", "Reklam", "CRM", "GemAgency"]
+  }
+]

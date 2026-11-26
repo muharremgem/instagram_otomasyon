@@ -1,0 +1,24 @@
+{
+  "slots": {
+    "2026-11-26": {
+      "topic_id": "seo-hiz",
+      "hook": "İyi yazılmış sayfa, geç açıldığı için mi geri düşer?",
+      "pillar": "seo",
+      "format": "carousel",
+      "template": null,
+      "status": "published",
+      "updated_at": "2026-11-26T18:04:35.924276+00:00",
+      "container_id": "17967084480239242",
+      "children": [
+        "17967084135239242",
+        "17967084153239242",
+        "17967084177239242",
+        "17967084249239242",
+        "17967084411239242",
+        "17967084462239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18380674729243056"
+    }
+  }
+}

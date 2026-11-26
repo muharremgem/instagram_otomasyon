@@ -1,0 +1,8 @@
+{
+  "publish_enabled": true,
+  "language": "tr",
+  "lookback_days": 30,
+  "graph_api_version": "v27.0",
+  "reel_frame_seconds": 4.3,
+  "carousel_slides": 6
+}

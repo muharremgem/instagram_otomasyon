@@ -1,0 +1,71 @@
+name: Instagram
+
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: demo dosya üretir, daily canlı kapıları açıksa yayınlar
+        type: choice
+        default: demo
+        options:
+          - demo
+          - daily
+
+concurrency:
+  group: instagram-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: FFmpeg ve Chrome
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg wget
+          wget -q -O /tmp/chrome.deb https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          sudo apt-get install -y /tmp/chrome.deb
+
+      - name: Kurulum kontrolü
+        run: python3 -m gem_ig doctor
+
+      - name: Demo
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'demo'
+        run: python3 -m gem_ig demo
+
+      - name: Günlük çalışma
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'daily')
+        env:
+          PUBLISH: ${{ vars.IG_PUBLISH }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+        run: python3 -m gem_ig run --publish
+
+      - name: Demo çıktısını sakla
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'demo'
+        uses: actions/upload-artifact@v4
+        with:
+          name: instagram-demo
+          path: output/demo
+          if-no-files-found: error
+
+      - name: Yayın defterini kaydet
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'daily')
+        run: |
+          git add data/ledger.json data/history.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="gem-agency-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Instagram yayın defterini güncelle"
+          git push
