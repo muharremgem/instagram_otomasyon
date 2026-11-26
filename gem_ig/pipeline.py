@@ -265,7 +265,8 @@ def _ensure_story(root, ledger, client, slot, day, topic, brand, settings, fmt, 
         _save_ledger(root, ledger)
         client.upload_reel_bytes(container_id, video)
     else:
-        image = render_story(topic, brand, folder / "story", theme)
+        total = 1 if fmt == "image" else 6
+        image = render_story(topic, brand, folder / "story", theme, total)
         public_url = client.upload_unpublished_photo(image)
         container_id = client.create_story_image(public_url)
         slot.update({"story_container_id": container_id, "story_status": "container_ready"})

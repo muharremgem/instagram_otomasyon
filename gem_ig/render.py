@@ -5,9 +5,17 @@ import subprocess
 from datetime import date
 from pathlib import Path
 
-from gem_ig.paths import PILLAR_LABELS, ROOT
+from gem_ig.paths import ROOT
 
 THEMES = ("atelier", "midnight", "split", "ticket")
+PILLS = {
+    "seo": "SEO İPUCU",
+    "geo": "GEO İPUCU",
+    "ads": "REKLAM İPUCU",
+    "brand": "MARKA İPUCU",
+    "web": "WEB İPUCU",
+    "software": "YAZILIM İPUCU",
+}
 
 HEX_COLOR = re.compile(r"^#[0-9a-fA-F]{6}$")
 
@@ -72,16 +80,27 @@ def stage_assets(build: Path) -> None:
     shutil.copy(ROOT / "assets" / "brand" / "logo.png", build / "logo.png")
 
 
+def accent(title: str) -> str:
+    words = str(title).split()
+    count = 1 if len(words) <= 3 else 2
+    if len(words) <= count:
+        return escape(title)
+    head = escape(" ".join(words[:-count]))
+    tail = escape(" ".join(words[-count:]))
+    return f'{head} <span class="hot">{tail}</span>'
+
+
 def stylesheet(brand: dict, width: int, height: int) -> str:
     orange = color(brand, "orange", "#ff3900")
-    navy = color(brand, "navy", "#2a284f")
-    ink = color(brand, "ink", "#1a1b1e")
-    blue = color(brand, "blue", "#2966be")
-    paper = color(brand, "paper", "#fef4f0")
     white = color(brand, "white", "#ffffff")
     display = brand.get("fonts", {}).get("display", "Livvic")
     body = brand.get("fonts", {}).get("body", "Nunito Sans")
-    title = 60 if height >= 1600 else (56 if height > width else 52)
+    if height >= 1600:
+        title_size = 64
+    elif height > width:
+        title_size = 60
+    else:
+        title_size = 58
     return f"""
 @font-face {{
   font-family: "Nunito Sans";
@@ -110,7 +129,7 @@ html, body {{
   width: {width}px;
   height: {height}px;
   overflow: hidden;
-  background: {ink};
+  background: #0c0c0e;
 }}
 .frame {{
   width: {width}px;
@@ -119,316 +138,230 @@ html, body {{
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  background: #0c0c0e;
+  color: {white};
   font-family: "{body}", "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
 }}
-.slab {{
+.rings {{
+  position: absolute;
+  width: 620px;
+  height: 620px;
+  right: -230px;
+  bottom: -230px;
+  border: 2px solid {orange};
+  border-radius: 50%;
+  opacity: 0.42;
+  z-index: 0;
+  pointer-events: none;
+}}
+.rings::before,
+.rings::after {{
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid {orange};
+}}
+.rings::before {{ inset: 86px; }}
+.rings::after {{ inset: 186px; }}
+.bar, .copyblock, .foot, .story-safe {{ position: relative; z-index: 1; }}
+.bar {{
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  padding: 64px 72px 0;
+  padding: 68px 72px 0;
 }}
-.top {{ display: flex; align-items: center; gap: 16px; min-width: 0; }}
+.pill {{
+  display: inline-flex;
+  align-items: center;
+  background: {orange};
+  color: {white};
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  font-size: 18px;
+  line-height: 1;
+  border-radius: 999px;
+  padding: 14px 22px;
+}}
 .mark {{
-  width: 78px;
-  height: 78px;
-  border-radius: 20px;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
   overflow: hidden;
-  flex: 0 0 auto;
+  border: 3px solid {orange};
   background: #000;
+  flex: 0 0 auto;
 }}
 .mark img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
-.brand {{
-  font-family: "{display}", sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  font-size: 22px;
-}}
-.sub {{ font-size: 18px; margin-top: 4px; }}
-.num {{
-  font-family: "{display}", sans-serif;
-  font-weight: 700;
-  line-height: 0.8;
-  letter-spacing: -0.04em;
-}}
-.pillar {{ display: none; }}
 .copyblock {{
   flex: 1;
+  min-height: 0;
   display: flex;
   flex-direction: column;
-  min-height: 0;
-  padding: 36px 72px 56px;
+  justify-content: center;
+  padding: 12px 76px 0;
+  overflow: hidden;
 }}
-.kicker {{
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 0;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  font-size: 18px;
-}}
-.dash {{
-  width: 28px;
-  height: 4px;
-  border-radius: 99px;
-  background: {orange};
-  display: inline-block;
-}}
-h1 {{
-  margin: 18px 0 0;
+.num {{ display: none; }}
+.kind-point .num {{
+  display: block;
   font-family: "{display}", sans-serif;
   font-weight: 700;
-  font-size: {title}px;
-  line-height: 1.08;
+  font-size: 108px;
+  line-height: 0.82;
+  letter-spacing: -0.045em;
+  color: {orange};
+  margin: 0 0 18px;
+}}
+h1 {{
+  margin: 0;
+  font-family: "{display}", sans-serif;
+  font-weight: 700;
+  font-size: {title_size}px;
+  line-height: 1.02;
   letter-spacing: -0.035em;
   max-width: 100%;
   overflow-wrap: break-word;
 }}
+.hot {{ color: {orange}; }}
 .copy {{
-  margin: 26px 0 0;
-  font-size: 30px;
-  line-height: 1.4;
-  max-width: 100%;
+  margin: 22px 0 0;
+  max-width: 920px;
+  font-size: 28px;
+  line-height: 1.38;
+  color: #b9b9c4;
   overflow-wrap: break-word;
 }}
-.foot {{
-  margin-top: auto;
+.list {{ display: none; }}
+.kind-cta .copy {{ display: none; }}
+.kind-cta .list {{
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 24px;
-  padding-top: 28px;
-  font-size: 20px;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 28px;
 }}
-.foot strong {{
-  font-family: "{display}", sans-serif;
-  font-size: 26px;
-  font-weight: 700;
-}}
-.window {{
-  margin-top: 8px;
-  background: {white};
-  color: {ink};
-  border-radius: 28px;
-  overflow: hidden;
-  border: 1px solid rgba(22, 18, 40, 0.08);
-  box-shadow: 0 22px 50px rgba(16, 12, 32, 0.16);
-}}
-.chrome-bar {{
-  height: 62px;
-  background: #efe8e2;
+.kind-cta h1 {{ font-size: 52px; }}
+.row {{
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 0 22px;
-}}
-.dot {{ width: 13px; height: 13px; border-radius: 50%; background: {orange}; display: inline-block; }}
-.dot:nth-child(2) {{ background: {navy}; }}
-.dot:nth-child(3) {{ background: {blue}; }}
-.url {{
-  margin-left: 12px;
-  background: {white};
-  border-radius: 999px;
-  padding: 8px 16px;
-  font-size: 18px;
-  color: #5c564f;
-}}
-.window-body {{ padding: 36px 40px 42px; }}
-.win-num {{
+  gap: 16px;
+  background: #17171b;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 16px 18px;
+  color: {white};
   font-family: "{display}", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.25;
+}}
+.badge {{
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: {orange};
+  color: {white};
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex: 0 0 auto;
+}}
+.foot {{
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 72px 60px;
+}}
+.swipe {{
+  font-family: "{display}", sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: {white};
+  border-bottom: 4px solid {orange};
+  line-height: 1.05;
+  padding-bottom: 1px;
+}}
+.kind-point .swipe {{ visibility: hidden; }}
+.kind-cta .count {{ display: none; }}
+.pager {{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}}
+.count {{
+  background: {orange};
+  color: {white};
+  font-weight: 800;
+  font-size: 20px;
+  border-radius: 999px;
+  padding: 10px 16px;
+  line-height: 1;
+}}
+.handle {{
+  color: #dedee6;
   font-weight: 700;
   font-size: 22px;
-  letter-spacing: 0.14em;
-  color: {orange};
 }}
-.window-body h2 {{
-  margin: 14px 0 0;
-  font-family: "{display}", sans-serif;
-  font-weight: 700;
-  font-size: 48px;
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  color: {ink};
-}}
-.window-body p {{
-  margin: 16px 0 0;
-  font-size: 28px;
-  line-height: 1.4;
-  color: #3c3844;
-}}
-.layout-deck .window {{ display: none; }}
-.layout-screen h1, .layout-screen .copy {{ display: none; }}
-.layout-screen.theme-atelier .num,
-.layout-screen.theme-midnight .num,
-.layout-screen.theme-ticket .num {{ display: none; }}
-
-.theme-atelier {{ background: #f4efe8; color: {navy}; }}
-.theme-atelier .brand {{ color: {navy}; }}
-.theme-atelier .sub {{ color: #6e6878; }}
-.theme-atelier .num {{ font-size: 132px; color: {orange}; }}
-.theme-atelier .kicker {{ color: {orange}; }}
-.theme-atelier h1 {{ color: {navy}; }}
-.theme-atelier .copy {{ color: #3a3646; }}
-.theme-atelier .foot {{ color: #6e6878; border-top: 1px solid rgba(42, 40, 79, 0.16); }}
-.theme-atelier .foot strong {{ color: {navy}; }}
-
-.theme-midnight {{ background: #12101c; color: {paper}; }}
-.theme-midnight::before {{
-  content: "";
-  position: absolute;
-  width: 640px;
-  height: 640px;
-  border: 1px solid rgba(255, 57, 0, 0.45);
-  border-radius: 50%;
-  right: -250px;
-  top: -210px;
-}}
-.theme-midnight .copyblock {{ position: relative; z-index: 1; }}
-.theme-midnight .brand, .theme-midnight h1, .theme-midnight .foot strong {{ color: {white}; }}
-.theme-midnight .sub, .theme-midnight .copy, .theme-midnight .foot {{ color: #d9d3ea; }}
-.theme-midnight .kicker {{ color: {orange}; }}
-.theme-midnight .num {{
-  position: absolute;
-  right: 36px;
-  bottom: 18px;
-  font-size: 200px;
-  color: transparent;
-  -webkit-text-stroke: 2px {orange};
-  z-index: 0;
-}}
-.theme-midnight .foot {{
-  justify-content: flex-start;
-  gap: 36px;
-  max-width: 68%;
-}}
-.theme-midnight.shape-reel .num {{ bottom: 170px; }}
-
-.theme-split {{
-  flex-direction: row;
-  background: #f6f1ea;
-  padding: 0;
-}}
-.theme-split .slab {{
-  width: 280px;
-  align-self: stretch;
+.shape-portrait .bar {{ padding: 84px 80px 0; }}
+.shape-portrait .copyblock {{ padding: 12px 84px 0; }}
+.shape-portrait .foot {{ padding: 20px 80px 72px; }}
+.shape-reel.layout-deck .bar {{ padding: 280px 96px 0; }}
+.shape-reel.layout-deck .copyblock {{ padding: 8px 96px 0; }}
+.shape-reel.layout-deck .foot {{ padding: 16px 96px 340px; }}
+.shape-reel.layout-deck .rings {{ bottom: 120px; right: -200px; }}
+.shape-reel.layout-deck h1 {{ font-size: 68px; }}
+.story-safe {{
+  height: 100%;
+  display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  padding: 48px 32px;
-  background: {orange};
-  color: {white};
+  justify-content: center;
+  padding: 280px 72px 300px;
+  gap: 34px;
 }}
-.theme-split .top {{ flex-direction: column; align-items: flex-start; gap: 16px; }}
-.theme-split .brand {{ letter-spacing: 0.06em; font-size: 22px; }}
-.theme-split .brand, .theme-split .sub {{ color: {white}; }}
-.theme-split .sub {{ opacity: 0.9; font-size: 16px; }}
-.theme-split .num {{
-  font-size: 104px;
-  color: {white};
-  margin: 24px 0;
-}}
-.theme-split .pillar {{
-  display: block;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  font-size: 18px;
-}}
-.theme-split .copyblock {{
-  background: #f6f1ea;
-  padding: 56px 52px 44px;
-}}
-.theme-split h1 {{ font-size: 46px; }}
-.theme-split .kicker {{ display: none; }}
-.theme-split h1 {{ color: {navy}; }}
-.theme-split .copy {{ color: #3a3646; }}
-.theme-split .foot {{ color: #6e6878; }}
-.theme-split .foot strong {{ color: {navy}; }}
-
-.theme-ticket {{
-  background: linear-gradient(145deg, {orange} 0%, #2a1848 46%, {navy} 100%);
-  padding: 42px;
-}}
-.theme-ticket .slab {{
-  background: #fbf7f2;
-  border-radius: 32px 32px 0 0;
-  padding: 48px 56px 0;
-}}
-.theme-ticket .copyblock {{
-  background: #fbf7f2;
-  border-radius: 0 0 32px 32px;
-  padding: 28px 56px 44px;
-}}
-.theme-ticket .brand {{ color: {navy}; }}
-.theme-ticket .sub {{ color: #6e6878; }}
-.theme-ticket .num {{
-  width: 116px;
-  height: 116px;
-  flex: 0 0 auto;
-  border-radius: 50%;
-  background: {orange};
-  color: {white};
+.story-top {{
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: 40px;
-  letter-spacing: 0;
+  justify-content: space-between;
 }}
-.theme-ticket .kicker {{ color: {orange}; }}
-.theme-ticket h1 {{ color: {navy}; }}
-.theme-ticket .copy {{ color: #3a3646; }}
-.theme-ticket .foot {{ color: #6e6878; border-top: 1px dashed rgba(255, 57, 0, 0.45); }}
-.theme-ticket .foot strong {{ color: {navy}; }}
-
-.shape-portrait .copy {{ font-size: 32px; }}
-.shape-portrait .slab {{ padding: 72px 80px 0; }}
-.shape-portrait .copyblock {{ padding: 28px 80px 72px; }}
-.shape-reel .num,
-.shape-reel .pillar {{ display: none; }}
-.shape-reel .slab {{ padding: 300px 100px 0; }}
-.shape-reel .copyblock {{
-  padding: 28px 100px 360px;
-  justify-content: center;
+.story-top .mark {{ width: 92px; height: 92px; }}
+.story-card {{
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  border-radius: 36px;
+  background: #101014;
+  padding: 34px 36px 28px;
 }}
-.shape-reel h1 {{ font-size: 58px; }}
-.shape-reel .copy {{ font-size: 32px; }}
-.shape-reel .foot {{ max-width: 100%; }}
-.shape-reel.theme-split {{
-  flex-direction: column;
-  background: #f6f1ea;
-  border-left: 22px solid {orange};
+.story-card .rings {{
+  width: 360px;
+  height: 360px;
+  right: -120px;
+  bottom: -130px;
 }}
-.shape-reel.theme-split .slab {{
-  width: auto;
-  flex-direction: row;
-  align-items: center;
-  justify-content: flex-start;
-  background: transparent;
-  padding: 300px 100px 0;
+.story-card .bar {{ padding: 0 0 26px; }}
+.story-card .mark {{ width: 70px; height: 70px; }}
+.story-card .pill {{ font-size: 15px; padding: 11px 16px; }}
+.story-card h1 {{ font-size: 48px; }}
+.story-card .copy {{ font-size: 24px; max-width: 100%; margin-top: 16px; }}
+.story-card .foot {{ padding: 28px 0 4px; }}
+.story-card .swipe {{ font-size: 24px; }}
+.story-out {{ text-align: center; }}
+.story-line {{
+  display: inline-block;
+  font-family: "{display}", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: {white};
+  border-bottom: 4px solid {orange};
+  line-height: 1.05;
 }}
-.shape-reel.theme-split .top {{ flex-direction: row; align-items: center; }}
-.shape-reel.theme-split .brand,
-.shape-reel.theme-split .sub {{ color: {navy}; }}
-.shape-reel.theme-split .copyblock {{
-  background: transparent;
-  padding: 28px 100px 360px;
-}}
-.shape-reel.theme-split .kicker {{ display: flex; }}
-.shape-reel.theme-split h1 {{ font-size: 58px; color: {navy}; }}
-.shape-reel.theme-midnight .num {{ display: none; }}
-.shape-reel.theme-ticket {{
-  padding: 270px 64px 300px;
-}}
-.shape-reel.theme-ticket .slab {{
-  padding: 40px 48px 0;
-  border-radius: 28px 28px 0 0;
-}}
-.shape-reel.theme-ticket .copyblock {{
-  padding: 24px 48px 40px;
-  border-radius: 0 0 28px 28px;
+.story-handle {{
+  margin-top: 16px;
+  font-weight: 700;
+  font-size: 26px;
+  color: #dedee6;
 }}
 """
 
@@ -445,6 +378,7 @@ def slide_document(
     body: str,
     index: int,
     total: int,
+    items: list[str] | None = None,
 ) -> str:
     chosen = theme if theme in THEMES else THEMES[0]
     if height >= 1600:
@@ -453,20 +387,56 @@ def slide_document(
         shape = "portrait"
     else:
         shape = "square"
-    layout = "screen" if mode == "screen" else "deck"
-    window = f"""
-    <div class="window">
-      <div class="chrome-bar">
-        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-        <span class="url">{escape(brand['website_display'])}</span>
+    layout = "story" if mode == "story" else "deck"
+    kind_name = kind if kind in {"cover", "point", "cta"} else "cover"
+    handle = escape(brand["instagram_handle"])
+    rows = "".join(
+        f'<div class="row"><span class="badge">{number}</span><span>{escape(item)}</span></div>'
+        for number, item in enumerate(items or [], start=1)
+    )
+    swipe = "Bunu kaydet" if kind_name == "cta" else "Kaydır →"
+    if layout == "story":
+        inner = f"""
+    <div class="story-safe">
+      <div class="story-top">
+        <div class="pill">YENİ GÖNDERİ</div>
+        <div class="mark"><img src="logo.png" alt=""></div>
       </div>
-      <div class="window-body">
-        <div class="win-num">{index:02d} / {total:02d}</div>
-        <h2>{escape(title)}</h2>
-        <p>{escape(body)}</p>
+      <div class="story-card">
+        <div class="rings"></div>
+        <div class="bar">
+          <div class="pill">{escape(kicker)}</div>
+          <div class="mark"><img src="logo.png" alt=""></div>
+        </div>
+        <h1>{accent(title)}</h1>
+        <p class="copy">{escape(body)}</p>
+        <footer class="foot">
+          <div class="swipe">Kaydır →</div>
+          <div class="pager"><span class="count">{index}/{total} →</span><span class="handle">@{handle}</span></div>
+        </footer>
       </div>
+      <div class="story-out">
+        <div class="story-line">Akışta kaydırın</div>
+        <div class="story-handle">@{handle}</div>
+      </div>
+    </div>"""
+    else:
+        inner = f"""
+    <div class="rings"></div>
+    <header class="bar">
+      <div class="pill">{escape(kicker)}</div>
+      <div class="mark"><img src="logo.png" alt=""></div>
+    </header>
+    <div class="copyblock">
+      <div class="num">{(index - 1):02d}</div>
+      <h1>{accent(title)}</h1>
+      <p class="copy">{escape(body)}</p>
+      <div class="list">{rows}</div>
     </div>
-    """
+    <footer class="foot">
+      <div class="swipe">{escape(swipe)}</div>
+      <div class="pager"><span class="count">{index}/{total} →</span><span class="handle">@{handle}</span></div>
+    </footer>"""
     return f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -474,28 +444,8 @@ def slide_document(
   <style>{stylesheet(brand, width, height)}</style>
 </head>
 <body>
-  <article class="frame theme-{chosen} shape-{shape} layout-{layout} kind-{escape(kind)}">
-    <div class="slab">
-      <div class="top">
-        <div class="mark"><img src="logo.png" alt=""></div>
-        <div>
-          <div class="brand">{escape(brand['name'])}</div>
-          <div class="sub">{escape(brand['subtitle'])}</div>
-        </div>
-      </div>
-      <div class="num">{index:02d}</div>
-      <div class="pillar">{escape(kicker)}</div>
-    </div>
-    <div class="copyblock">
-      <p class="kicker"><span class="dash"></span>{escape(kicker)}</p>
-      <h1>{escape(title)}</h1>
-      <p class="copy">{escape(body)}</p>
-      {window}
-      <footer class="foot">
-        <div><strong>{escape(brand['website_display'])}</strong><br>@{escape(brand['instagram_handle'])}</div>
-        <div>{index:02d} / {total:02d}</div>
-      </footer>
-    </div>
+  <article class="frame theme-{chosen} shape-{shape} layout-{layout} kind-{kind_name}">
+    {inner}
   </article>
 </body>
 </html>
@@ -551,12 +501,13 @@ def to_jpeg(png_path: Path, jpeg_path: Path, width: int, height: int) -> None:
 
 
 def frames_for(topic: dict, brand: dict, kind: str) -> list[dict]:
-    label = PILLAR_LABELS.get(topic["pillar"], topic["pillar"])
+    del brand
+    label = PILLS.get(topic["pillar"], "İPUCU")
     total = 6
     slides = [
         {
             "kind": "cover",
-            "kicker": f"{label} · bugün uygula",
+            "kicker": label,
             "title": topic["hook"],
             "body": topic["idea"],
             "index": 1,
@@ -577,9 +528,10 @@ def frames_for(topic: dict, brand: dict, kind: str) -> list[dict]:
     slides.append(
         {
             "kind": "cta",
-            "kicker": "Bu hafta kontrol edin",
-            "title": "Kendi hesabınızda bir adımı bugün uygulayın.",
-            "body": f"Ayrıntı ve hizmetler {brand['website_display']} adresinde.",
+            "kicker": "BU HAFTA",
+            "title": "Bugün bir adımı uygulayın.",
+            "body": "",
+            "items": [point["title"] for point in topic["points"]],
             "index": 6,
             "total": total,
         }
@@ -622,6 +574,7 @@ def render_slides(
                 body=slide["body"],
                 index=slide["index"],
                 total=slide["total"],
+                items=slide.get("items"),
             ),
             encoding="utf-8",
         )
@@ -635,12 +588,10 @@ def render_slides(
     return rendered
 
 
-def render_story(topic: dict, brand: dict, build: Path, theme: str) -> Path:
+def render_story(topic: dict, brand: dict, build: Path, theme: str, total: int = 6) -> Path:
     build.mkdir(parents=True, exist_ok=True)
     stage_assets(build)
-    cover = dict(frames_for(topic, brand, "deck")[0])
-    cover["index"] = 1
-    cover["total"] = 1
+    cover = frames_for(topic, brand, "deck")[0]
     html_path = build / "story.html"
     png_path = build / "story.png"
     jpeg_path = build / "story.jpg"
@@ -650,13 +601,13 @@ def render_story(topic: dict, brand: dict, build: Path, theme: str) -> Path:
             width=1080,
             height=1920,
             theme=theme,
-            mode="deck",
+            mode="story",
             kind=cover["kind"],
             kicker=cover["kicker"],
             title=cover["title"],
             body=cover["body"],
             index=1,
-            total=1,
+            total=total,
         ),
         encoding="utf-8",
     )
