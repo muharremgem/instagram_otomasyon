@@ -3,504 +3,2448 @@
     "id": "ads-form-boslugu",
     "lang": "tr",
     "pillar": "ads",
-    "hook": "Google Ads tıklama alıyor ama form neden gelmiyor?",
-    "idea": "Tıklama ile form aynı vaatte buluşmuyorsa bütçe sayfayı dolaşıp çıkar.",
+    "hook": "Google Ads tıklanıyor. Peki form nerede kayboluyor?",
+    "idea": "Reklamda “İstanbul’da ofis taşıma teklifi” gören biri, açılış sayfasında fiyat talep edebileceğini hemen anlamalı.",
     "points": [
-      {"title": "Reklam cümlesini ilk ekrana koyun", "text": "Reklamda söylediğiniz iş, açılan sayfanın ilk ekranında aynı kelimelerle durmalı."},
-      {"title": "Tek teklif, tek sayfa", "text": "Kampanyayı ana sayfaya değil, o teklif için yazılmış tek bir sayfaya indirin."},
-      {"title": "Formu ilk bakışta gösterin", "text": "Ziyaretçi kaydırmadan formun başlığını ve en az bir alanı görmeli."},
-      {"title": "Tıklamayı değil formu sayın", "text": "Panelde başarı ölçütünü tıklama değil, gönderilen form olarak seçin."}
+      {
+        "title": "Reklamla sayfayı eşleştirin",
+        "text": "Aranan hizmeti, lokasyonu ve teklifin kapsamını ilk ekranda gösterin."
+      },
+      {
+        "title": "Mobilde talep bırakın",
+        "text": "Teklif butonunu ve formu gerçek bir telefonda açın. Hata mesajlarını ve onay ekranını da görün."
+      },
+      {
+        "title": "Formun nerede terk edildiğini bulun",
+        "text": "Açılış sayfası ziyareti, form başlangıcı ve başarılı gönderimi ayrı ölçün."
+      },
+      {
+        "title": "Satış kalitesini ölçün",
+        "text": "Kaç kişinin forma ulaştığını ve kaç talebin teklif aşamasına geçtiğini birlikte izleyin."
+      }
     ],
-    "hashtags": ["GoogleAds", "DijitalPazarlama", "Reklam", "İşletme", "GemAgency"]
+    "hashtags": [
+      "GoogleAds",
+      "LandingPage",
+      "DönüşümOptimizasyonu",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den FORM yazıp açılış sayfanızı gönderin. Reklamla sayfa arasındaki ilk kontrol noktasını birlikte bulalım.",
+    "caption": "Google Ads tıklanıyor. Peki form nerede kayboluyor?\n\nReklamda “İstanbul’da ofis taşıma teklifi” gören biri, açılış sayfasında fiyat talep edebileceğini hemen anlamalı.\n\n• Aranan hizmeti, lokasyonu ve teklifin kapsamını ilk ekranda gösterin.\n• Teklif butonunu ve formu gerçek bir telefonda açın. Hata mesajlarını ve onay ekranını da görün.\n• Açılış sayfası ziyareti, form başlangıcı ve başarılı gönderimi ayrı ölçün.\n• Kaç kişinin forma ulaştığını ve kaç talebin teklif aşamasına geçtiğini birlikte izleyin.\n\nDM’den FORM yazıp açılış sayfanızı gönderin. Reklamla sayfa arasındaki ilk kontrol noktasını birlikte bulalım.\n\n#GoogleAds #LandingPage #DönüşümOptimizasyonu #GemAgency"
+  },
+  {
+    "id": "ads-form-boslugu-en",
+    "lang": "en",
+    "pillar": "ads",
+    "hook": "People click your Google Ads. Where do the leads drop off?",
+    "idea": "Someone clicking an “Office moving quote in Istanbul” ad should land on a page where getting that quote is the obvious next step.",
+    "points": [
+      {
+        "title": "Match the ad to the page",
+        "text": "Put the service, location and scope of the offer up front."
+      },
+      {
+        "title": "Submit a mobile enquiry",
+        "text": "Use a real phone to test the quote button, form errors and confirmation screen."
+      },
+      {
+        "title": "Find where people abandon the form",
+        "text": "Track landing page visits, form starts and successful submissions separately."
+      },
+      {
+        "title": "Measure sales quality",
+        "text": "Track who makes it to the form and how many enquiries progress to a quote."
+      }
+    ],
+    "hashtags": [
+      "GoogleAds",
+      "LandingPage",
+      "ConversionOptimization",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM FORM with your landing page. Let’s find the first place to check for drop-off.",
+    "caption": "People click your Google Ads. Where do the leads drop off?\n\nSomeone clicking an “Office moving quote in Istanbul” ad should land on a page where getting that quote is the obvious next step.\n\n• Put the service, location and scope of the offer up front.\n• Use a real phone to test the quote button, form errors and confirmation screen.\n• Track landing page visits, form starts and successful submissions separately.\n• Track who makes it to the form and how many enquiries progress to a quote.\n\nDM FORM with your landing page. Let’s find the first place to check for drop-off.\n\n#GoogleAds #LandingPage #ConversionOptimization #GemAgency"
   },
   {
     "id": "ads-tek-sayfa",
     "lang": "tr",
     "pillar": "ads",
-    "hook": "Beş hizmeti bir reklama sığdırınca hangisi akılda kalır?",
-    "idea": "Bir reklam bir işi anlatır. Diğer hizmetler ayrı kampanyanın işidir.",
+    "hook": "Bir reklamda beş hizmet varsa müşteri neye tıklıyor?",
+    "idea": "“Banyo tadilatı” arayan müşteriye komple inşaat kataloğu açarsanız, istediği teklifi bulmak ona kalır.",
     "points": [
-      {"title": "Hizmet başına bir kampanya", "text": "Web sitesi, reklam yönetimi ve SEO aynı görselde yarışmasın."},
-      {"title": "Başlıkta işi söyleyin", "text": "Marka sloganından önce müşterinin aradığı iş görünsün."},
-      {"title": "Buton da aynı işi söylesin", "text": "Detaylı bilgi yerine o hizmetin adını taşıyan bir sonraki adım yazın."},
-      {"title": "Diğer hizmeti altta bırakın", "text": "Sayfanın sonunda bağlantı olabilir. İlk ekranda ikinci teklif olmasın."}
+      {
+        "title": "Bir talebe odaklanın",
+        "text": "Reklam metnini müşterinin o anda aradığı hizmet etrafında kurun."
+      },
+      {
+        "title": "Kapsamı baştan gösterin",
+        "text": "İlk ekranda hizmeti, bölgeyi ve müşterinin ne isteyebileceğini yazın."
+      },
+      {
+        "title": "Butona somut bir iş verin",
+        "text": "“Daha fazla bilgi” yerine “Banyo tadilatı için teklif al” gibi bir eylem yazın."
+      },
+      {
+        "title": "Yapıyı talebe göre kurun",
+        "text": "Hizmetleri ayırırken arama niyetini, bütçeyi ve her teklifin aldığı dönüşüm hacmini birlikte değerlendirin."
+      }
     ],
-    "hashtags": ["MetaAds", "GoogleAds", "Reklam", "Pazarlama", "GemAgency"]
+    "hashtags": [
+      "GoogleAds",
+      "HizmetPazarlaması",
+      "AçılışSayfası",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den TEKLİF yazıp iki hizmetinizi paylaşın. Hangisi için ayrı bir açılış sayfası daha anlamlı, konuşalım.",
+    "caption": "Bir reklamda beş hizmet varsa müşteri neye tıklıyor?\n\n“Banyo tadilatı” arayan müşteriye komple inşaat kataloğu açarsanız, istediği teklifi bulmak ona kalır.\n\n• Reklam metnini müşterinin o anda aradığı hizmet etrafında kurun.\n• İlk ekranda hizmeti, bölgeyi ve müşterinin ne isteyebileceğini yazın.\n• “Daha fazla bilgi” yerine “Banyo tadilatı için teklif al” gibi bir eylem yazın.\n• Hizmetleri ayırırken arama niyetini, bütçeyi ve her teklifin aldığı dönüşüm hacmini birlikte değerlendirin.\n\nDM’den TEKLİF yazıp iki hizmetinizi paylaşın. Hangisi için ayrı bir açılış sayfası daha anlamlı, konuşalım.\n\n#GoogleAds #HizmetPazarlaması #AçılışSayfası #GemAgency"
+  },
+  {
+    "id": "ads-tek-sayfa-en",
+    "lang": "en",
+    "pillar": "ads",
+    "hook": "Five services in one ad. Which one is the customer clicking for?",
+    "idea": "Send someone searching for a bathroom remodel to a full construction catalogue and they have to find the offer themselves.",
+    "points": [
+      {
+        "title": "Focus on one enquiry",
+        "text": "Build the ad around the service the customer is looking for right now."
+      },
+      {
+        "title": "Show the scope up front",
+        "text": "State the service, the area you cover and what the customer can request."
+      },
+      {
+        "title": "Give the button a clear job",
+        "text": "Use a specific action like “Get a bathroom remodel quote.”"
+      },
+      {
+        "title": "Structure around demand",
+        "text": "Use search intent, budget and conversion volume to decide how far to split your offers."
+      }
+    ],
+    "hashtags": [
+      "GoogleAds",
+      "ServiceMarketing",
+      "LandingPage",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM OFFER with two of your services. Let’s discuss which one deserves its own landing page.",
+    "caption": "Five services in one ad. Which one is the customer clicking for?\n\nSend someone searching for a bathroom remodel to a full construction catalogue and they have to find the offer themselves.\n\n• Build the ad around the service the customer is looking for right now.\n• State the service, the area you cover and what the customer can request.\n• Use a specific action like “Get a bathroom remodel quote.”\n• Use search intent, budget and conversion volume to decide how far to split your offers.\n\nDM OFFER with two of your services. Let’s discuss which one deserves its own landing page.\n\n#GoogleAds #ServiceMarketing #LandingPage #GemAgency"
   },
   {
     "id": "ads-hedef-daralt",
     "lang": "tr",
     "pillar": "ads",
-    "hook": "Ucuz tıklama, doğru işletmeye gitmiyor olabilir mi?",
-    "idea": "Herkese açık reklam ucuz görünür. Teklif yanlış kişiye gidince form gelmez.",
+    "hook": "Ucuz tıklama pahalı müşteriye dönüşebilir.",
+    "idea": "5.000 TL harcayıp 50 form ve 5 uygun talep aldığınız örnekte form maliyeti 100 TL, nitelikli talep maliyeti 1.000 TL.",
     "points": [
-      {"title": "Şehri ve işi birlikte yazın", "text": "Hizmet verdiğiniz yer ile aranan iş aynı hedefte durmalı."},
-      {"title": "İlgi alanını tek bırakın", "text": "Onlarca ilgi alanı eklemek kitleyi büyütür, niyeti seyreltir."},
-      {"title": "Dışlamayı da yazın", "text": "İş arayan, öğrenci veya rakip araması gibi istemediğiniz kitleyi çıkarın."},
-      {"title": "Üç gün sonra arama terimine bakın", "text": "Gelen aramalar teklifinizle aynı değilse kelimeleri durdurun."}
+      {
+        "title": "Arama terimlerine bakın",
+        "text": "Google Ads’te reklamı tetikleyen gerçek sorguları inceleyin."
+      },
+      {
+        "title": "Alakasız sorguları eleyin",
+        "text": "İş ilanıyla ilgisi olmayan bir hizmette “iş ilanı” gibi terimleri negatif anahtar kelime olarak değerlendirin."
+      },
+      {
+        "title": "Hizmet bölgesini kontrol edin",
+        "text": "Formdaki şehirleri hedeflediğiniz bölgelerle karşılaştırın."
+      },
+      {
+        "title": "Meta’da satış geri bildirimini kullanın",
+        "text": "Reklamları, satış ekibinin uygun bulduğu taleplerle karşılaştırın."
+      }
     ],
-    "hashtags": ["ReklamHedefleme", "GoogleAds", "MetaAds", "İşletme", "GemAgency"]
+    "hashtags": [
+      "GoogleAds",
+      "MetaAds",
+      "NitelikliLead",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den TRAFİK yazıp en çok reklam verdiğiniz hizmeti paylaşın. Talep kalitesini nereden kontrol edebileceğinizi konuşalım.",
+    "caption": "Ucuz tıklama pahalı müşteriye dönüşebilir.\n\n5.000 TL harcayıp 50 form ve 5 uygun talep aldığınız örnekte form maliyeti 100 TL, nitelikli talep maliyeti 1.000 TL.\n\n• Google Ads’te reklamı tetikleyen gerçek sorguları inceleyin.\n• İş ilanıyla ilgisi olmayan bir hizmette “iş ilanı” gibi terimleri negatif anahtar kelime olarak değerlendirin.\n• Formdaki şehirleri hedeflediğiniz bölgelerle karşılaştırın.\n• Reklamları, satış ekibinin uygun bulduğu taleplerle karşılaştırın.\n\nDM’den TRAFİK yazıp en çok reklam verdiğiniz hizmeti paylaşın. Talep kalitesini nereden kontrol edebileceğinizi konuşalım.\n\n#GoogleAds #MetaAds #NitelikliLead #GemAgency"
+  },
+  {
+    "id": "ads-hedef-daralt-en",
+    "lang": "en",
+    "pillar": "ads",
+    "hook": "Cheap clicks can get expensive once you count qualified leads.",
+    "idea": "Spend $500 on 50 forms with only five qualified enquiries and you’re paying $10 per form and $100 per qualified lead.",
+    "points": [
+      {
+        "title": "Read the search terms",
+        "text": "In Google Ads, look at the actual queries that triggered your ads."
+      },
+      {
+        "title": "Filter out irrelevant queries",
+        "text": "For a service business, terms such as “jobs” may be candidates for negative keywords."
+      },
+      {
+        "title": "Check your service area",
+        "text": "Compare the locations on submitted forms with the areas you serve."
+      },
+      {
+        "title": "Use sales feedback on Meta",
+        "text": "Compare performance by ad with the leads your sales team actually qualifies."
+      }
+    ],
+    "hashtags": [
+      "GoogleAds",
+      "MetaAds",
+      "LeadQuality",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM TRAFFIC with the service you advertise most. Let’s talk through where to check lead quality.",
+    "caption": "Cheap clicks can get expensive once you count qualified leads.\n\nSpend $500 on 50 forms with only five qualified enquiries and you’re paying $10 per form and $100 per qualified lead.\n\n• In Google Ads, look at the actual queries that triggered your ads.\n• For a service business, terms such as “jobs” may be candidates for negative keywords.\n• Compare the locations on submitted forms with the areas you serve.\n• Compare performance by ad with the leads your sales team actually qualifies.\n\nDM TRAFFIC with the service you advertise most. Let’s talk through where to check lead quality.\n\n#GoogleAds #MetaAds #LeadQuality #GemAgency"
   },
   {
     "id": "ads-ilk-uc-saniye",
     "lang": "tr",
     "pillar": "ads",
-    "hook": "Reklam videosu logo ile açılırsa izleyici neden kalsın?",
-    "idea": "İlk saniyeler soruyu sorar. Logo ve hizmet listesi sonra gelir.",
+    "hook": "İlk üç saniyeye teklifinizi mi, logonuzu mu koydunuz?",
+    "idea": "Bir çatı firması için tavandaki su lekesini göstermek, müşterinin dikkatini tam yaşadığı sorunla yakalar.",
     "points": [
-      {"title": "İlk karede soru olsun", "text": "Müşterinin kendi ağzıyla soracağı cümleyi ekrana yazın."},
-      {"title": "Sesi kapatınca da anlaşılsın", "text": "Kısa altyazı, konuşmadan da vaadi taşısın."},
-      {"title": "Tek sahne, tek iş", "text": "Üç hizmeti peş peşe saymak yerine bir kontrol adımı gösterin."},
-      {"title": "Son karede tek adres", "text": "Kapanışta web sitesi ya da profil. İkisi birden kalabalık eder."}
+      {
+        "title": "Sorunu ilk karede gösterin",
+        "text": "“Tavandaki bu leke her yağmurdan sonra büyüyor mu?” gibi sahneye uygun bir giriş yazın."
+      },
+      {
+        "title": "Sessiz izlemeyi hesaba katın",
+        "text": "Altyazıyı kısa tutun ve arayüzün kapatmayacağı alana yerleştirin."
+      },
+      {
+        "title": "Bir örnekle ilerleyin",
+        "text": "Uzmanın neyi kontrol ettiğini, izinli bir iş görüntüsüyle gösterin."
+      },
+      {
+        "title": "Kapanışta bir adım isteyin",
+        "text": "“Çatı kontrolü için fiyat iste” gibi net bir eylemle bitirin."
+      }
     ],
-    "hashtags": ["Reels", "ReklamVideosu", "MetaAds", "İçerik", "GemAgency"]
+    "hashtags": [
+      "Reels",
+      "ReklamKreatifi",
+      "MetaAds",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den REELS yazıp hizmetinizi paylaşın. Videonuzun ilk karesinde ne gösterebileceğinizi konuşalım.",
+    "caption": "İlk üç saniyeye teklifinizi mi, logonuzu mu koydunuz?\n\nBir çatı firması için tavandaki su lekesini göstermek, müşterinin dikkatini tam yaşadığı sorunla yakalar.\n\n• “Tavandaki bu leke her yağmurdan sonra büyüyor mu?” gibi sahneye uygun bir giriş yazın.\n• Altyazıyı kısa tutun ve arayüzün kapatmayacağı alana yerleştirin.\n• Uzmanın neyi kontrol ettiğini, izinli bir iş görüntüsüyle gösterin.\n• “Çatı kontrolü için fiyat iste” gibi net bir eylemle bitirin.\n\nDM’den REELS yazıp hizmetinizi paylaşın. Videonuzun ilk karesinde ne gösterebileceğinizi konuşalım.\n\n#Reels #ReklamKreatifi #MetaAds #GemAgency"
+  },
+  {
+    "id": "ads-ilk-uc-saniye-en",
+    "lang": "en",
+    "pillar": "ads",
+    "hook": "What do viewers get in the first three seconds?",
+    "idea": "For a roofing company, opening on a ceiling water stain gives viewers an immediate reason to pay attention.",
+    "points": [
+      {
+        "title": "Show the problem in frame one",
+        "text": "Open with a line that fits the scene, such as “Does that ceiling stain grow every time it rains?”"
+      },
+      {
+        "title": "Plan for sound-off viewing",
+        "text": "Keep captions brief and away from on-screen interface elements."
+      },
+      {
+        "title": "Show one real example",
+        "text": "Use project footage you have permission to share and show what the specialist checks."
+      },
+      {
+        "title": "End with one action",
+        "text": "Close with a specific next step such as “Request a roof inspection quote.”"
+      }
+    ],
+    "hashtags": [
+      "Reels",
+      "AdCreative",
+      "MetaAds",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM REELS with your service. Let’s talk about what to show in the first frame.",
+    "caption": "What do viewers get in the first three seconds?\n\nFor a roofing company, opening on a ceiling water stain gives viewers an immediate reason to pay attention.\n\n• Open with a line that fits the scene, such as “Does that ceiling stain grow every time it rains?”\n• Keep captions brief and away from on-screen interface elements.\n• Use project footage you have permission to share and show what the specialist checks.\n• Close with a specific next step such as “Request a roof inspection quote.”\n\nDM REELS with your service. Let’s talk about what to show in the first frame.\n\n#Reels #AdCreative #MetaAds #GemAgency"
   },
   {
     "id": "ads-piksel-olay",
     "lang": "tr",
     "pillar": "ads",
-    "hook": "Form doluyor ama reklam paneli satış görmüyor mu?",
-    "idea": "Yanlış olay sayılırsa bütçe, işe yaramayan tıklamaya akar.",
+    "hook": "CRM’de 10 talep var. Meta’da 20. Hangisini raporluyorsunuz?",
+    "idea": "Bir form hem buton tıklamasında hem başarılı gönderimde sayılıyorsa kampanya raporu gerçekte olduğundan iyi görünebilir.",
     "points": [
-      {"title": "Sayfa görüntülemeyi başarı sanmayın", "text": "Optimizasyon olayınız formun gönderildiği an olmalı."},
-      {"title": "Test kaydı gönderin", "text": "Kendi formunuzu doldurup panelde o kaydın düştüğünü görün."},
-      {"title": "Çift sayımı kontrol edin", "text": "Aynı form hem teşekkür sayfasında hem butonda sayılıyorsa rakam şişer."},
-      {"title": "Tarayıcı keserse sunucuya sorun", "text": "Dönüşüm sunucu tarafından da gidebiliyorsa pikselle aynı olayı eşleştirin."}
+      {
+        "title": "Başarılı gönderimi ölçün",
+        "text": "Lead olayını formun gerçekten kabul edildiği anda tetikleyin."
+      },
+      {
+        "title": "Test talebini uçtan uca izleyin",
+        "text": "Formu gönderin, CRM kaydını ve Meta Olay Yöneticisi’ndeki test olayını kontrol edin."
+      },
+      {
+        "title": "Çift sayımı kontrol edin",
+        "text": "Meta Pixel ve Conversions API aynı olayı gönderiyorsa olay adı ve olay kimliği eşleşmeli."
+      },
+      {
+        "title": "Satışı ayrı takip edin",
+        "text": "Form, nitelikli talep ve satış farklı aşamalar. Raporunuzda her birine ayrı yer açın."
+      }
     ],
-    "hashtags": ["ConversionAPI", "MetaAds", "GoogleAds", "Ölçüm", "GemAgency"]
+    "hashtags": [
+      "MetaPixel",
+      "ConversionsAPI",
+      "DönüşümTakibi",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den PİKSEL yazıp kullandığınız form altyapısını paylaşın. İlk kontrolü nerede yapacağınızı konuşalım.",
+    "caption": "CRM’de 10 talep var. Meta’da 20. Hangisini raporluyorsunuz?\n\nBir form hem buton tıklamasında hem başarılı gönderimde sayılıyorsa kampanya raporu gerçekte olduğundan iyi görünebilir.\n\n• Lead olayını formun gerçekten kabul edildiği anda tetikleyin.\n• Formu gönderin, CRM kaydını ve Meta Olay Yöneticisi’ndeki test olayını kontrol edin.\n• Meta Pixel ve Conversions API aynı olayı gönderiyorsa olay adı ve olay kimliği eşleşmeli.\n• Form, nitelikli talep ve satış farklı aşamalar. Raporunuzda her birine ayrı yer açın.\n\nDM’den PİKSEL yazıp kullandığınız form altyapısını paylaşın. İlk kontrolü nerede yapacağınızı konuşalım.\n\n#MetaPixel #ConversionsAPI #DönüşümTakibi #GemAgency"
+  },
+  {
+    "id": "ads-piksel-olay-en",
+    "lang": "en",
+    "pillar": "ads",
+    "hook": "Ten leads in the CRM. Twenty in Meta. What are you reporting?",
+    "idea": "If a form is counted on both the button click and the successful submission, campaign results can look better than they are.",
+    "points": [
+      {
+        "title": "Track successful submissions",
+        "text": "Trigger the Lead event when the form is successfully accepted."
+      },
+      {
+        "title": "Trace a test lead end to end",
+        "text": "Submit the form and confirm the CRM record and the test event in Meta Events Manager."
+      },
+      {
+        "title": "Check event deduplication",
+        "text": "If Meta Pixel and the Conversions API send the same event, match the event name and event ID."
+      },
+      {
+        "title": "Track sales as a separate step",
+        "text": "Give submissions, qualified leads and closed sales their own rows in reporting."
+      }
+    ],
+    "hashtags": [
+      "MetaPixel",
+      "ConversionsAPI",
+      "ConversionTracking",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM PIXEL with the form platform you use. Let’s talk through the first tracking check.",
+    "caption": "Ten leads in the CRM. Twenty in Meta. What are you reporting?\n\nIf a form is counted on both the button click and the successful submission, campaign results can look better than they are.\n\n• Trigger the Lead event when the form is successfully accepted.\n• Submit the form and confirm the CRM record and the test event in Meta Events Manager.\n• If Meta Pixel and the Conversions API send the same event, match the event name and event ID.\n• Give submissions, qualified leads and closed sales their own rows in reporting.\n\nDM PIXEL with the form platform you use. Let’s talk through the first tracking check.\n\n#MetaPixel #ConversionsAPI #ConversionTracking #GemAgency"
   },
   {
     "id": "ads-butce-topla",
     "lang": "tr",
     "pillar": "ads",
-    "hook": "Günlük bütçeyi on kampanyaya bölmek neden öğrenmeyi durdurur?",
-    "idea": "Az parça, çok kampanya olunca hiçbir teklif yeterince görünmez.",
+    "hook": "Kampanya başına bütçeniz bir karar vermeye yetiyor mu?",
+    "idea": "Günlük 1.000 TL’yi eşit şekilde on kampanyaya böldüğünüz örnekte her biri 100 TL alır. Nitelikli talep maliyetiniz 500 TL civarındaysa anlamlı bir karşılaştırma zaman alır.",
     "points": [
-      {"title": "Önce bir teklifi büyütün", "text": "Çalışan tek kampanya, aynı anda açılmış beş taslaktan değerlidir."},
-      {"title": "Benzer reklam setlerini birleştirin", "text": "Aynı sayfaya giden kopya setler birbirinin bütçesini yer."},
-      {"title": "Erken kapatmayın", "text": "Bir gün zayıf diye kampanyayı silmek, öğrenilen kitleyi de siler."},
-      {"title": "Yeni fikri ayrı deneyin", "text": "Yeni başlığı çalışan kampanyanın içine gömmeyin. Ayrı ve küçük tutun."}
+      {
+        "title": "Bütçeyi satış önceliğiyle başlatın",
+        "text": "Önce kapasiteniz ve kârlılığınız açısından öncelikli hizmete kaynak ayırın."
+      },
+      {
+        "title": "Benzer yapıları gözden geçirin",
+        "text": "Aynı hedefe, teklife ve kitleye giden reklam setlerini ayırmak için bir nedeniniz olmalı."
+      },
+      {
+        "title": "Karar penceresini planlayın",
+        "text": "Bir günlük sonuca göre hareket etmeden önce harcamayı, örneklem hacmini ve dönüşüm gecikmesini kontrol edin."
+      },
+      {
+        "title": "Bir değişkeni test edin",
+        "text": "Yeni görseli denerken teklif ve sayfayı sabit tutun."
+      }
     ],
-    "hashtags": ["ReklamBütçesi", "GoogleAds", "MetaAds", "İşletme", "GemAgency"]
+    "hashtags": [
+      "ReklamBütçesi",
+      "GoogleAds",
+      "MetaAds",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den BÜTÇE yazıp kaç kampanya yönettiğinizi ve reklam önceliğinizi paylaşın. Bütçenin nerede parçalandığına bakalım.",
+    "caption": "Kampanya başına bütçeniz bir karar vermeye yetiyor mu?\n\nGünlük 1.000 TL’yi eşit şekilde on kampanyaya böldüğünüz örnekte her biri 100 TL alır. Nitelikli talep maliyetiniz 500 TL civarındaysa anlamlı bir karşılaştırma zaman alır.\n\n• Önce kapasiteniz ve kârlılığınız açısından öncelikli hizmete kaynak ayırın.\n• Aynı hedefe, teklife ve kitleye giden reklam setlerini ayırmak için bir nedeniniz olmalı.\n• Bir günlük sonuca göre hareket etmeden önce harcamayı, örneklem hacmini ve dönüşüm gecikmesini kontrol edin.\n• Yeni görseli denerken teklif ve sayfayı sabit tutun.\n\nDM’den BÜTÇE yazıp kaç kampanya yönettiğinizi ve reklam önceliğinizi paylaşın. Bütçenin nerede parçalandığına bakalım.\n\n#ReklamBütçesi #GoogleAds #MetaAds #GemAgency"
+  },
+  {
+    "id": "ads-butce-topla-en",
+    "lang": "en",
+    "pillar": "ads",
+    "hook": "Is each campaign getting enough budget to make a decision?",
+    "idea": "Split $100 a day evenly across ten campaigns and each gets $10. If qualified leads usually cost about $50, it will take time to make a meaningful comparison.",
+    "points": [
+      {
+        "title": "Start with sales priorities",
+        "text": "Fund the service that makes the most sense for your capacity and margins."
+      },
+      {
+        "title": "Review overlapping ad sets",
+        "text": "Have a clear reason to split ad sets that share the same goal, offer and audience."
+      },
+      {
+        "title": "Plan your decision window",
+        "text": "Check spend, sample size and conversion lag before acting on a single day of results."
+      },
+      {
+        "title": "Test one variable",
+        "text": "Keep the offer and page consistent when you’re testing a new creative."
+      }
+    ],
+    "hashtags": [
+      "AdBudget",
+      "GoogleAds",
+      "MetaAds",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM BUDGET with your campaign count and advertising priority. Let’s look at where the budget is spread thin.",
+    "caption": "Is each campaign getting enough budget to make a decision?\n\nSplit $100 a day evenly across ten campaigns and each gets $10. If qualified leads usually cost about $50, it will take time to make a meaningful comparison.\n\n• Fund the service that makes the most sense for your capacity and margins.\n• Have a clear reason to split ad sets that share the same goal, offer and audience.\n• Check spend, sample size and conversion lag before acting on a single day of results.\n• Keep the offer and page consistent when you’re testing a new creative.\n\nDM BUDGET with your campaign count and advertising priority. Let’s look at where the budget is spread thin.\n\n#AdBudget #GoogleAds #MetaAds #GemAgency"
   },
   {
     "id": "seo-niyet",
     "lang": "tr",
     "pillar": "seo",
-    "hook": "Kelime sıralamada ama arayan kişi müşteri mi?",
-    "idea": "Sıra, niyet tutmuyorsa trafik getirir, iş getirmez.",
+    "hook": "Google’da üst sıradasınız. Peki sizi bulan kişi ne arıyor?",
+    "idea": "“Mutfak tadilatı kaç gün sürer?” ile “Ankara mutfak tadilatı fiyat teklifi” aynı işi anlatır. Müşteri ise iki farklı karar aşamasındadır.",
     "points": [
-      {"title": "Aramayı üç gruba ayırın", "text": "Bilgi arayan, fiyat soran ve hizmet satın almak üzere olan aynı sayfaya çıkmamalı."},
-      {"title": "Sayfa vaadi aramayla aynı olsun", "text": "Başlıkta yazan iş, sayfanın ilk paragrafında da yapılabilen iş olarak durmalı."},
-      {"title": "Fiyat aramasına fiyat yolu", "text": "Fiyat soran kişiye yalnızca ajans hikâyesi göstermek aramayı kaçırır."},
-      {"title": "Bilgi yazısını satışa zorlamayın", "text": "Rehber yazının sonunda ilgili hizmete tek bir bağlantı yeter."}
+      {
+        "title": "Sorguları gruplandırın",
+        "text": "Search Console’da bilgi, karşılaştırma ve teklif odaklı aramaları ayırın."
+      },
+      {
+        "title": "Rehberle soruyu cevaplayın",
+        "text": "Süreyi etkileyen işleri ve gecikme nedenlerini örnekle açıklayın."
+      },
+      {
+        "title": "Fiyat aramasına kapsam verin",
+        "text": "Uygunsa aralık paylaşın. Değişken fiyatlarda maliyeti belirleyen kalemleri açıklayın."
+      },
+      {
+        "title": "Talebi sayfaya bağlayın",
+        "text": "Hizmet sayfasının getirdiği teklif taleplerini ve satış ekibinin uygun bulduğu kayıtları takip edin."
+      }
     ],
-    "hashtags": ["SEO", "AramaNiyeti", "İçerik", "İşletme", "GemAgency"]
+    "hashtags": [
+      "SEO",
+      "AramaNiyeti",
+      "SearchConsole",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den NİYET yazıp sıralandığınız bir sorguyu paylaşın. O sorgu için hangi sayfanın daha iyi çalışacağını konuşalım.",
+    "caption": "Google’da üst sıradasınız. Peki sizi bulan kişi ne arıyor?\n\n“Mutfak tadilatı kaç gün sürer?” ile “Ankara mutfak tadilatı fiyat teklifi” aynı işi anlatır. Müşteri ise iki farklı karar aşamasındadır.\n\n• Search Console’da bilgi, karşılaştırma ve teklif odaklı aramaları ayırın.\n• Süreyi etkileyen işleri ve gecikme nedenlerini örnekle açıklayın.\n• Uygunsa aralık paylaşın. Değişken fiyatlarda maliyeti belirleyen kalemleri açıklayın.\n• Hizmet sayfasının getirdiği teklif taleplerini ve satış ekibinin uygun bulduğu kayıtları takip edin.\n\nDM’den NİYET yazıp sıralandığınız bir sorguyu paylaşın. O sorgu için hangi sayfanın daha iyi çalışacağını konuşalım.\n\n#SEO #AramaNiyeti #SearchConsole #GemAgency"
+  },
+  {
+    "id": "seo-niyet-en",
+    "lang": "en",
+    "pillar": "seo",
+    "hook": "You rank well on Google. What did the visitor come for?",
+    "idea": "“How long does a kitchen remodel take?” and “Kitchen remodel quote in Ankara” are about the same service at very different stages of the buying journey.",
+    "points": [
+      {
+        "title": "Group your queries",
+        "text": "In Search Console, distinguish research, comparison and quote-driven searches."
+      },
+      {
+        "title": "Answer the question in a guide",
+        "text": "Explain what affects the timeline and give examples of common delays."
+      },
+      {
+        "title": "Give pricing searches useful context",
+        "text": "Share a range when you can. For variable pricing, explain what drives the quote."
+      },
+      {
+        "title": "Connect pages to enquiries",
+        "text": "Track the quote requests each service page generates and the ones your sales team qualifies."
+      }
+    ],
+    "hashtags": [
+      "SEO",
+      "SearchIntent",
+      "SearchConsole",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM INTENT with a query you rank for. Let’s discuss which page would serve that search best.",
+    "caption": "You rank well on Google. What did the visitor come for?\n\n“How long does a kitchen remodel take?” and “Kitchen remodel quote in Ankara” are about the same service at very different stages of the buying journey.\n\n• In Search Console, distinguish research, comparison and quote-driven searches.\n• Explain what affects the timeline and give examples of common delays.\n• Share a range when you can. For variable pricing, explain what drives the quote.\n• Track the quote requests each service page generates and the ones your sales team qualifies.\n\nDM INTENT with a query you rank for. Let’s discuss which page would serve that search best.\n\n#SEO #SearchIntent #SearchConsole #GemAgency"
   },
   {
     "id": "seo-baslik-sozu",
     "lang": "tr",
     "pillar": "seo",
-    "hook": "Title tıklanıyor, sayfa o sözü tutuyor mu?",
-    "idea": "Tıklanan başlık ile açılan ekran farklıysa ziyaretçi geri döner.",
+    "hook": "Google’da “fiyatlar” yazıyor. Sayfanızda fiyatla ilgili ne var?",
+    "idea": "Arama sonucunda fiyat sözü veriyorsanız, ziyaretçi sayfada bir aralık, maliyet kalemleri veya net bir teklif süreci arar.",
     "points": [
-      {"title": "Başlıkta iş ve yer olsun", "text": "Ne yaptığınız ve kime yaptığınız, süslü slogandan önce gelsin."},
-      {"title": "İlk ekran başlığı tekrarlasın", "text": "Arama sonucundaki cümle, sayfada da ilk bakışta görünmeli."},
-      {"title": "Her sayfaya ayrı title", "text": "Tüm hizmetlerde aynı başlık, aramanın hangi sayfayı seçeceğini belirsizleştirir."},
-      {"title": "Tıklama sonrası ilk kaydırmaya bakın", "text": "Kişi hemen çıkıyorsa metni değil, vaadi hizalayın."}
+      {
+        "title": "Sayfanın konusunu başlığa taşıyın",
+        "text": "SEO başlığında hizmeti, anlamlıysa lokasyonu ve sayfanın sunduğu bilgiyi yazın."
+      },
+      {
+        "title": "Birbirini tamamlasın",
+        "text": "SEO başlığı ile sayfadaki ana başlık aynı beklentiyi karşılasın."
+      },
+      {
+        "title": "Her sayfaya özgü yazın",
+        "text": "Beş hizmet sayfasına tek bir başlık şablonunu olduğu gibi kopyalamayın."
+      },
+      {
+        "title": "Sorgu ile sayfayı yan yana açın",
+        "text": "Search Console’da sorguyu ve tıklanan sayfayı kontrol edin. Ardından mobilde ilk ekrana bakın."
+      }
     ],
-    "hashtags": ["SEO", "Title", "WebSitesi", "İçerik", "GemAgency"]
+    "hashtags": [
+      "SEO",
+      "TitleTag",
+      "SearchConsole",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den BAŞLIK yazıp bir sayfa gönderin. Arama sonucunda verilen sözü sayfada nerede karşılayabileceğinizi konuşalım.",
+    "caption": "Google’da “fiyatlar” yazıyor. Sayfanızda fiyatla ilgili ne var?\n\nArama sonucunda fiyat sözü veriyorsanız, ziyaretçi sayfada bir aralık, maliyet kalemleri veya net bir teklif süreci arar.\n\n• SEO başlığında hizmeti, anlamlıysa lokasyonu ve sayfanın sunduğu bilgiyi yazın.\n• SEO başlığı ile sayfadaki ana başlık aynı beklentiyi karşılasın.\n• Beş hizmet sayfasına tek bir başlık şablonunu olduğu gibi kopyalamayın.\n• Search Console’da sorguyu ve tıklanan sayfayı kontrol edin. Ardından mobilde ilk ekrana bakın.\n\nDM’den BAŞLIK yazıp bir sayfa gönderin. Arama sonucunda verilen sözü sayfada nerede karşılayabileceğinizi konuşalım.\n\n#SEO #TitleTag #SearchConsole #GemAgency"
+  },
+  {
+    "id": "seo-baslik-sozu-en",
+    "lang": "en",
+    "pillar": "seo",
+    "hook": "Your Google result says “pricing.” Does the page deliver?",
+    "idea": "If the search result promises pricing, visitors expect a range, cost factors or a clear way to get a quote.",
+    "points": [
+      {
+        "title": "Put the page topic in the title",
+        "text": "Include the service, location when relevant and what the page offers."
+      },
+      {
+        "title": "Make the headings work together",
+        "text": "Let the title tag and the main page heading set the same expectation."
+      },
+      {
+        "title": "Write a distinct title for each page",
+        "text": "Use titles that make it easy to tell your service pages apart."
+      },
+      {
+        "title": "Compare the query with the page",
+        "text": "Check the query and clicked page in Search Console, then open the page on mobile."
+      }
+    ],
+    "hashtags": [
+      "SEO",
+      "TitleTag",
+      "SearchConsole",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM TITLE with a page URL. Let’s discuss where the page can deliver on what the search result promises.",
+    "caption": "Your Google result says “pricing.” Does the page deliver?\n\nIf the search result promises pricing, visitors expect a range, cost factors or a clear way to get a quote.\n\n• Include the service, location when relevant and what the page offers.\n• Let the title tag and the main page heading set the same expectation.\n• Use titles that make it easy to tell your service pages apart.\n• Check the query and clicked page in Search Console, then open the page on mobile.\n\nDM TITLE with a page URL. Let’s discuss where the page can deliver on what the search result promises.\n\n#SEO #TitleTag #SearchConsole #GemAgency"
   },
   {
     "id": "seo-sehir-sayfasi",
     "lang": "tr",
     "pillar": "seo",
-    "hook": "Şehir sayfanız ana sayfanın kopyası mı?",
-    "idea": "Yalnızca il adını değiştirmek yerel aramada sayfa üretmez.",
+    "hook": "Şehir adını silince sayfanız hâlâ o şehre ait mi?",
+    "idea": "“Bodrum’da villa tadilatı” sayfasında bölgedeki gerçek bir iş, teslim planı ve hizmet alanı müşterinin kararına yardımcı olur.",
     "points": [
-      {"title": "O şehirde yaptığınız işi yazın", "text": "Hizmetin o yerdeki hali, teslim şekli ve iletişim yolu farklı olmalı."},
-      {"title": "Mahalle listesi dökmeyin", "text": "Anlamsız yer adı yığını sayfayı uzatır, aramayı yanıtlamaz."},
-      {"title": "Harita profiliyle aynı adı kullanın", "text": "Google işletme adı, site adı ve sayfa başlığı birbirini tutmalı."},
-      {"title": "Tek şehirle başlayın", "text": "Hizmet vermediğiniz iller için sayfa açmayın."}
+      {
+        "title": "Gerçek hizmet alanını yazın",
+        "text": "Hangi bölgelere ekip gönderdiğinizi ve keşfi nasıl planladığınızı açıklayın."
+      },
+      {
+        "title": "Yerel kanıt ekleyin",
+        "text": "İzinli proje fotoğrafına işin kapsamını ve bölgeyi ekleyin."
+      },
+      {
+        "title": "Bölgeye özgü bir soruyu cevaplayın",
+        "text": "Müşterilerin keşif, teslim veya erişim tarafında gerçekten sorduğu bir konuyu ele alın."
+      },
+      {
+        "title": "İşletme bilgilerini kontrol edin",
+        "text": "Sitedeki iletişim ve hizmet alanı bilgisini Google İşletme Profilinizle karşılaştırın."
+      }
     ],
-    "hashtags": ["YerelSEO", "GoogleHarita", "SEO", "İşletme", "GemAgency"]
+    "hashtags": [
+      "YerelSEO",
+      "GoogleİşletmeProfili",
+      "HizmetSayfası",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den YEREL yazıp hizmet verdiğiniz şehri paylaşın. Sayfanıza hangi yerel bilgilerin değer katacağını konuşalım.",
+    "caption": "Şehir adını silince sayfanız hâlâ o şehre ait mi?\n\n“Bodrum’da villa tadilatı” sayfasında bölgedeki gerçek bir iş, teslim planı ve hizmet alanı müşterinin kararına yardımcı olur.\n\n• Hangi bölgelere ekip gönderdiğinizi ve keşfi nasıl planladığınızı açıklayın.\n• İzinli proje fotoğrafına işin kapsamını ve bölgeyi ekleyin.\n• Müşterilerin keşif, teslim veya erişim tarafında gerçekten sorduğu bir konuyu ele alın.\n• Sitedeki iletişim ve hizmet alanı bilgisini Google İşletme Profilinizle karşılaştırın.\n\nDM’den YEREL yazıp hizmet verdiğiniz şehri paylaşın. Sayfanıza hangi yerel bilgilerin değer katacağını konuşalım.\n\n#YerelSEO #GoogleİşletmeProfili #HizmetSayfası #GemAgency"
+  },
+  {
+    "id": "seo-sehir-sayfasi-en",
+    "lang": "en",
+    "pillar": "seo",
+    "hook": "Take out the city name. Does the page still feel local?",
+    "idea": "A “Villa renovations in Bodrum” page is more useful with a local project, a realistic schedule and a clear service area.",
+    "points": [
+      {
+        "title": "Define your real service area",
+        "text": "Say where you send crews and how you schedule a site visit."
+      },
+      {
+        "title": "Add local proof",
+        "text": "Pair project photos you can share with the scope and location of the work."
+      },
+      {
+        "title": "Answer a local question",
+        "text": "Cover a real concern around site visits, scheduling or access."
+      },
+      {
+        "title": "Check your business details",
+        "text": "Compare the contact details and service area on your site with your Google Business Profile."
+      }
+    ],
+    "hashtags": [
+      "LocalSEO",
+      "GoogleBusinessProfile",
+      "ServicePage",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM LOCAL with a city you serve. Let’s discuss what local information would make the page more useful.",
+    "caption": "Take out the city name. Does the page still feel local?\n\nA “Villa renovations in Bodrum” page is more useful with a local project, a realistic schedule and a clear service area.\n\n• Say where you send crews and how you schedule a site visit.\n• Pair project photos you can share with the scope and location of the work.\n• Cover a real concern around site visits, scheduling or access.\n• Compare the contact details and service area on your site with your Google Business Profile.\n\nDM LOCAL with a city you serve. Let’s discuss what local information would make the page more useful.\n\n#LocalSEO #GoogleBusinessProfile #ServicePage #GemAgency"
   },
   {
     "id": "seo-hiz",
     "lang": "tr",
     "pillar": "seo",
-    "hook": "İyi yazılmış sayfa, geç açıldığı için mi geri düşer?",
-    "idea": "Arama, yavaş sayfayı sıralamada geriye iter. Metin tek başına yetmez.",
+    "hook": "Sayfanın yavaşlığını puanla değil, nerede beklettiğiyle teşhis edin.",
+    "idea": "İlk ekran geç beliriyor, buton gecikiyor veya metin yer değiştiriyorsa üç farklı performans sorununa bakıyor olabilirsiniz.",
     "points": [
-      {"title": "Kahraman görseli küçültün", "text": "İlk ekrandaki görsel, sayfanın en ağır dosyası olmasın."},
-      {"title": "Yazı tipini geciktirmeyin", "text": "Başlık görünene kadar boş ekran kalıyorsa fontu sadeleştirin."},
-      {"title": "Gereksiz kaydırmayı çıkarın", "text": "Açılışta kendi kendine oynayan slider ilk bakışı yavaşlatır."},
-      {"title": "Telefonda ölçün", "text": "Masaüstünde hızlı olan sayfa, asıl bakılan yer olan telefonda ayrı ölçülmeli."}
+      {
+        "title": "İlk görünen büyük öğeyi bulun",
+        "text": "LCP, ilk ekrandaki en büyük içerik öğesinin ne zaman göründüğünü anlamaya yardım eder."
+      },
+      {
+        "title": "Etkileşimi ölçün",
+        "text": "INP, tıklama ve dokunma gibi etkileşimlere sayfanın verdiği yanıtı değerlendirir."
+      },
+      {
+        "title": "Yer kaymasını inceleyin",
+        "text": "CLS, öğelerin kullanıcı beklemeden ne kadar yer değiştirdiğini gösterir."
+      },
+      {
+        "title": "Mobilde gerçek deneyimi kontrol edin",
+        "text": "PageSpeed Insights’ta varsa gerçek kullanıcı verisine bakın. Laboratuvar testini sorun kaynağını bulmak için kullanın."
+      }
     ],
-    "hashtags": ["SEO", "SayfaHızı", "WebSitesi", "İşletme", "GemAgency"]
+    "hashtags": [
+      "SEO",
+      "CoreWebVitals",
+      "SayfaHızı",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den HIZ yazıp en önemli hizmet sayfanızı gönderin. İlk incelemede hangi metriğe bakacağınızı konuşalım.",
+    "caption": "Sayfanın yavaşlığını puanla değil, nerede beklettiğiyle teşhis edin.\n\nİlk ekran geç beliriyor, buton gecikiyor veya metin yer değiştiriyorsa üç farklı performans sorununa bakıyor olabilirsiniz.\n\n• LCP, ilk ekrandaki en büyük içerik öğesinin ne zaman göründüğünü anlamaya yardım eder.\n• INP, tıklama ve dokunma gibi etkileşimlere sayfanın verdiği yanıtı değerlendirir.\n• CLS, öğelerin kullanıcı beklemeden ne kadar yer değiştirdiğini gösterir.\n• PageSpeed Insights’ta varsa gerçek kullanıcı verisine bakın. Laboratuvar testini sorun kaynağını bulmak için kullanın.\n\nDM’den HIZ yazıp en önemli hizmet sayfanızı gönderin. İlk incelemede hangi metriğe bakacağınızı konuşalım.\n\n#SEO #CoreWebVitals #SayfaHızı #GemAgency"
+  },
+  {
+    "id": "seo-hiz-en",
+    "lang": "en",
+    "pillar": "seo",
+    "hook": "The score tells you there’s a problem. What is the visitor waiting for?",
+    "idea": "A slow first screen, a delayed button response and shifting text can point to three different performance problems.",
+    "points": [
+      {
+        "title": "Find the largest visible element",
+        "text": "LCP helps you see when the largest visible content element renders."
+      },
+      {
+        "title": "Measure interaction speed",
+        "text": "INP measures how quickly the page responds to interactions such as clicks and taps."
+      },
+      {
+        "title": "Look for layout shifts",
+        "text": "CLS captures unexpected movement of elements on the page."
+      },
+      {
+        "title": "Check the real mobile experience",
+        "text": "Review field data in PageSpeed Insights when it’s available. Use lab tests to investigate the cause."
+      }
+    ],
+    "hashtags": [
+      "SEO",
+      "CoreWebVitals",
+      "PageSpeed",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM SPEED with your most important service page. Let’s talk about which metric to investigate first.",
+    "caption": "The score tells you there’s a problem. What is the visitor waiting for?\n\nA slow first screen, a delayed button response and shifting text can point to three different performance problems.\n\n• LCP helps you see when the largest visible content element renders.\n• INP measures how quickly the page responds to interactions such as clicks and taps.\n• CLS captures unexpected movement of elements on the page.\n• Review field data in PageSpeed Insights when it’s available. Use lab tests to investigate the cause.\n\nDM SPEED with your most important service page. Let’s talk about which metric to investigate first.\n\n#SEO #CoreWebVitals #PageSpeed #GemAgency"
   },
   {
     "id": "seo-ic-link",
     "lang": "tr",
     "pillar": "seo",
-    "hook": "Hizmet sayfalarınız birbirine hiç bağlanmıyor mu?",
-    "idea": "Bağlantısız sayfa, sitenin geri kalanından güç almaz.",
+    "hook": "En iyi rehberiniz okunuyor. Okur hizmet sayfanızı nasıl buluyor?",
+    "idea": "“Banyo tadilat bütçesi nasıl hesaplanır?” rehberi, teklif almak isteyen okur için ilgili hizmet sayfasına doğal bir geçiş sunabilir.",
     "points": [
-      {"title": "İlgili hizmeti cümle içinde bağlayın", "text": "Menü dışında, anlatının içinden bir sonraki hizmete çıkın."},
-      {"title": "Her sayfadan ana sayfaya yığmayın", "text": "Asıl bağlantı, konuyla ilgili kardeş sayfaya gitmeli."},
-      {"title": "Aynı metni her yere koymayın", "text": "Kopya paragraf, bağlantıyı da anlamsızlaştırır."},
-      {"title": "Rehber yazıdan hizmete bir kapı", "text": "Öğreten yazının sonundaki tek bağlantı satış sayfası olabilir."}
+      {
+        "title": "Bağlantıyı ihtiyaç anında verin",
+        "text": "Müşterinin maliyet veya kapsam sorusu cevaplanınca ilgili hizmeti gösterin."
+      },
+      {
+        "title": "Bağlantı metnini açıklayıcı yazın",
+        "text": "“Buraya tıklayın” yerine “banyo tadilatı hizmeti” gibi hedefi tarif eden bir metin kullanın."
+      },
+      {
+        "title": "Önemli sayfaların bağlantılarını denetleyin",
+        "text": "Her öncelikli hizmet sayfasına site içindeki ilgili içeriklerden erişilebildiğini kontrol edin."
+      },
+      {
+        "title": "Geçişi ölçün",
+        "text": "Rehberden hizmet sayfasına kaç kişinin geçtiğini ve bu sayfada ne yaptığını izleyin."
+      }
     ],
-    "hashtags": ["SEO", "İçBağlantı", "WebSitesi", "İçerik", "GemAgency"]
+    "hashtags": [
+      "SEO",
+      "İçBağlantı",
+      "İçerikStratejisi",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den BAĞLANTI yazıp bir rehber ve bir hizmet sayfası gönderin. Bağlantıyı içeriğin neresine koyabileceğinizi konuşalım.",
+    "caption": "En iyi rehberiniz okunuyor. Okur hizmet sayfanızı nasıl buluyor?\n\n“Banyo tadilat bütçesi nasıl hesaplanır?” rehberi, teklif almak isteyen okur için ilgili hizmet sayfasına doğal bir geçiş sunabilir.\n\n• Müşterinin maliyet veya kapsam sorusu cevaplanınca ilgili hizmeti gösterin.\n• “Buraya tıklayın” yerine “banyo tadilatı hizmeti” gibi hedefi tarif eden bir metin kullanın.\n• Her öncelikli hizmet sayfasına site içindeki ilgili içeriklerden erişilebildiğini kontrol edin.\n• Rehberden hizmet sayfasına kaç kişinin geçtiğini ve bu sayfada ne yaptığını izleyin.\n\nDM’den BAĞLANTI yazıp bir rehber ve bir hizmet sayfası gönderin. Bağlantıyı içeriğin neresine koyabileceğinizi konuşalım.\n\n#SEO #İçBağlantı #İçerikStratejisi #GemAgency"
+  },
+  {
+    "id": "seo-ic-link-en",
+    "lang": "en",
+    "pillar": "seo",
+    "hook": "People read your best guide. How do they find your service?",
+    "idea": "A guide to budgeting for a bathroom remodel can give readers a natural route to the service page when they’re ready for a quote.",
+    "points": [
+      {
+        "title": "Link at the moment of need",
+        "text": "Point to the service where the reader has just found an answer about scope or cost."
+      },
+      {
+        "title": "Use descriptive anchor text",
+        "text": "Name the destination with text such as “bathroom remodeling services.”"
+      },
+      {
+        "title": "Audit links to key pages",
+        "text": "Check that each priority service page can be reached from relevant content elsewhere on the site."
+      },
+      {
+        "title": "Measure the transition",
+        "text": "Track how many readers reach the service page and what they do there."
+      }
+    ],
+    "hashtags": [
+      "SEO",
+      "InternalLinking",
+      "ContentStrategy",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM LINK with a guide and a service page. Let’s find where an internal link would help the reader.",
+    "caption": "People read your best guide. How do they find your service?\n\nA guide to budgeting for a bathroom remodel can give readers a natural route to the service page when they’re ready for a quote.\n\n• Point to the service where the reader has just found an answer about scope or cost.\n• Name the destination with text such as “bathroom remodeling services.”\n• Check that each priority service page can be reached from relevant content elsewhere on the site.\n• Track how many readers reach the service page and what they do there.\n\nDM LINK with a guide and a service page. Let’s find where an internal link would help the reader.\n\n#SEO #InternalLinking #ContentStrategy #GemAgency"
   },
   {
     "id": "seo-eski-sayfa",
     "lang": "tr",
     "pillar": "seo",
-    "hook": "Üç yıldır değişmeyen hizmet sayfası neden güven vermez?",
-    "idea": "Eski ekran görüntüsü ve bitmiş teklif, aramada duran sayfayı zayıflatır.",
+    "hook": "Geçen yılın hizmet sayfası bugün yanlış talep getiriyor olabilir.",
+    "idea": "Sayfada eski fiyat, değişen hizmet bölgesi ve kaldırılmış paket duruyorsa satış ekibi ilk görüşmeyi beklentileri düzeltmekle geçirir.",
     "points": [
-      {"title": "Artık vermediğiniz işi silin", "text": "Listede duran eski hizmet, gelen talebi yanlış yere çeker."},
-      {"title": "Tarihi belli örnek kullanın", "text": "Örnek koyacaksanız hangi yıla ait olduğunu yazın. Uydurma sonuç yazmayın."},
-      {"title": "Fiyat yolu güncelse öyle söyleyin", "text": "Teklif şekli değiştiyse sayfadaki adımlar da değişmeli."},
-      {"title": "Yılda bir tur atın", "text": "Her hizmet sayfasını takvime bağlayıp hâlâ doğru mu diye okuyun."}
+      {
+        "title": "Önce en çok görünen sayfaları açın",
+        "text": "Search Console ve talep kayıtlarıyla hangi sayfaları önce güncelleyeceğinizi belirleyin."
+      },
+      {
+        "title": "Teklif kapsamını satışla doğrulayın",
+        "text": "Minimum bütçe, hizmet alanı, teslim süresi ve iletişim yolunu teyit edin."
+      },
+      {
+        "title": "Eski örneği doğru bağlama koyun",
+        "text": "Tarihini ve kapsamını yazın. Kullanımına izin verilen güncel bir örnek varsa ekleyin."
+      },
+      {
+        "title": "Talep kalitesini takip edin",
+        "text": "Güncellemeden sonra hangi yanlış beklentilerin daha az görüldüğünü satış ekibine sorun."
+      }
     ],
-    "hashtags": ["SEO", "İçerik", "WebSitesi", "İşletme", "GemAgency"]
+    "hashtags": [
+      "SEO",
+      "HizmetSayfası",
+      "İçerikDenetimi",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den GÜNCEL yazıp müşterilerin en çok yanlış anladığı hizmetinizi paylaşın. Sayfada hangi bilgiyi öne alabileceğinizi konuşalım.",
+    "caption": "Geçen yılın hizmet sayfası bugün yanlış talep getiriyor olabilir.\n\nSayfada eski fiyat, değişen hizmet bölgesi ve kaldırılmış paket duruyorsa satış ekibi ilk görüşmeyi beklentileri düzeltmekle geçirir.\n\n• Search Console ve talep kayıtlarıyla hangi sayfaları önce güncelleyeceğinizi belirleyin.\n• Minimum bütçe, hizmet alanı, teslim süresi ve iletişim yolunu teyit edin.\n• Tarihini ve kapsamını yazın. Kullanımına izin verilen güncel bir örnek varsa ekleyin.\n• Güncellemeden sonra hangi yanlış beklentilerin daha az görüldüğünü satış ekibine sorun.\n\nDM’den GÜNCEL yazıp müşterilerin en çok yanlış anladığı hizmetinizi paylaşın. Sayfada hangi bilgiyi öne alabileceğinizi konuşalım.\n\n#SEO #HizmetSayfası #İçerikDenetimi #GemAgency"
+  },
+  {
+    "id": "seo-eski-sayfa-en",
+    "lang": "en",
+    "pillar": "seo",
+    "hook": "Last year’s service page could be bringing in the wrong leads today.",
+    "idea": "Old prices, outdated service areas and discontinued packages can leave sales teams correcting expectations on the first call.",
+    "points": [
+      {
+        "title": "Start with your most visible pages",
+        "text": "Use Search Console and lead records to decide which pages to update first."
+      },
+      {
+        "title": "Confirm the offer with sales",
+        "text": "Verify minimum budget, service area, lead time and contact route."
+      },
+      {
+        "title": "Put older examples in context",
+        "text": "State the date and scope. Add a current example when you have permission to share it."
+      },
+      {
+        "title": "Follow lead quality",
+        "text": "Ask the sales team whether they’re seeing fewer enquiries with the wrong expectations after the update."
+      }
+    ],
+    "hashtags": [
+      "SEO",
+      "ServicePage",
+      "ContentAudit",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM UPDATE with the service people misunderstand most. Let’s talk about what to clarify on the page.",
+    "caption": "Last year’s service page could be bringing in the wrong leads today.\n\nOld prices, outdated service areas and discontinued packages can leave sales teams correcting expectations on the first call.\n\n• Use Search Console and lead records to decide which pages to update first.\n• Verify minimum budget, service area, lead time and contact route.\n• State the date and scope. Add a current example when you have permission to share it.\n• Ask the sales team whether they’re seeing fewer enquiries with the wrong expectations after the update.\n\nDM UPDATE with the service people misunderstand most. Let’s talk about what to clarify on the page.\n\n#SEO #ServicePage #ContentAudit #GemAgency"
   },
   {
     "id": "geo-ai-cevap",
     "lang": "tr",
     "pillar": "geo",
-    "hook": "Müşteriniz sizi Google’da değil, yapay zekâya sorarak mı arıyor?",
-    "idea": "Cevap motoru markanızı kaynak göstermiyorsa o soruda yoksunuz.",
+    "hook": "“Bu işi bölgemde kim yapıyor?” Yapay zekâ sizin hakkınızda ne söylüyor?",
+    "idea": "Markanın adını yazmadan sorulan bir hizmet sorusu, müşterinin karşılaştırma yaparken gördüğü firmaları ve kaynakları anlamanıza yardım eder.",
     "points": [
-      {"title": "Soruyu müşterinin cümlesiyle yazın", "text": "Hizmet sayfasındaki ara başlık, ajans terimi değil, müşteri sorusu olsun."},
-      {"title": "İlk paragrafta işi tanımlayın", "text": "Ne yaptığınız, kime yaptığınız ve nerede yaptığınız tek bakışta durmalı."},
-      {"title": "Kaynak gösterilebilir olun", "text": "İddia yazacaksanız dayanağı aynı sayfada görünsün. Dayanak yoksa iddiayı koymayın."},
-      {"title": "Site ile profil aynı şeyi söylesin", "text": "Yapay zekâ, siteniz ve işletme profiliniz farklı hizmet sayarsa birini seçemez."}
+      {
+        "title": "Gerçek bir soru seçin",
+        "text": "“Marmaris’te sezon öncesi villa tadilatı için nelere bakmalıyım?” gibi bağlamlı bir soru kullanın."
+      },
+      {
+        "title": "Anılma ve kaynak bağlantısını ayrı kaydedin",
+        "text": "Markanızın adı geçebilir, bağlantısı verilebilir veya ikisi de olmayabilir."
+      },
+      {
+        "title": "Siteyi somut bilgilerle güçlendirin",
+        "text": "Hizmet kapsamını, bölgeyi, izinli projeleri ve doğrulanabilir bilgileri yayımlayın."
+      },
+      {
+        "title": "Takibi tekrarlanabilir yapın",
+        "text": "Soruyu, platformu ve tarihi kaydedin. Zaman içindeki yanıtları karşılaştırın."
+      }
     ],
-    "hashtags": ["GEO", "YapayZeka", "SEO", "Görünürlük", "GemAgency"]
+    "hashtags": [
+      "GEO",
+      "YapayZekâGörünürlüğü",
+      "SEO",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den GEO yazıp müşterinizin sorabileceği bir cümle gönderin. Bu soruyu görünürlük kontrolüne nasıl çevireceğinizi konuşalım.",
+    "caption": "“Bu işi bölgemde kim yapıyor?” Yapay zekâ sizin hakkınızda ne söylüyor?\n\nMarkanın adını yazmadan sorulan bir hizmet sorusu, müşterinin karşılaştırma yaparken gördüğü firmaları ve kaynakları anlamanıza yardım eder.\n\n• “Marmaris’te sezon öncesi villa tadilatı için nelere bakmalıyım?” gibi bağlamlı bir soru kullanın.\n• Markanızın adı geçebilir, bağlantısı verilebilir veya ikisi de olmayabilir.\n• Hizmet kapsamını, bölgeyi, izinli projeleri ve doğrulanabilir bilgileri yayımlayın.\n• Soruyu, platformu ve tarihi kaydedin. Zaman içindeki yanıtları karşılaştırın.\n\nDM’den GEO yazıp müşterinizin sorabileceği bir cümle gönderin. Bu soruyu görünürlük kontrolüne nasıl çevireceğinizi konuşalım.\n\n#GEO #YapayZekâGörünürlüğü #SEO #GemAgency"
+  },
+  {
+    "id": "geo-ai-cevap-en",
+    "lang": "en",
+    "pillar": "geo",
+    "hook": "“Who does this in my area?” What does AI say about your business?",
+    "idea": "Ask a service question without naming your brand to see which businesses and sources show up when a customer is comparing options.",
+    "points": [
+      {
+        "title": "Start with a real question",
+        "text": "Try something specific, such as “What should I look for in a contractor for a pre-season villa renovation in Marmaris?”"
+      },
+      {
+        "title": "Record mentions and citations separately",
+        "text": "Your brand may be named, linked to, or absent altogether."
+      },
+      {
+        "title": "Make your website more specific",
+        "text": "Publish your scope of work, service area, permission-cleared projects and verifiable facts."
+      },
+      {
+        "title": "Make the check repeatable",
+        "text": "Record the prompt, platform and date. Compare answers over time."
+      }
+    ],
+    "hashtags": [
+      "GEO",
+      "AISearch",
+      "SEO",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM GEO with a question a customer might ask. Let’s turn it into a visibility check.",
+    "caption": "“Who does this in my area?” What does AI say about your business?\n\nAsk a service question without naming your brand to see which businesses and sources show up when a customer is comparing options.\n\n• Try something specific, such as “What should I look for in a contractor for a pre-season villa renovation in Marmaris?”\n• Your brand may be named, linked to, or absent altogether.\n• Publish your scope of work, service area, permission-cleared projects and verifiable facts.\n• Record the prompt, platform and date. Compare answers over time.\n\nDM GEO with a question a customer might ask. Let’s turn it into a visibility check.\n\n#GEO #AISearch #SEO #GemAgency"
   },
   {
     "id": "geo-ilk-paragraf",
     "lang": "tr",
     "pillar": "geo",
-    "hook": "Sayfanızın ilk cümlesi ne iş yaptığınızı söylüyor mu?",
-    "idea": "Karşılama paragrafı belirsizse hem insan hem cevap motoru sayfayı geçebilir.",
+    "hook": "Sayfanızın ilk cümlesini rakibiniz de kullanabilir mi?",
+    "idea": "“Yenilikçi çözümler sunuyoruz” çok şey vaat eder ama alıcı, kimi aradığını ve hangi işi yaptırabileceğini hâlâ anlayamaz.",
     "points": [
-      {"title": "Bir cümlede üç bilgi", "text": "Hizmet, müşteri tipi ve şehir. Slogan bunların yerine geçmesin."},
-      {"title": "Biz kimiz diye başlamayın", "text": "Kuruluş yılından önce yapılan iş gelsin."},
-      {"title": "Kısaltmayı açın", "text": "GEO, SEO veya API geçiyorsa yanına düz Türkçesini yazın."},
-      {"title": "Aynı cümleyi menüde de kullanın", "text": "Sayfa başlığı ile ilk cümle birbirinin tersini söylemesin."}
+      {
+        "title": "Hizmeti adıyla yazın",
+        "text": "“Klinikler için web sitesi ve randevu entegrasyonu kuruyoruz” gibi elle tutulur bir cümleyle başlayın."
+      },
+      {
+        "title": "Kapsama bir örnek ekleyin",
+        "text": "Online randevu, çok dilli sayfa veya CRM aktarımı gibi gerçek bir iş kalemini belirtin."
+      },
+      {
+        "title": "Coğrafyayı iş modeline göre yazın",
+        "text": "Yüz yüze çalışıyorsanız bölgeyi, uzaktan çalışıyorsanız hizmet verdiğiniz pazarları belirtin."
+      },
+      {
+        "title": "Terimi açıp devam edin",
+        "text": "“Müşteri takip sistemi (CRM)” gibi ifadeler, hem işletme sahibine hem teknik alıcıya hitap eder."
+      }
     ],
-    "hashtags": ["GEO", "WebMetni", "SEO", "İçerik", "GemAgency"]
+    "hashtags": [
+      "GEO",
+      "WebMetni",
+      "MarkaKonumlandırma",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den İLK CÜMLE yazıp sitenizin açılış cümlesini gönderin. Hangi ayrıntının sizi daha iyi anlattığını konuşalım.",
+    "caption": "Sayfanızın ilk cümlesini rakibiniz de kullanabilir mi?\n\n“Yenilikçi çözümler sunuyoruz” çok şey vaat eder ama alıcı, kimi aradığını ve hangi işi yaptırabileceğini hâlâ anlayamaz.\n\n• “Klinikler için web sitesi ve randevu entegrasyonu kuruyoruz” gibi elle tutulur bir cümleyle başlayın.\n• Online randevu, çok dilli sayfa veya CRM aktarımı gibi gerçek bir iş kalemini belirtin.\n• Yüz yüze çalışıyorsanız bölgeyi, uzaktan çalışıyorsanız hizmet verdiğiniz pazarları belirtin.\n• “Müşteri takip sistemi (CRM)” gibi ifadeler, hem işletme sahibine hem teknik alıcıya hitap eder.\n\nDM’den İLK CÜMLE yazıp sitenizin açılış cümlesini gönderin. Hangi ayrıntının sizi daha iyi anlattığını konuşalım.\n\n#GEO #WebMetni #MarkaKonumlandırma #GemAgency"
+  },
+  {
+    "id": "geo-ilk-paragraf-en",
+    "lang": "en",
+    "pillar": "geo",
+    "hook": "Could a competitor use the first sentence on your homepage?",
+    "idea": "“We deliver innovative solutions” leaves a buyer guessing who you work with and what they can hire you to do.",
+    "points": [
+      {
+        "title": "Name the service",
+        "text": "Start with a concrete line, such as “We build websites and appointment integrations for clinics.”"
+      },
+      {
+        "title": "Give one example of the scope",
+        "text": "Name something you deliver, such as online booking, multilingual pages or CRM integration."
+      },
+      {
+        "title": "Describe geography as it applies to your business",
+        "text": "Name the service area for on-site work or the markets you cover remotely."
+      },
+      {
+        "title": "Spell out unfamiliar terms",
+        "text": "A phrase such as “customer relationship management system (CRM)” serves business owners and technical buyers alike."
+      }
+    ],
+    "hashtags": [
+      "GEO",
+      "WebsiteCopy",
+      "BrandPositioning",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM FIRST LINE with your opening sentence. Let’s find the detail that makes it sound like your business.",
+    "caption": "Could a competitor use the first sentence on your homepage?\n\n“We deliver innovative solutions” leaves a buyer guessing who you work with and what they can hire you to do.\n\n• Start with a concrete line, such as “We build websites and appointment integrations for clinics.”\n• Name something you deliver, such as online booking, multilingual pages or CRM integration.\n• Name the service area for on-site work or the markets you cover remotely.\n• A phrase such as “customer relationship management system (CRM)” serves business owners and technical buyers alike.\n\nDM FIRST LINE with your opening sentence. Let’s find the detail that makes it sound like your business.\n\n#GEO #WebsiteCopy #BrandPositioning #GemAgency"
   },
   {
     "id": "geo-soru-baslik",
     "lang": "tr",
     "pillar": "geo",
-    "hook": "SSS başlığınız müşterinin sorduğu cümle mi?",
-    "idea": "İç başlık soru biçimindeyse cevap da o sayfadan alıntılanabilir.",
+    "hook": "Tekliften önce herkes aynı soruyu soruyorsa sayfanız neden susuyor?",
+    "idea": "“İlk görüşmeye ne hazırlamalıyım?” sorusuna verilen iyi bir cevap, müşterinin işe başlamak için ne yapacağını netleştirir.",
     "points": [
-      {"title": "Gerçek soruyu yazın", "text": "Satış görüşmesinde duyduğunuz cümleyi başlık yapın."},
-      {"title": "Cevabı hemen altına koyun", "text": "Sorudan sonra iki cümle içinde yanıt gelsin, hikâye sonra gelsin."},
-      {"title": "Her soruya bir sayfa şart değil", "text": "Kısa cevaplar aynı hizmet sayfasında durabilir."},
-      {"title": "Bilmediğiniz sonucu yazmayın", "text": "Örnek cevap, ölçmediğiniz bir başarı cümlesi olmasın."}
+      {
+        "title": "Soruyu satış görüşmesinden alın",
+        "text": "Tekrar eden üç soruyu müşterinin kullandığı kelimelerle yazın."
+      },
+      {
+        "title": "Cevabı ilk cümlede verin",
+        "text": "Önce yanıtı, ardından fiyatı veya süreyi değiştiren koşulları belirtin."
+      },
+      {
+        "title": "Bir mini örnek ekleyin",
+        "text": "“Ürün ve pazar sayısı, Shopify kurulumunun kapsamını değiştirir” gibi bir durum gösterin."
+      },
+      {
+        "title": "Soruyu karar noktasına yerleştirin",
+        "text": "Fiyat sorusunu teklif alanına, süreç sorusunu işleyiş bölümüne yakın tutun."
+      }
     ],
-    "hashtags": ["GEO", "SSS", "İçerik", "SEO", "GemAgency"]
+    "hashtags": [
+      "GEO",
+      "SıkSorulanSorular",
+      "İçerikStratejisi",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den SORU yazıp görüşmelerde en sık duyduğunuz soruyu gönderin. Sayfanıza nasıl cevap olarak ekleyebileceğinizi konuşalım.",
+    "caption": "Tekliften önce herkes aynı soruyu soruyorsa sayfanız neden susuyor?\n\n“İlk görüşmeye ne hazırlamalıyım?” sorusuna verilen iyi bir cevap, müşterinin işe başlamak için ne yapacağını netleştirir.\n\n• Tekrar eden üç soruyu müşterinin kullandığı kelimelerle yazın.\n• Önce yanıtı, ardından fiyatı veya süreyi değiştiren koşulları belirtin.\n• “Ürün ve pazar sayısı, Shopify kurulumunun kapsamını değiştirir” gibi bir durum gösterin.\n• Fiyat sorusunu teklif alanına, süreç sorusunu işleyiş bölümüne yakın tutun.\n\nDM’den SORU yazıp görüşmelerde en sık duyduğunuz soruyu gönderin. Sayfanıza nasıl cevap olarak ekleyebileceğinizi konuşalım.\n\n#GEO #SıkSorulanSorular #İçerikStratejisi #GemAgency"
+  },
+  {
+    "id": "geo-soru-baslik-en",
+    "lang": "en",
+    "pillar": "geo",
+    "hook": "If every prospect asks the same thing before getting a quote, why is your page silent?",
+    "idea": "A useful answer to “What should I bring to the first call?” helps the customer take the next step.",
+    "points": [
+      {
+        "title": "Take questions from sales calls",
+        "text": "Write down three recurring questions in the customer’s own words."
+      },
+      {
+        "title": "Answer in the first sentence",
+        "text": "Give the answer first, then explain what changes the cost or timeline."
+      },
+      {
+        "title": "Add a short example",
+        "text": "Show how it works in practice, such as how product count and target markets affect a Shopify build."
+      },
+      {
+        "title": "Put the question near the decision",
+        "text": "Keep pricing questions by the quote section and process questions near the project steps."
+      }
+    ],
+    "hashtags": [
+      "GEO",
+      "FAQ",
+      "ContentStrategy",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM QUESTION with the one you hear most on sales calls. Let’s shape an answer for your page.",
+    "caption": "If every prospect asks the same thing before getting a quote, why is your page silent?\n\nA useful answer to “What should I bring to the first call?” helps the customer take the next step.\n\n• Write down three recurring questions in the customer’s own words.\n• Give the answer first, then explain what changes the cost or timeline.\n• Show how it works in practice, such as how product count and target markets affect a Shopify build.\n• Keep pricing questions by the quote section and process questions near the project steps.\n\nDM QUESTION with the one you hear most on sales calls. Let’s shape an answer for your page.\n\n#GEO #FAQ #ContentStrategy #GemAgency"
   },
   {
     "id": "geo-kaynak-cumle",
     "lang": "tr",
     "pillar": "geo",
-    "hook": "Sayfanızda iddia var, dayanak var mı?",
-    "idea": "Dayanaksız sayı, alıntılanmaya değer bir kaynak değildir.",
+    "hook": "“Dönüşümler %40 arttı.” Hangi dönüşüm, hangi dönem?",
+    "idea": "Bir sonuçta metrik, dönem ve kapsam görünür olduğunda okuyucu sayının ne anlama geldiğini anlayabilir.",
     "points": [
-      {"title": "Sayının yerini yazın", "text": "Bir sonuç kullanacaksanız hangi işe ve hangi döneme ait olduğunu aynı satırda söyleyin."},
-      {"title": "Yoksa sayıyı çıkarın", "text": "Kaynağı gösteremediğiniz istatistiği hizmet sayfasına koymayın."},
-      {"title": "Yöntemi anlatın", "text": "Sonuç yerine, o işte izlediğiniz adımlar alıntılanabilir."},
-      {"title": "Müşteri adını izinsiz yazmayın", "text": "Proje linki varsa link yeter. Söz uydurmayın."}
+      {
+        "title": "Önce metriği tanımlayın",
+        "text": "Form gönderimi, nitelikli talep ve satış için ayrı ifadeler kullanın."
+      },
+      {
+        "title": "Başlangıç sayısını gösterin",
+        "text": "Örnek olarak 25 nitelikli talebin 35’e çıkması %40 artış demektir."
+      },
+      {
+        "title": "Koşulları yanına yazın",
+        "text": "Tarih aralığını, kanalı ve bütçe gibi karşılaştırmayı etkileyen değişiklikleri belirtin."
+      },
+      {
+        "title": "Kanıtı paylaşılabilir hâle getirin",
+        "text": "İzinli bir vaka çalışmasına veya kullandığınız birincil kaynağa bağlantı verin."
+      }
     ],
-    "hashtags": ["GEO", "Güven", "İçerik", "Marka", "GemAgency"]
+    "hashtags": [
+      "GEO",
+      "VakaÇalışması",
+      "PazarlamaRaporu",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den KANIT yazıp yayımlamayı düşündüğünüz bir sonuç cümlesini gönderin. Hangi bağlamın eksik olduğunu konuşalım.",
+    "caption": "“Dönüşümler %40 arttı.” Hangi dönüşüm, hangi dönem?\n\nBir sonuçta metrik, dönem ve kapsam görünür olduğunda okuyucu sayının ne anlama geldiğini anlayabilir.\n\n• Form gönderimi, nitelikli talep ve satış için ayrı ifadeler kullanın.\n• Örnek olarak 25 nitelikli talebin 35’e çıkması %40 artış demektir.\n• Tarih aralığını, kanalı ve bütçe gibi karşılaştırmayı etkileyen değişiklikleri belirtin.\n• İzinli bir vaka çalışmasına veya kullandığınız birincil kaynağa bağlantı verin.\n\nDM’den KANIT yazıp yayımlamayı düşündüğünüz bir sonuç cümlesini gönderin. Hangi bağlamın eksik olduğunu konuşalım.\n\n#GEO #VakaÇalışması #PazarlamaRaporu #GemAgency"
+  },
+  {
+    "id": "geo-kaynak-cumle-en",
+    "lang": "en",
+    "pillar": "geo",
+    "hook": "“Conversions rose 40%.” Which conversions, over what period?",
+    "idea": "A result becomes interpretable when readers can see the metric, the timeframe and the scope.",
+    "points": [
+      {
+        "title": "Define the metric first",
+        "text": "Use distinct labels for form submissions, qualified leads and sales."
+      },
+      {
+        "title": "Show the starting figure",
+        "text": "For illustration, a move from 25 to 35 qualified leads is a 40% increase."
+      },
+      {
+        "title": "Add the conditions alongside the figure",
+        "text": "Include dates, the channel and changes such as budget that affect the comparison."
+      },
+      {
+        "title": "Make the evidence accessible",
+        "text": "Link to an approved case study or the primary source you used."
+      }
+    ],
+    "hashtags": [
+      "GEO",
+      "CaseStudy",
+      "MarketingReporting",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM PROOF with a result you’re considering publishing. Let’s see what context it needs.",
+    "caption": "“Conversions rose 40%.” Which conversions, over what period?\n\nA result becomes interpretable when readers can see the metric, the timeframe and the scope.\n\n• Use distinct labels for form submissions, qualified leads and sales.\n• For illustration, a move from 25 to 35 qualified leads is a 40% increase.\n• Include dates, the channel and changes such as budget that affect the comparison.\n• Link to an approved case study or the primary source you used.\n\nDM PROOF with a result you’re considering publishing. Let’s see what context it needs.\n\n#GEO #CaseStudy #MarketingReporting #GemAgency"
   },
   {
     "id": "geo-yazar",
     "lang": "tr",
     "pillar": "geo",
-    "hook": "Bu yazıyı kim yazdı, sayfada belli mi?",
-    "idea": "İmzasız metin, hem ziyaretçi hem cevap motoru için sahipsiz durur.",
+    "hook": "Bu rehberi yazan kişi hangi deneyime dayanıyor?",
+    "idea": "Bir teknik rehberde yazarın rolü, kullandığı kaynaklar ve neyi bizzat test ettiği görünürse okur bilgiyi daha iyi değerlendirebilir.",
     "points": [
-      {"title": "Yazının sahibini koyun", "text": "Ajans adı yetmez. Metni hazırlayan kişinin görevi görünsün."},
-      {"title": "Hangi işi yaptığını yazın", "text": "Yazar satırı, o kişinin gerçekten uğraştığı işle sınırlı kalsın."},
-      {"title": "Tarihi güncelleyin", "text": "Gözden geçirilen yazıda son bakılma tarihi durmalı."},
-      {"title": "Ortak metni herkese atamayın", "text": "Aynı biyografi, hiç yapılmayan bir hizmetin altında durmasın."}
+      {
+        "title": "İçeriğin sahibini gösterin",
+        "text": "Uzmanlık gerektiren yazıya gerçek yazar veya editör bilgisi ekleyin."
+      },
+      {
+        "title": "Deneyimi konuya bağlayın",
+        "text": "Örneğin CRM entegrasyonu yazan ekip üyesinin o işteki rolünü açıklayın."
+      },
+      {
+        "title": "Test koşullarını açıklayın",
+        "text": "Gerekliyse kullanılan platformu, deneme ortamını ve ölçtüğünüz adımı ekleyin."
+      },
+      {
+        "title": "İnceleme tarihini anlamlı kullanın",
+        "text": "Bilgiyi gerçekten kontrol ettiğinizde inceleme tarihini güncelleyin."
+      }
     ],
-    "hashtags": ["GEO", "İçerik", "Marka", "SEO", "GemAgency"]
+    "hashtags": [
+      "GEO",
+      "Uzmanİçerik",
+      "İçerikKalitesi",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den UZMANLIK yazıp bir rehberinizi gönderin. Hangi bölümde deneyiminizi daha görünür kılabileceğinizi konuşalım.",
+    "caption": "Bu rehberi yazan kişi hangi deneyime dayanıyor?\n\nBir teknik rehberde yazarın rolü, kullandığı kaynaklar ve neyi bizzat test ettiği görünürse okur bilgiyi daha iyi değerlendirebilir.\n\n• Uzmanlık gerektiren yazıya gerçek yazar veya editör bilgisi ekleyin.\n• Örneğin CRM entegrasyonu yazan ekip üyesinin o işteki rolünü açıklayın.\n• Gerekliyse kullanılan platformu, deneme ortamını ve ölçtüğünüz adımı ekleyin.\n• Bilgiyi gerçekten kontrol ettiğinizde inceleme tarihini güncelleyin.\n\nDM’den UZMANLIK yazıp bir rehberinizi gönderin. Hangi bölümde deneyiminizi daha görünür kılabileceğinizi konuşalım.\n\n#GEO #Uzmanİçerik #İçerikKalitesi #GemAgency"
+  },
+  {
+    "id": "geo-yazar-en",
+    "lang": "en",
+    "pillar": "geo",
+    "hook": "What experience backs up this guide?",
+    "idea": "A technical guide is easier to assess when readers can see the author’s role, sources and what they tested firsthand.",
+    "points": [
+      {
+        "title": "Credit the person responsible",
+        "text": "Identify the actual author or reviewer on content that calls for expertise."
+      },
+      {
+        "title": "Tie experience to the topic",
+        "text": "For example, explain the author’s role in CRM integration projects."
+      },
+      {
+        "title": "Explain the test conditions",
+        "text": "Where relevant, state the platform, test environment and step you measured."
+      },
+      {
+        "title": "Make review dates meaningful",
+        "text": "Update the review date after you’ve checked the substance of the article."
+      }
+    ],
+    "hashtags": [
+      "GEO",
+      "ExpertContent",
+      "ContentQuality",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM EXPERTISE with a guide you’ve published. Let’s find where firsthand experience would add value.",
+    "caption": "What experience backs up this guide?\n\nA technical guide is easier to assess when readers can see the author’s role, sources and what they tested firsthand.\n\n• Identify the actual author or reviewer on content that calls for expertise.\n• For example, explain the author’s role in CRM integration projects.\n• Where relevant, state the platform, test environment and step you measured.\n• Update the review date after you’ve checked the substance of the article.\n\nDM EXPERTISE with a guide you’ve published. Let’s find where firsthand experience would add value.\n\n#GEO #ExpertContent #ContentQuality #GemAgency"
   },
   {
     "id": "geo-ayni-anlatim",
     "lang": "tr",
     "pillar": "geo",
-    "hook": "Site, Instagram ve harita profili aynı işi mi anlatıyor?",
-    "idea": "Üç yüzey üç farklı vaat verirse hangisinin doğru olduğu belirsiz kalır.",
+    "hook": "Instagram’da başka, Google’da başka bir işletme gibi mi görünüyorsunuz?",
+    "idea": "Instagram bio’su “Türkiye geneli” derken sitede yalnızca İzmir yazıyorsa teklif isteyen biri nerede hizmet aldığını bilemez.",
     "points": [
-      {"title": "Tek hizmet cümlesi seçin", "text": "Bu cümle biyografide, site başlığında ve harita açıklamasında aynı olsun."},
-      {"title": "Eski hizmeti her yerden silin", "text": "Artık vermediğiniz iş bir profilde duruyorsa diğerlerini de bozar."},
-      {"title": "İletişim yolu tek olsun", "text": "Sitedeki form, profildeki bağlantı ve haritadaki telefon aynı ekibe gitsin."},
-      {"title": "Ayda bir üçlü kontrol", "text": "Üç yüzeyi yan yana açıp ilk cümleyi okumak yeter."}
+      {
+        "title": "Dört bilgiyi karşılaştırın",
+        "text": "İşletme adı, öncelikli hizmet, hizmet bölgesi ve iletişim yolunu her profilde kontrol edin."
+      },
+      {
+        "title": "Metni kanala göre yazın",
+        "text": "Instagram’da kısa, sitede ayrıntılı anlatın. Temel bilgiler birbiriyle uyumlu kalsın."
+      },
+      {
+        "title": "Eski teklifleri bulun",
+        "text": "Sabit gönderileri, öne çıkanları ve eski kampanya sayfalarını da tarayın."
+      },
+      {
+        "title": "Müşteri yolunu deneyin",
+        "text": "Profildeki bağlantıyı açıp telefon, form veya randevunun doğru ekibe ulaştığını kontrol edin."
+      }
     ],
-    "hashtags": ["GEO", "GoogleHarita", "Instagram", "Marka", "GemAgency"]
+    "hashtags": [
+      "GEO",
+      "MarkaTutarlılığı",
+      "GoogleİşletmeProfili",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den PROFİL yazıp web sitenizi ve Instagram hesabınızı paylaşın. İki kanalda hangi bilgileri hizalayabileceğinizi konuşalım.",
+    "caption": "Instagram’da başka, Google’da başka bir işletme gibi mi görünüyorsunuz?\n\nInstagram bio’su “Türkiye geneli” derken sitede yalnızca İzmir yazıyorsa teklif isteyen biri nerede hizmet aldığını bilemez.\n\n• İşletme adı, öncelikli hizmet, hizmet bölgesi ve iletişim yolunu her profilde kontrol edin.\n• Instagram’da kısa, sitede ayrıntılı anlatın. Temel bilgiler birbiriyle uyumlu kalsın.\n• Sabit gönderileri, öne çıkanları ve eski kampanya sayfalarını da tarayın.\n• Profildeki bağlantıyı açıp telefon, form veya randevunun doğru ekibe ulaştığını kontrol edin.\n\nDM’den PROFİL yazıp web sitenizi ve Instagram hesabınızı paylaşın. İki kanalda hangi bilgileri hizalayabileceğinizi konuşalım.\n\n#GEO #MarkaTutarlılığı #GoogleİşletmeProfili #GemAgency"
+  },
+  {
+    "id": "geo-ayni-anlatim-en",
+    "lang": "en",
+    "pillar": "geo",
+    "hook": "Do you look like two different businesses on Instagram and Google?",
+    "idea": "If your bio says “nationwide” and your site says “Izmir only,” prospects won’t know whether you serve them.",
+    "points": [
+      {
+        "title": "Compare four details",
+        "text": "Check your business name, priority service, service area and contact route across profiles."
+      },
+      {
+        "title": "Adapt the copy to the channel",
+        "text": "Keep Instagram brief and the website detailed while making sure key facts agree."
+      },
+      {
+        "title": "Look for outdated offers",
+        "text": "Include pinned posts, Highlights and old campaign pages in the review."
+      },
+      {
+        "title": "Test the customer journey",
+        "text": "Follow the profile link and check that calls, forms and appointments reach the right team."
+      }
+    ],
+    "hashtags": [
+      "GEO",
+      "BrandConsistency",
+      "GoogleBusinessProfile",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM PROFILE with your website and Instagram handle. Let’s see which details need to line up.",
+    "caption": "Do you look like two different businesses on Instagram and Google?\n\nIf your bio says “nationwide” and your site says “Izmir only,” prospects won’t know whether you serve them.\n\n• Check your business name, priority service, service area and contact route across profiles.\n• Keep Instagram brief and the website detailed while making sure key facts agree.\n• Include pinned posts, Highlights and old campaign pages in the review.\n• Follow the profile link and check that calls, forms and appointments reach the right team.\n\nDM PROFILE with your website and Instagram handle. Let’s see which details need to line up.\n\n#GEO #BrandConsistency #GoogleBusinessProfile #GemAgency"
   },
   {
     "id": "brand-tek-cumle",
     "lang": "tr",
     "pillar": "brand",
-    "hook": "Markanızı bir cümlede anlatamıyorsanız reklam da dağılır mı?",
-    "idea": "Tek cümle yoksa her paylaşım yeni bir marka gibi görünür.",
+    "hook": "Biri sizi bir arkadaşına önerse markanızı nasıl anlatır?",
+    "idea": "İyi bir konumlandırma cümlesi, yönlendirme yapan kişinin kimi size göndereceğini anlamasını sağlar.",
     "points": [
-      {"title": "Kime ne iş yaptığınızı yazın", "text": "Sektörün adı değil, müşterinin satın aldığı iş cümlede olsun."},
-      {"title": "Üç vaadi alt alta silin", "text": "Kalite, güven ve yenilik tek başına sizi ayırmaz."},
-      {"title": "Cümleyi profile koyun", "text": "Biyografi, site başlığı ve kartvizit aynı cümleyi taşısın."},
-      {"title": "Her gönderi bu cümleye hizmet etsin", "text": "Konu değişse de altta aynı iş kalsın."}
+      {
+        "title": "Önce kime çalıştığınızı yazın",
+        "text": "“Yerel hizmet işletmeleri” gibi tanınabilir bir müşteri grubu seçin."
+      },
+      {
+        "title": "Satın alınan işi tarif edin",
+        "text": "“Reklam, açılış sayfası ve talep takibi kuruyoruz” gibi somut bir iş yazın."
+      },
+      {
+        "title": "Sonuca bağlayın",
+        "text": "İşletme sahibinin neyi görebileceğini yazın. Örneğin hangi kampanyadan satış görüşmesi çıktığını."
+      },
+      {
+        "title": "Birine sesli okutun",
+        "text": "Cümleyi okuyan kişi size hangi müşteriyi yönlendireceğini söyleyebiliyor mu?"
+      }
     ],
-    "hashtags": ["Marka", "Konumlandırma", "İşletme", "DijitalPazarlama", "GemAgency"]
+    "hashtags": [
+      "MarkaKonumlandırma",
+      "MarkaDili",
+      "DijitalPazarlama",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den MARKA yazıp işletmenizi şu an nasıl anlattığınızı gönderin. Daha somut bir cümle üzerinde konuşalım.",
+    "caption": "Biri sizi bir arkadaşına önerse markanızı nasıl anlatır?\n\nİyi bir konumlandırma cümlesi, yönlendirme yapan kişinin kimi size göndereceğini anlamasını sağlar.\n\n• “Yerel hizmet işletmeleri” gibi tanınabilir bir müşteri grubu seçin.\n• “Reklam, açılış sayfası ve talep takibi kuruyoruz” gibi somut bir iş yazın.\n• İşletme sahibinin neyi görebileceğini yazın. Örneğin hangi kampanyadan satış görüşmesi çıktığını.\n• Cümleyi okuyan kişi size hangi müşteriyi yönlendireceğini söyleyebiliyor mu?\n\nDM’den MARKA yazıp işletmenizi şu an nasıl anlattığınızı gönderin. Daha somut bir cümle üzerinde konuşalım.\n\n#MarkaKonumlandırma #MarkaDili #DijitalPazarlama #GemAgency"
+  },
+  {
+    "id": "brand-tek-cumle-en",
+    "lang": "en",
+    "pillar": "brand",
+    "hook": "How would a customer describe your business to a friend?",
+    "idea": "A strong positioning line helps someone know exactly who to refer to you.",
+    "points": [
+      {
+        "title": "Name who you serve",
+        "text": "Choose a recognizable group, such as local service businesses."
+      },
+      {
+        "title": "Describe what people buy",
+        "text": "Use concrete language such as “We build ad campaigns, landing pages and lead tracking.”"
+      },
+      {
+        "title": "Connect it to the outcome",
+        "text": "Say what the owner will be able to see, such as which campaigns lead to sales conversations."
+      },
+      {
+        "title": "Read it out loud",
+        "text": "Can someone hear the line and tell you who they’d send your way?"
+      }
+    ],
+    "hashtags": [
+      "BrandPositioning",
+      "BrandMessaging",
+      "DigitalMarketing",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM BRAND with the line you use to describe your business. Let’s make it more specific.",
+    "caption": "How would a customer describe your business to a friend?\n\nA strong positioning line helps someone know exactly who to refer to you.\n\n• Choose a recognizable group, such as local service businesses.\n• Use concrete language such as “We build ad campaigns, landing pages and lead tracking.”\n• Say what the owner will be able to see, such as which campaigns lead to sales conversations.\n• Can someone hear the line and tell you who they’d send your way?\n\nDM BRAND with the line you use to describe your business. Let’s make it more specific.\n\n#BrandPositioning #BrandMessaging #DigitalMarketing #GemAgency"
   },
   {
     "id": "brand-teklif-hatti",
     "lang": "tr",
     "pillar": "brand",
-    "hook": "Herkes dijital pazarlama yazıyorsa sizin cümleniz ne?",
-    "idea": "Fark, süslü sonuçta değil, nasıl çalıştığınızı söylemekte.",
+    "hook": "“Reklam yönetiyoruz” diyorsunuz. Müşteri tam olarak ne alıyor?",
+    "idea": "Bir teklif, kapsamı ve işleyişi anlattığında müşteri fiyatı hangi hizmetle karşılaştırdığını bilir.",
     "points": [
-      {"title": "Yöntemi adlandırın", "text": "Ölçüm, sayfa ve reklamı ayrı satmak yerine nasıl bir araya getirdiğinizi söyleyin."},
-      {"title": "Sonuç uydurmayın", "text": "Henüz ölçmediğiniz bir artışı vaadin ortasına koymayın."},
-      {"title": "Kime olmadığını da söyleyin", "text": "Herkese uygun teklif, kimseye ait görünmez."},
-      {"title": "Teklif sayfasında tekrar edin", "text": "İlk görüşmede anlattığınız iş, sitedeki teklif satırıyla aynı olsun."}
+      {
+        "title": "Teslimatı somutlaştırın",
+        "text": "Kurulum, açılış sayfası, ölçüm ve raporlamanın hangilerinin kapsamda olduğunu belirtin."
+      },
+      {
+        "title": "İlk adımı tarif edin",
+        "text": "Örneğin önce form akışını test eder, ardından kampanyadan gelen talepleri incelersiniz."
+      },
+      {
+        "title": "Kime uyduğunu söyleyin",
+        "text": "Örneğin satışa dönen talepleri düzenli takip edebilen bir işletme için teklifin neden uygun olduğunu açıklayın."
+      },
+      {
+        "title": "İlerlemeyi görünür kılın",
+        "text": "Hangi raporun, hangi sıklıkta ve hangi kararlara yardımcı olmak için paylaşılacağını yazın."
+      }
     ],
-    "hashtags": ["Marka", "Teklif", "Konumlandırma", "İşletme", "GemAgency"]
+    "hashtags": [
+      "DeğerÖnerisi",
+      "AjansTeklifi",
+      "MarkaKonumlandırma",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den KAPSAM yazıp teklifinizin ilk paragrafını gönderin. Müşterinin hangi ayrıntıyı aradığını konuşalım.",
+    "caption": "“Reklam yönetiyoruz” diyorsunuz. Müşteri tam olarak ne alıyor?\n\nBir teklif, kapsamı ve işleyişi anlattığında müşteri fiyatı hangi hizmetle karşılaştırdığını bilir.\n\n• Kurulum, açılış sayfası, ölçüm ve raporlamanın hangilerinin kapsamda olduğunu belirtin.\n• Örneğin önce form akışını test eder, ardından kampanyadan gelen talepleri incelersiniz.\n• Örneğin satışa dönen talepleri düzenli takip edebilen bir işletme için teklifin neden uygun olduğunu açıklayın.\n• Hangi raporun, hangi sıklıkta ve hangi kararlara yardımcı olmak için paylaşılacağını yazın.\n\nDM’den KAPSAM yazıp teklifinizin ilk paragrafını gönderin. Müşterinin hangi ayrıntıyı aradığını konuşalım.\n\n#DeğerÖnerisi #AjansTeklifi #MarkaKonumlandırma #GemAgency"
+  },
+  {
+    "id": "brand-teklif-hatti-en",
+    "lang": "en",
+    "pillar": "brand",
+    "hook": "“We manage ads.” What does the customer actually get?",
+    "idea": "When your offer explains the scope and process, the buyer knows what they’re comparing on price.",
+    "points": [
+      {
+        "title": "Make the deliverables concrete",
+        "text": "State whether setup, landing pages, tracking and reporting are included."
+      },
+      {
+        "title": "Describe the first step",
+        "text": "For example, test the enquiry flow before reviewing the leads your campaigns generate."
+      },
+      {
+        "title": "Say who it fits",
+        "text": "Explain why the offer suits a business that can track which enquiries turn into sales."
+      },
+      {
+        "title": "Make progress visible",
+        "text": "Tell buyers which reports they’ll get, how often, and what decisions those reports support."
+      }
+    ],
+    "hashtags": [
+      "ValueProposition",
+      "AgencyOffer",
+      "BrandPositioning",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM SCOPE with the first paragraph of your offer. Let’s find the detail a buyer would look for.",
+    "caption": "“We manage ads.” What does the customer actually get?\n\nWhen your offer explains the scope and process, the buyer knows what they’re comparing on price.\n\n• State whether setup, landing pages, tracking and reporting are included.\n• For example, test the enquiry flow before reviewing the leads your campaigns generate.\n• Explain why the offer suits a business that can track which enquiries turn into sales.\n• Tell buyers which reports they’ll get, how often, and what decisions those reports support.\n\nDM SCOPE with the first paragraph of your offer. Let’s find the detail a buyer would look for.\n\n#ValueProposition #AgencyOffer #BrandPositioning #GemAgency"
   },
   {
     "id": "brand-renk-duzeni",
     "lang": "tr",
     "pillar": "brand",
-    "hook": "Logonuz, siteniz ve gönderiniz aynı renkleri mi kullanıyor?",
-    "idea": "Her paylaşımda renk değişirse profil bir ajansa ait görünmez.",
+    "hook": "Logonuzu kapatsak gönderinin size ait olduğu anlaşılır mı?",
+    "idea": "Renk, tipografi ve kadraj birlikte tekrarlandığında insanlar markanızı akışta daha kolay tanıyabilir.",
     "points": [
-      {"title": "İki renk seçin", "text": "Biri zemin, biri vurgu. Üçüncü rengi ancak küçük bir ayrıntıda kullanın."},
-      {"title": "Yazı tipini sabitleyin", "text": "Başlık fontu ile gövde fontu sitede neyse görselde de o olsun."},
-      {"title": "Logoyu eğip bozmayın", "text": "Filtre, gölge ve yeni renk logoyu başka marka yapar."},
-      {"title": "Şablonu iki kez kullanın", "text": "Aynı düzenin ikinci gönderide de tanınması, tek seferlik tasarımdan iyidir."}
+      {
+        "title": "Renklerin görevini belirleyin",
+        "text": "Bir palet içinde zemin, vurgu ve metin renklerini tanımlayın."
+      },
+      {
+        "title": "Küçük ekranda okuyun",
+        "text": "Kapak metnini gerçek telefon boyutunda açıp kontrastı ve satır uzunluğunu kontrol edin."
+      },
+      {
+        "title": "Tekrarlanabilir bir kapak düzeni kurun",
+        "text": "Başlığın yeri ve boyutu sabit kalabilir. Görseli konuya göre değiştirin."
+      },
+      {
+        "title": "Üç gönderiyi yan yana görün",
+        "text": "Reels kapağı, proje paylaşımı ve bilgi postu aynı markanın işi gibi okunuyor mu?"
+      }
     ],
-    "hashtags": ["MarkaKimliği", "Tasarım", "SosyalMedya", "GemAgency"]
+    "hashtags": [
+      "MarkaKimliği",
+      "GörselKimlik",
+      "SosyalMedyaTasarımı",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den KİMLİK yazıp üç gönderinizi paylaşın. Akışta en çok hangi görsel öğenin değiştiğine bakalım.",
+    "caption": "Logonuzu kapatsak gönderinin size ait olduğu anlaşılır mı?\n\nRenk, tipografi ve kadraj birlikte tekrarlandığında insanlar markanızı akışta daha kolay tanıyabilir.\n\n• Bir palet içinde zemin, vurgu ve metin renklerini tanımlayın.\n• Kapak metnini gerçek telefon boyutunda açıp kontrastı ve satır uzunluğunu kontrol edin.\n• Başlığın yeri ve boyutu sabit kalabilir. Görseli konuya göre değiştirin.\n• Reels kapağı, proje paylaşımı ve bilgi postu aynı markanın işi gibi okunuyor mu?\n\nDM’den KİMLİK yazıp üç gönderinizi paylaşın. Akışta en çok hangi görsel öğenin değiştiğine bakalım.\n\n#MarkaKimliği #GörselKimlik #SosyalMedyaTasarımı #GemAgency"
+  },
+  {
+    "id": "brand-renk-duzeni-en",
+    "lang": "en",
+    "pillar": "brand",
+    "hook": "Cover your logo. Would people still recognize the post as yours?",
+    "idea": "Repeating colour, typography and framing gives people more ways to recognize your brand in the feed.",
+    "points": [
+      {
+        "title": "Give each colour a job",
+        "text": "Define background, accent and text colours within your palette."
+      },
+      {
+        "title": "Read it on a small screen",
+        "text": "Open the cover at actual phone size and check contrast and line length."
+      },
+      {
+        "title": "Build a repeatable cover layout",
+        "text": "Keep headline position and size consistent. Change the image to suit the subject."
+      },
+      {
+        "title": "Compare three posts side by side",
+        "text": "Do the Reel cover, project post and educational post feel like they came from the same brand?"
+      }
+    ],
+    "hashtags": [
+      "BrandIdentity",
+      "VisualIdentity",
+      "SocialMediaDesign",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM IDENTITY with three posts. Let’s see which visual element shifts the most across your feed.",
+    "caption": "Cover your logo. Would people still recognize the post as yours?\n\nRepeating colour, typography and framing gives people more ways to recognize your brand in the feed.\n\n• Define background, accent and text colours within your palette.\n• Open the cover at actual phone size and check contrast and line length.\n• Keep headline position and size consistent. Change the image to suit the subject.\n• Do the Reel cover, project post and educational post feel like they came from the same brand?\n\nDM IDENTITY with three posts. Let’s see which visual element shifts the most across your feed.\n\n#BrandIdentity #VisualIdentity #SocialMediaDesign #GemAgency"
   },
   {
     "id": "brand-musteri-dili",
     "lang": "tr",
     "pillar": "brand",
-    "hook": "Müşteri sizin teriminizi mi kullanıyor, kendi derdini mi?",
-    "idea": "Ajans diliyle yazılan gönderi, işletme sahibinin sorusunu ıskalar.",
+    "hook": "Müşteri “CRO lazım” diyor mu, “Siteye gelen neden aramıyor?” mu?",
+    "idea": "Satış görüşmelerindeki kelimeler, Instagram’da dikkat çeken bir giriş ve sitede anlaşılır bir hizmet metni için iyi başlangıçtır.",
     "points": [
-      {"title": "Satış görüşmesini not edin", "text": "Müşterinin kullandığı cümleyi bir sonraki başlık yapın."},
-      {"title": "Kısaltmayı ikinci sıraya alın", "text": "Önce düz anlatım, sonra terim. Tersi ancak meslektaşa yazılır."},
-      {"title": "Sorunla açın", "text": "Hizmet listesinden önce, o hafta çözülecek tek bir sıkışma olsun."},
-      {"title": "Kapanışı işe bağlayın", "text": "Beğeni istemek yerine bugün bakılacak yeri söyleyin."}
+      {
+        "title": "Soruyu olduğu gibi yazın",
+        "text": "“Talep geliyor ama kimse dönmüyor” cümlesini içeriğin açılışına taşıyın."
+      },
+      {
+        "title": "Terimi örnekle öğretin",
+        "text": "“Nitelikli talep” diyorsanız, hizmet alanına ve proje kapsamına uyan bir başvuruyu tarif edin."
+      },
+      {
+        "title": "Tek bir sorunu açın",
+        "text": "Başvurunun düşmesi, ekip ataması veya ilk yanıt süresi gibi bir adımı seçin."
+      },
+      {
+        "title": "Yanıtlanabilir bir kapanış yazın",
+        "text": "“Son talebiniz kime düştü?” gibi okuyucunun kendi işinde kontrol edebileceği bir soru sorun."
+      }
     ],
-    "hashtags": ["MarkaDili", "İçerik", "İşletme", "Pazarlama", "GemAgency"]
+    "hashtags": [
+      "MarkaDili",
+      "İçerikPazarlaması",
+      "MetinYazarlığı",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den MÜŞTERİ yazıp görüşmelerde en sık duyduğunuz cümleyi gönderin. Onu bir gönderi açılışına çevirelim.",
+    "caption": "Müşteri “CRO lazım” diyor mu, “Siteye gelen neden aramıyor?” mu?\n\nSatış görüşmelerindeki kelimeler, Instagram’da dikkat çeken bir giriş ve sitede anlaşılır bir hizmet metni için iyi başlangıçtır.\n\n• “Talep geliyor ama kimse dönmüyor” cümlesini içeriğin açılışına taşıyın.\n• “Nitelikli talep” diyorsanız, hizmet alanına ve proje kapsamına uyan bir başvuruyu tarif edin.\n• Başvurunun düşmesi, ekip ataması veya ilk yanıt süresi gibi bir adımı seçin.\n• “Son talebiniz kime düştü?” gibi okuyucunun kendi işinde kontrol edebileceği bir soru sorun.\n\nDM’den MÜŞTERİ yazıp görüşmelerde en sık duyduğunuz cümleyi gönderin. Onu bir gönderi açılışına çevirelim.\n\n#MarkaDili #İçerikPazarlaması #MetinYazarlığı #GemAgency"
+  },
+  {
+    "id": "brand-musteri-dili-en",
+    "lang": "en",
+    "pillar": "brand",
+    "hook": "Do your customers ask for CRO or ask why website visitors never call?",
+    "idea": "The words people use on sales calls are a good starting point for an Instagram hook and clear website copy.",
+    "points": [
+      {
+        "title": "Write the question the way they say it",
+        "text": "Try opening with “We get leads, but nobody follows up.”"
+      },
+      {
+        "title": "Teach the term with an example",
+        "text": "If you say “qualified lead,” describe an enquiry that fits the service area and project scope."
+      },
+      {
+        "title": "Unpack one problem",
+        "text": "Pick a step such as lead intake, team assignment or time to first response."
+      },
+      {
+        "title": "Close with a question people can answer",
+        "text": "Ask something the reader can check in their own business, such as “Who received your last enquiry?”"
+      }
+    ],
+    "hashtags": [
+      "BrandVoice",
+      "ContentMarketing",
+      "Copywriting",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM CUSTOMER with the line you hear most on sales calls. Let’s turn it into a post opener.",
+    "caption": "Do your customers ask for CRO or ask why website visitors never call?\n\nThe words people use on sales calls are a good starting point for an Instagram hook and clear website copy.\n\n• Try opening with “We get leads, but nobody follows up.”\n• If you say “qualified lead,” describe an enquiry that fits the service area and project scope.\n• Pick a step such as lead intake, team assignment or time to first response.\n• Ask something the reader can check in their own business, such as “Who received your last enquiry?”\n\nDM CUSTOMER with the line you hear most on sales calls. Let’s turn it into a post opener.\n\n#BrandVoice #ContentMarketing #Copywriting #GemAgency"
   },
   {
     "id": "brand-profil-ilk-bakis",
     "lang": "tr",
     "pillar": "brand",
-    "hook": "Profiliniz ilk bakışta ne iş yaptığınızı söylüyor mu?",
-    "idea": "Fotoğraf, ad ve ilk ızgara aynı işi anlatmıyorsa ziyaretçi çıkar.",
+    "hook": "Profilinize gelen biri teklif istemek için nereye dokunacağını biliyor mu?",
+    "idea": "Instagram profiliniz, birinin sizi tanıdığı, işinizi gördüğü ve iletişim kararı verdiği kısa bir satış yolculuğu olabilir.",
     "points": [
-      {"title": "Adda marka görünsün", "text": "Kişi adının yanında işin adı durmuyorsa biyografiye yük binmesin."},
-      {"title": "Fotoğraf logoyla aynı olsun", "text": "Profil görseli, sitedeki işaretle aynı olmalı."},
-      {"title": "İlk kareler aynı düzeni taşısın", "text": "Üst üste gelen gönderilerde renk ve başlık yeri değişmesin."},
-      {"title": "Bağlantı çalışan sayfaya gitsin", "text": "Kırık veya genel ana sayfa yerine ilgili hizmet sayfasını verin."}
+      {
+        "title": "İlk satıra işinizi yazın",
+        "text": "Profil adı ve biyografi birlikte kime ne sunduğunuzu açıklasın."
+      },
+      {
+        "title": "Sabit gönderilerle yolu gösterin",
+        "text": "Bir hizmet anlatımı, bir izinli proje örneği ve bir iletişim gönderisi kullanın."
+      },
+      {
+        "title": "Bağlantıyı teklifle eşleştirin",
+        "text": "Biyografide keşif görüşmesi yazıyorsa bağlantıdan o adıma ulaşılabilsin."
+      },
+      {
+        "title": "Kendi telefonunuzda test edin",
+        "text": "Profilden iki adım ilerleyin. Açılan sayfa ve iletişim bilgileri beklentiyle uyumlu mu?"
+      }
     ],
-    "hashtags": ["Instagram", "Marka", "Profil", "SosyalMedya", "GemAgency"]
+    "hashtags": [
+      "InstagramPazarlaması",
+      "MarkaDili",
+      "InstagramBiyografi",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den BİYO yazıp profilinizi paylaşın. İlk bakışta iletişimi zorlaştıran bir noktayı birlikte bulalım.",
+    "caption": "Profilinize gelen biri teklif istemek için nereye dokunacağını biliyor mu?\n\nInstagram profiliniz, birinin sizi tanıdığı, işinizi gördüğü ve iletişim kararı verdiği kısa bir satış yolculuğu olabilir.\n\n• Profil adı ve biyografi birlikte kime ne sunduğunuzu açıklasın.\n• Bir hizmet anlatımı, bir izinli proje örneği ve bir iletişim gönderisi kullanın.\n• Biyografide keşif görüşmesi yazıyorsa bağlantıdan o adıma ulaşılabilsin.\n• Profilden iki adım ilerleyin. Açılan sayfa ve iletişim bilgileri beklentiyle uyumlu mu?\n\nDM’den BİYO yazıp profilinizi paylaşın. İlk bakışta iletişimi zorlaştıran bir noktayı birlikte bulalım.\n\n#InstagramPazarlaması #MarkaDili #InstagramBiyografi #GemAgency"
+  },
+  {
+    "id": "brand-profil-ilk-bakis-en",
+    "lang": "en",
+    "pillar": "brand",
+    "hook": "Does a first-time profile visitor know where to tap for a quote?",
+    "idea": "Your Instagram profile can take someone from discovering you to seeing your work and deciding how to get in touch.",
+    "points": [
+      {
+        "title": "Lead with what you do",
+        "text": "Use your profile name and bio together to explain who you serve and what you offer."
+      },
+      {
+        "title": "Let pinned posts guide people",
+        "text": "Pin a service overview, a project you can share and a post explaining how to reach you."
+      },
+      {
+        "title": "Match the link to the offer",
+        "text": "If the bio promises a discovery call, give visitors a clear way to book it."
+      },
+      {
+        "title": "Test on your own phone",
+        "text": "Take two steps from the profile. Do the destination and contact details match what you expected?"
+      }
+    ],
+    "hashtags": [
+      "InstagramMarketing",
+      "BrandMessaging",
+      "InstagramBio",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM BIO with your handle. Let’s find one place where getting in touch could be easier.",
+    "caption": "Does a first-time profile visitor know where to tap for a quote?\n\nYour Instagram profile can take someone from discovering you to seeing your work and deciding how to get in touch.\n\n• Use your profile name and bio together to explain who you serve and what you offer.\n• Pin a service overview, a project you can share and a post explaining how to reach you.\n• If the bio promises a discovery call, give visitors a clear way to book it.\n• Take two steps from the profile. Do the destination and contact details match what you expected?\n\nDM BIO with your handle. Let’s find one place where getting in touch could be easier.\n\n#InstagramMarketing #BrandMessaging #InstagramBio #GemAgency"
   },
   {
     "id": "brand-ad-alanadi",
     "lang": "tr",
     "pillar": "brand",
-    "hook": "Ajans adınız ile site adresiniz ilk bakışta bağlanıyor mu?",
-    "idea": "Ad ile adres farklıysa ziyaretçi yanlış yere gittiğini sanır.",
+    "hook": "Markanızı duyan biri ertesi gün doğru siteyi bulabilir mi?",
+    "idea": "Logo, profil adı, alan adı ve teklif e-postası farklı isimler taşıdığında müşterinin doğru işletmeyi doğrulaması zorlaşır.",
     "points": [
-      {"title": "Adresi gönderide açık yazın", "text": "Yalnızca bağlantıya güvenmeyin. Adres görselin üzerinde de dursun."},
-      {"title": "Aynı yazımı kullanın", "text": "Ajans adı profilde, sitede ve faturada aynı sırayla yazılsın."},
-      {"title": "Eski adı yönlendirin", "text": "Kullanmadığınız adres duruyorsa yeni adrese gitsin, boş kalmasın."},
-      {"title": "Başka markanın adını öne çıkarmayın", "text": "Araç ve platform adları, kendi adınızın önüne geçmesin."}
+      {
+        "title": "Söylenişi test edin",
+        "text": "Marka adını birine söyleyin ve adresi kendi başına nasıl yazdığını görün."
+      },
+      {
+        "title": "Temas noktalarını hizalayın",
+        "text": "Profil adı, site başlığı ve teklif e-postasında marka yazımı tutarlı olsun."
+      },
+      {
+        "title": "Eski adresleri kontrol edin",
+        "text": "Ad değiştiyse eski adresteki önemli sayfaların uygun yeni karşılıklarına yönlendiğini doğrulayın."
+      },
+      {
+        "title": "Mobilde geçişe bakın",
+        "text": "Instagram’dan siteye geçen biri logoyu ve hizmet bilgisini ilk ekranda tanıyabilsin."
+      }
     ],
-    "hashtags": ["Marka", "AlanAdı", "WebSitesi", "GemAgency"]
+    "hashtags": [
+      "AlanAdı",
+      "MarkaKimliği",
+      "WebSitesi",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den ALAN ADI yazıp marka adınızı ve site adresinizi gönderin. Bir müşterinin ikisini nasıl bağladığını konuşalım.",
+    "caption": "Markanızı duyan biri ertesi gün doğru siteyi bulabilir mi?\n\nLogo, profil adı, alan adı ve teklif e-postası farklı isimler taşıdığında müşterinin doğru işletmeyi doğrulaması zorlaşır.\n\n• Marka adını birine söyleyin ve adresi kendi başına nasıl yazdığını görün.\n• Profil adı, site başlığı ve teklif e-postasında marka yazımı tutarlı olsun.\n• Ad değiştiyse eski adresteki önemli sayfaların uygun yeni karşılıklarına yönlendiğini doğrulayın.\n• Instagram’dan siteye geçen biri logoyu ve hizmet bilgisini ilk ekranda tanıyabilsin.\n\nDM’den ALAN ADI yazıp marka adınızı ve site adresinizi gönderin. Bir müşterinin ikisini nasıl bağladığını konuşalım.\n\n#AlanAdı #MarkaKimliği #WebSitesi #GemAgency"
+  },
+  {
+    "id": "brand-ad-alanadi-en",
+    "lang": "en",
+    "pillar": "brand",
+    "hook": "Could someone hear your brand name today and find the right site tomorrow?",
+    "idea": "Customers have a harder time verifying they’ve found the right business when your logo, profile, domain and quote email carry different names.",
+    "points": [
+      {
+        "title": "Test how it sounds",
+        "text": "Say your brand name aloud and see how someone types the address without help."
+      },
+      {
+        "title": "Align your touchpoints",
+        "text": "Keep the brand spelling consistent across your profile, website heading and quote emails."
+      },
+      {
+        "title": "Check old URLs",
+        "text": "After a name change, verify that important old pages redirect to their relevant new destinations."
+      },
+      {
+        "title": "Check the mobile transition",
+        "text": "Let visitors recognize your logo and service when they land on your site from Instagram."
+      }
+    ],
+    "hashtags": [
+      "DomainName",
+      "BrandIdentity",
+      "Website",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM DOMAIN with your brand name and URL. Let’s look at how a customer would connect the two.",
+    "caption": "Could someone hear your brand name today and find the right site tomorrow?\n\nCustomers have a harder time verifying they’ve found the right business when your logo, profile, domain and quote email carry different names.\n\n• Say your brand name aloud and see how someone types the address without help.\n• Keep the brand spelling consistent across your profile, website heading and quote emails.\n• After a name change, verify that important old pages redirect to their relevant new destinations.\n• Let visitors recognize your logo and service when they land on your site from Instagram.\n\nDM DOMAIN with your brand name and URL. Let’s look at how a customer would connect the two.\n\n#DomainName #BrandIdentity #Website #GemAgency"
   },
   {
     "id": "web-ilk-ekran",
     "lang": "tr",
     "pillar": "web",
-    "hook": "Sitenizin ilk ekranında ne iş yaptığınız görünüyor mu?",
-    "idea": "Kaydırma gerekmeden iş, kime olduğu ve nasıl ulaşılacağı durmalı.",
+    "hook": "Web sitenizi beş saniye açın. Ne iş yaptığınız anlaşılıyor mu?",
+    "idea": "İlk ekranda hizmet, müşteri ve sonraki adım görünüyorsa ziyaretçi sayfayı neden inceleyeceğini daha çabuk anlar.",
     "points": [
-      {"title": "Başlık bir iş söylesin", "text": "Hoş geldiniz yerine yapılan iş yazılsın."},
-      {"title": "Kime olduğunu ekleyin", "text": "Her işletme değil, asıl çalıştığınız müşteri tipi görünsün."},
-      {"title": "Ulaşım görünsün", "text": "Form, telefon veya takvim ilk ekranda kaybolmasın."},
-      {"title": "Slider ile gizlemeyin", "text": "Dönen görsel, asıl cümlenin üstünü kapatmasın."}
+      {
+        "title": "Hizmeti başlığa yazın",
+        "text": "“Villa tadilatı ve anahtar teslim yenileme” gibi satın alınabilecek bir işi söyleyin."
+      },
+      {
+        "title": "Kapsamı tek satırda netleştirin",
+        "text": "Hizmet bölgesini veya çalıştığınız müşteri tipini alt metne ekleyin."
+      },
+      {
+        "title": "İlk adımı görünür kılın",
+        "text": "Birincil buton “Keşif görüşmesi iste” gibi tıklama sonrasını anlatsın."
+      },
+      {
+        "title": "Sayfayı tanımayan biriyle deneyin",
+        "text": "Mobilde ilk ekranı gösterip ne yaptığınızı ve nereye dokunacağını sorun."
+      }
     ],
-    "hashtags": ["WebTasarım", "WebSitesi", "Dönüşüm", "İşletme", "GemAgency"]
+    "hashtags": [
+      "WebTasarım",
+      "AçılışSayfası",
+      "DönüşümOptimizasyonu",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den İLK EKRAN yazıp site adresinizi gönderin. Bir ziyaretçinin ilk bakışta hangi bilgiyi arayacağını konuşalım.",
+    "caption": "Web sitenizi beş saniye açın. Ne iş yaptığınız anlaşılıyor mu?\n\nİlk ekranda hizmet, müşteri ve sonraki adım görünüyorsa ziyaretçi sayfayı neden inceleyeceğini daha çabuk anlar.\n\n• “Villa tadilatı ve anahtar teslim yenileme” gibi satın alınabilecek bir işi söyleyin.\n• Hizmet bölgesini veya çalıştığınız müşteri tipini alt metne ekleyin.\n• Birincil buton “Keşif görüşmesi iste” gibi tıklama sonrasını anlatsın.\n• Mobilde ilk ekranı gösterip ne yaptığınızı ve nereye dokunacağını sorun.\n\nDM’den İLK EKRAN yazıp site adresinizi gönderin. Bir ziyaretçinin ilk bakışta hangi bilgiyi arayacağını konuşalım.\n\n#WebTasarım #AçılışSayfası #DönüşümOptimizasyonu #GemAgency"
+  },
+  {
+    "id": "web-ilk-ekran-en",
+    "lang": "en",
+    "pillar": "web",
+    "hook": "Open your website for five seconds. Can someone tell what you do?",
+    "idea": "When the first screen shows the service, the customer and the next step, visitors can quickly tell why they should keep reading.",
+    "points": [
+      {
+        "title": "Put the service in the headline",
+        "text": "Name something people can buy, such as “Villa renovations and turnkey remodeling.”"
+      },
+      {
+        "title": "Clarify the scope in one line",
+        "text": "Use the supporting copy to name your service area or the customers you work with."
+      },
+      {
+        "title": "Make the first step visible",
+        "text": "Use a primary button that sets expectations, such as “Request a site visit.”"
+      },
+      {
+        "title": "Test with someone new to the site",
+        "text": "Show the first screen on mobile and ask what you do and where they would tap."
+      }
+    ],
+    "hashtags": [
+      "WebDesign",
+      "LandingPage",
+      "ConversionOptimization",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM FIRST SCREEN with your URL. Let’s talk about what a new visitor would look for first.",
+    "caption": "Open your website for five seconds. Can someone tell what you do?\n\nWhen the first screen shows the service, the customer and the next step, visitors can quickly tell why they should keep reading.\n\n• Name something people can buy, such as “Villa renovations and turnkey remodeling.”\n• Use the supporting copy to name your service area or the customers you work with.\n• Use a primary button that sets expectations, such as “Request a site visit.”\n• Show the first screen on mobile and ask what you do and where they would tap.\n\nDM FIRST SCREEN with your URL. Let’s talk about what a new visitor would look for first.\n\n#WebDesign #LandingPage #ConversionOptimization #GemAgency"
   },
   {
     "id": "web-kisa-form",
     "lang": "tr",
     "pillar": "web",
-    "hook": "Formunuz sekiz alandan uzun olduğu için mi yarım kalıyor?",
-    "idea": "İlk temasta gereken bilgi azdır. Gerisi görüşmede sorulur.",
+    "hook": "Formu kısaltınca satış ekibinin işi kolaylaşıyor mu?",
+    "idea": "Bir alan, başvuruyu doğru ekibe yönlendiriyorsa değerli olabilir. Aynı bilgi zaten ilk görüşmede alınıyorsa formu gereksiz yere uzatabilir.",
     "points": [
-      {"title": "Üç alan bırakın", "text": "Ad, iletişim ve neye ihtiyaç olduğu çoğu işletme için ilk adımda yeter."},
-      {"title": "Zorunlu yıldızı azaltın", "text": "Bütçe ve sektörü ilk formda zorunlu yapmak tamamlanmayı düşürür."},
-      {"title": "Teşekkürde sonraki adımı söyleyin", "text": "Gönderilince ne zaman döneceğiniz tek cümleyle yazsın."},
-      {"title": "Aynı formu telefonda doldurun", "text": "Parmakla zorlanan alan varsa kısaltın."}
+      {
+        "title": "Her alana bir görev verin",
+        "text": "Örneğin posta kodu, ekip gönderebildiğiniz bölgeleri belirlemek için kullanılabilir."
+      },
+      {
+        "title": "Zorunlu alanları gerekçelendirin",
+        "text": "İlk yanıt veya yönlendirme için gerekenleri zorunlu yapın. Ayrıntıları ikinci adıma bırakabilirsiniz."
+      },
+      {
+        "title": "Telefonla gönderip deneyin",
+        "text": "Otomatik doldurma, klavye türü, hata mesajı ve onay ekranını test edin."
+      },
+      {
+        "title": "Tamamlanma ve kaliteyi birlikte izleyin",
+        "text": "Form değişikliğinden sonra hem gönderim oranına hem uygun talep oranına bakın."
+      }
     ],
-    "hashtags": ["WebSitesi", "Form", "Dönüşüm", "İşletme", "GemAgency"]
+    "hashtags": [
+      "FormOptimizasyonu",
+      "KullanıcıDeneyimi",
+      "Dönüşüm",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den ALAN yazıp formunuzdaki zorunlu alanları gönderin. Hangisinin satış ekibine işe yarar bilgi verdiğine bakalım.",
+    "caption": "Formu kısaltınca satış ekibinin işi kolaylaşıyor mu?\n\nBir alan, başvuruyu doğru ekibe yönlendiriyorsa değerli olabilir. Aynı bilgi zaten ilk görüşmede alınıyorsa formu gereksiz yere uzatabilir.\n\n• Örneğin posta kodu, ekip gönderebildiğiniz bölgeleri belirlemek için kullanılabilir.\n• İlk yanıt veya yönlendirme için gerekenleri zorunlu yapın. Ayrıntıları ikinci adıma bırakabilirsiniz.\n• Otomatik doldurma, klavye türü, hata mesajı ve onay ekranını test edin.\n• Form değişikliğinden sonra hem gönderim oranına hem uygun talep oranına bakın.\n\nDM’den ALAN yazıp formunuzdaki zorunlu alanları gönderin. Hangisinin satış ekibine işe yarar bilgi verdiğine bakalım.\n\n#FormOptimizasyonu #KullanıcıDeneyimi #Dönüşüm #GemAgency"
+  },
+  {
+    "id": "web-kisa-form-en",
+    "lang": "en",
+    "pillar": "web",
+    "hook": "Will a shorter form actually help your sales team?",
+    "idea": "A field earns its place if it routes an enquiry to the right team. If the information can wait until the first call, it may be adding friction.",
+    "points": [
+      {
+        "title": "Give each field a job",
+        "text": "A postal code can help determine whether the job is in your service area."
+      },
+      {
+        "title": "Keep required fields purposeful",
+        "text": "Require what you need to respond or route the enquiry. Save other details for the next step."
+      },
+      {
+        "title": "Submit it on a phone",
+        "text": "Test autofill, keyboard types, error messages and the confirmation screen."
+      },
+      {
+        "title": "Watch completion and quality together",
+        "text": "After changing the form, check both the submission rate and the share of enquiries that qualify."
+      }
+    ],
+    "hashtags": [
+      "FormOptimization",
+      "UserExperience",
+      "Conversions",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM FIELDS with your required fields. Let’s see which ones give sales information they can use.",
+    "caption": "Will a shorter form actually help your sales team?\n\nA field earns its place if it routes an enquiry to the right team. If the information can wait until the first call, it may be adding friction.\n\n• A postal code can help determine whether the job is in your service area.\n• Require what you need to respond or route the enquiry. Save other details for the next step.\n• Test autofill, keyboard types, error messages and the confirmation screen.\n• After changing the form, check both the submission rate and the share of enquiries that qualify.\n\nDM FIELDS with your required fields. Let’s see which ones give sales information they can use.\n\n#FormOptimization #UserExperience #Conversions #GemAgency"
   },
   {
     "id": "web-mobil-basparmak",
     "lang": "tr",
     "pillar": "web",
-    "hook": "Müşteriniz telefonda, menünüz masaüstüne mi göre?",
-    "idea": "Asıl bakılan ekran telefonsa tasarım orada bitmeli.",
+    "hook": "Mobil site testi. Tek elle teklif isteyebiliyor musunuz?",
+    "idea": "Telefon ekranında butonun görünmesi yeterli gelmeyebilir. Klavye açıldığında, menü kapandığında ve form hata verdiğinde deneyimi yeniden kontrol edin.",
     "points": [
-      {"title": "Butonu başparmağın yanına alın", "text": "Ulaşılacak yer, ekranın altında ve tek elle erişilir olmalı."},
-      {"title": "Yazıyı küçültmeyin", "text": "Yakınlaştırmadan okunmayan satır, mobilde yok sayılır."},
-      {"title": "Menüyü hizmetle sınırlayın", "text": "On bağlantılık menü yerine asıl üç iş görünsün."},
-      {"title": "Yatay kaydırmayı silin", "text": "Taşan tablo ve geniş görsel, sayfayı yana kaçırır."}
+      {
+        "title": "Dokunma alanlarına bakın",
+        "text": "Yan yana duran küçük bağlantılarda yanlış seçimin kolay olup olmadığını deneyin."
+      },
+      {
+        "title": "Sabit butonu formda test edin",
+        "text": "Alt iletişim butonu klavye açıldığında formu veya hata mesajını kapatmasın."
+      },
+      {
+        "title": "Taşan öğeyi bulun",
+        "text": "Telefonu yatay kaydırmaya zorlayan tablo, banner veya görseli tespit edin."
+      },
+      {
+        "title": "Sonuna kadar ilerleyin",
+        "text": "Menüden hizmet sayfasına, oradan form onayına kadar yolu gerçek bir telefonda tamamlayın."
+      }
     ],
-    "hashtags": ["WebTasarım", "Mobil", "WebSitesi", "İşletme", "GemAgency"]
+    "hashtags": [
+      "MobilTasarım",
+      "KullanıcıDeneyimi",
+      "WebTasarım",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den MOBİL yazıp telefon üzerinden en çok ziyaret edilen sayfanızı paylaşın. İlk mobil testi birlikte seçelim.",
+    "caption": "Mobil site testi. Tek elle teklif isteyebiliyor musunuz?\n\nTelefon ekranında butonun görünmesi yeterli gelmeyebilir. Klavye açıldığında, menü kapandığında ve form hata verdiğinde deneyimi yeniden kontrol edin.\n\n• Yan yana duran küçük bağlantılarda yanlış seçimin kolay olup olmadığını deneyin.\n• Alt iletişim butonu klavye açıldığında formu veya hata mesajını kapatmasın.\n• Telefonu yatay kaydırmaya zorlayan tablo, banner veya görseli tespit edin.\n• Menüden hizmet sayfasına, oradan form onayına kadar yolu gerçek bir telefonda tamamlayın.\n\nDM’den MOBİL yazıp telefon üzerinden en çok ziyaret edilen sayfanızı paylaşın. İlk mobil testi birlikte seçelim.\n\n#MobilTasarım #KullanıcıDeneyimi #WebTasarım #GemAgency"
+  },
+  {
+    "id": "web-mobil-basparmak-en",
+    "lang": "en",
+    "pillar": "web",
+    "hook": "The one-handed mobile test. Can you request a quote?",
+    "idea": "A visible button is only part of the experience. Check what happens when the keyboard opens, the menu closes and the form returns an error.",
+    "points": [
+      {
+        "title": "Check tap targets",
+        "text": "Try adjacent small links and see how easy it is to hit the wrong one."
+      },
+      {
+        "title": "Test sticky buttons around forms",
+        "text": "Make sure the contact button doesn’t cover a field or error message when the keyboard opens."
+      },
+      {
+        "title": "Find overflowing elements",
+        "text": "Look for tables, banners or images that force horizontal scrolling."
+      },
+      {
+        "title": "Finish the full journey",
+        "text": "Use a real phone to go from the menu to the service page and through form confirmation."
+      }
+    ],
+    "hashtags": [
+      "MobileDesign",
+      "UserExperience",
+      "WebDesign",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM MOBILE with your most-visited mobile page. Let’s pick the first usability check.",
+    "caption": "The one-handed mobile test. Can you request a quote?\n\nA visible button is only part of the experience. Check what happens when the keyboard opens, the menu closes and the form returns an error.\n\n• Try adjacent small links and see how easy it is to hit the wrong one.\n• Make sure the contact button doesn’t cover a field or error message when the keyboard opens.\n• Look for tables, banners or images that force horizontal scrolling.\n• Use a real phone to go from the menu to the service page and through form confirmation.\n\nDM MOBILE with your most-visited mobile page. Let’s pick the first usability check.\n\n#MobileDesign #UserExperience #WebDesign #GemAgency"
   },
   {
     "id": "web-gorsel-agirlik",
     "lang": "tr",
     "pillar": "web",
-    "hook": "Kapak görseliniz sayfanın açılmasını mı engelliyor?",
-    "idea": "Sıkıştırılmamış görsel, iyi tasarımı telefonda bekletir.",
+    "hook": "Telefon 500 piksel gösteriyor. Tarayıcı neden 3.000 piksel indiriyor?",
+    "idea": "Yavaş bir kapak görselini teşhis etmek için tarayıcının hangi dosyayı, hangi boyutta ve ne zaman indirdiğine bakın.",
     "points": [
-      {"title": "Görseli ekran boyutunda verin", "text": "Telefonda gösterilen alandan kat kat büyük dosya yüklemeyin."},
-      {"title": "İlk ekranda bir görsel yeter", "text": "Açılışta arka arkaya üç büyük fotoğraf bekletir."},
-      {"title": "Yazıyı görselin içine gömmeyin", "text": "Asıl cümle metin olarak durursa hem okunur hem çevrilebilir."},
-      {"title": "Eski slaytı kaldırın", "text": "Kullanılmayan animasyon dosyası arka planda yüklenmeye devam eder."}
+      {
+        "title": "Ekrana uygun dosya verin",
+        "text": "Mobil ve masaüstü için uygun çözünürlükler hazırlayın, tarayıcının uygun dosyayı seçmesini sağlayın."
+      },
+      {
+        "title": "Formatı ve kaliteyi karşılaştırın",
+        "text": "WebP veya AVIF sürümünü görsel kalitesiyle birlikte test edin."
+      },
+      {
+        "title": "Ana görselin ne zaman yüklendiğine bakın",
+        "text": "İlk ekrandaki ana görsel gecikmeli yükleniyorsa yükleme sırasını inceleyin."
+      },
+      {
+        "title": "Eski dosyaları ağ panelinde bulun",
+        "text": "Kaldırılan slider’ın dosyaları hâlâ indiriliyor mu, tarayıcıdan doğrulayın."
+      }
     ],
-    "hashtags": ["WebSitesi", "Performans", "WebTasarım", "GemAgency"]
+    "hashtags": [
+      "WebPerformansı",
+      "SayfaHızı",
+      "WebTasarım",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den GÖRSEL yazıp yavaş açılan sayfanızı gönderin. İlk bakacağımız dosyayı konuşalım.",
+    "caption": "Telefon 500 piksel gösteriyor. Tarayıcı neden 3.000 piksel indiriyor?\n\nYavaş bir kapak görselini teşhis etmek için tarayıcının hangi dosyayı, hangi boyutta ve ne zaman indirdiğine bakın.\n\n• Mobil ve masaüstü için uygun çözünürlükler hazırlayın, tarayıcının uygun dosyayı seçmesini sağlayın.\n• WebP veya AVIF sürümünü görsel kalitesiyle birlikte test edin.\n• İlk ekrandaki ana görsel gecikmeli yükleniyorsa yükleme sırasını inceleyin.\n• Kaldırılan slider’ın dosyaları hâlâ indiriliyor mu, tarayıcıdan doğrulayın.\n\nDM’den GÖRSEL yazıp yavaş açılan sayfanızı gönderin. İlk bakacağımız dosyayı konuşalım.\n\n#WebPerformansı #SayfaHızı #WebTasarım #GemAgency"
+  },
+  {
+    "id": "web-gorsel-agirlik-en",
+    "lang": "en",
+    "pillar": "web",
+    "hook": "The phone shows 500 pixels. Why is it downloading 3,000?",
+    "idea": "To diagnose a slow hero image, check which file the browser downloads, how big it is and when the download starts.",
+    "points": [
+      {
+        "title": "Serve an image that fits the screen",
+        "text": "Provide mobile and desktop image sizes and let the browser pick the right file."
+      },
+      {
+        "title": "Compare format and quality",
+        "text": "Test WebP or AVIF versions and check that the image still looks right."
+      },
+      {
+        "title": "Check when the hero image loads",
+        "text": "If the main image above the fold loads late, investigate the loading order."
+      },
+      {
+        "title": "Find old assets in the network panel",
+        "text": "Verify whether the browser still downloads files from a removed slider."
+      }
+    ],
+    "hashtags": [
+      "WebPerformance",
+      "PageSpeed",
+      "WebDesign",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM IMAGE with the page that loads slowly. Let’s identify the first asset to check.",
+    "caption": "The phone shows 500 pixels. Why is it downloading 3,000?\n\nTo diagnose a slow hero image, check which file the browser downloads, how big it is and when the download starts.\n\n• Provide mobile and desktop image sizes and let the browser pick the right file.\n• Test WebP or AVIF versions and check that the image still looks right.\n• If the main image above the fold loads late, investigate the loading order.\n• Verify whether the browser still downloads files from a removed slider.\n\nDM IMAGE with the page that loads slowly. Let’s identify the first asset to check.\n\n#WebPerformance #PageSpeed #WebDesign #GemAgency"
   },
   {
     "id": "web-tek-cta",
     "lang": "tr",
     "pillar": "web",
-    "hook": "Hizmet sayfanızda bir sonraki adım tek mi?",
-    "idea": "Üç buton, ziyaretçiye seçim yaptırır ve hiçbiri seçilmez.",
+    "hook": "Ara, WhatsApp’a yaz, form doldur. Sizce müşteri önce hangisini görmeli?",
+    "idea": "Acil tesisat işiyle kurumsal web projesinin iletişim akışı farklı olabilir. Birincil butonu müşterinin ihtiyacına ve ekibinizin yanıt verebildiği kanala göre seçin.",
     "points": [
-      {"title": "Sayfa başına bir eylem", "text": "Ara, form doldur veya randevu al. Üçü birden ilk ekranda olmasın."},
-      {"title": "Buton işi söylesin", "text": "Gönder yazmak yerine neyin gönderildiğini yazın."},
-      {"title": "Aynı eylemi sonda tekrar edin", "text": "Uzun sayfanın sonunda yeni bir teklif değil, aynı adım durmalı."},
-      {"title": "Rakip butonu renkle ayırmayın", "text": "İki turuncu buton varsa ikisi de eşit görünür."}
+      {
+        "title": "İhtiyacın hızını değerlendirin",
+        "text": "Acil işte telefon öne çıkabilir. Keşif gerektiren projede kısa bir form daha uygun olabilir."
+      },
+      {
+        "title": "Butonu sonuçla yazın",
+        "text": "“İletişim” yerine “Keşif görüşmesi iste” gibi tıklandıktan sonra ne olacağını açıklayın."
+      },
+      {
+        "title": "Butonların önceliğini tasarımla gösterin",
+        "text": "Alternatif iletişim yolu bulunabilir. Birincil adımın ayırt edildiğini kontrol edin."
+      },
+      {
+        "title": "Sonucu kanala göre ölçün",
+        "text": "Arama tıklaması, başarılı form ve randevu farklı olaylar. Kaçının görüşmeye dönüştüğüne bakın."
+      }
     ],
-    "hashtags": ["WebSitesi", "Dönüşüm", "WebTasarım", "İşletme", "GemAgency"]
+    "hashtags": [
+      "CTA",
+      "DönüşümOptimizasyonu",
+      "WebTasarım",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den BUTON yazıp sayfanızdaki iletişim seçeneklerini gönderin. Hangi adımın öne çıkması gerektiğini konuşalım.",
+    "caption": "Ara, WhatsApp’a yaz, form doldur. Sizce müşteri önce hangisini görmeli?\n\nAcil tesisat işiyle kurumsal web projesinin iletişim akışı farklı olabilir. Birincil butonu müşterinin ihtiyacına ve ekibinizin yanıt verebildiği kanala göre seçin.\n\n• Acil işte telefon öne çıkabilir. Keşif gerektiren projede kısa bir form daha uygun olabilir.\n• “İletişim” yerine “Keşif görüşmesi iste” gibi tıklandıktan sonra ne olacağını açıklayın.\n• Alternatif iletişim yolu bulunabilir. Birincil adımın ayırt edildiğini kontrol edin.\n• Arama tıklaması, başarılı form ve randevu farklı olaylar. Kaçının görüşmeye dönüştüğüne bakın.\n\nDM’den BUTON yazıp sayfanızdaki iletişim seçeneklerini gönderin. Hangi adımın öne çıkması gerektiğini konuşalım.\n\n#CTA #DönüşümOptimizasyonu #WebTasarım #GemAgency"
+  },
+  {
+    "id": "web-tek-cta-en",
+    "lang": "en",
+    "pillar": "web",
+    "hook": "Call, WhatsApp or fill in a form. Which should the customer see first?",
+    "idea": "A plumbing emergency and a corporate website project call for different contact flows. Pick the primary action based on the customer’s needs and the channel your team can respond to.",
+    "points": [
+      {
+        "title": "Consider how urgent the need is",
+        "text": "Calls may come first for urgent jobs. A short enquiry form can fit projects that need an initial assessment."
+      },
+      {
+        "title": "Name the outcome on the button",
+        "text": "Use a label such as “Request a site visit” so people know what happens next."
+      },
+      {
+        "title": "Set a clear visual hierarchy",
+        "text": "Keep a secondary contact option available while making the primary action easy to pick out."
+      },
+      {
+        "title": "Measure results by channel",
+        "text": "Call clicks, submitted forms and bookings are different events. Track which ones turn into conversations."
+      }
+    ],
+    "hashtags": [
+      "CTA",
+      "ConversionOptimization",
+      "WebDesign",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM BUTTON with the contact options on your page. Let’s discuss which action deserves priority.",
+    "caption": "Call, WhatsApp or fill in a form. Which should the customer see first?\n\nA plumbing emergency and a corporate website project call for different contact flows. Pick the primary action based on the customer’s needs and the channel your team can respond to.\n\n• Calls may come first for urgent jobs. A short enquiry form can fit projects that need an initial assessment.\n• Use a label such as “Request a site visit” so people know what happens next.\n• Keep a secondary contact option available while making the primary action easy to pick out.\n• Call clicks, submitted forms and bookings are different events. Track which ones turn into conversations.\n\nDM BUTTON with the contact options on your page. Let’s discuss which action deserves priority.\n\n#CTA #ConversionOptimization #WebDesign #GemAgency"
   },
   {
     "id": "web-gercek-proje",
     "lang": "tr",
     "pillar": "web",
-    "hook": "Referans şeridiniz gerçek bir işe mi gidiyor?",
-    "idea": "Tıklanamayan logo dizisi, yapılmış bir projenin yerini tutmaz.",
+    "hook": "Referans logolarınız var. Müşteri hangi işi yaptığınızı görebiliyor mu?",
+    "idea": "İyi bir proje örneği, müşterinin sorununu, sizin rolünüzü ve teslim edilen işi anlaşılır biçimde gösterir.",
     "points": [
-      {"title": "Linki olan işi koyun", "text": "Ziyaretçi örneği açabiliyorsa o satır referanstır."},
-      {"title": "İzin yoksa adı yazmayın", "text": "Müşteri adı ve sonuç, ancak kullanma hakkınız varsa sayfada durur."},
-      {"title": "Sonuç uydurmayın", "text": "Ölçmediğiniz artışı projenin altına eklemeyin."},
-      {"title": "Yoksa yöntemi anlatın", "text": "Gösterilecek iş yokken sahte logo yerine nasıl çalıştığınızı yazın."}
+      {
+        "title": "Önce sorunu anlatın",
+        "text": "“Talepler üç ayrı gelen kutusuna düşüyordu” gibi proje öncesindeki durumu yazın."
+      },
+      {
+        "title": "Kendi katkınızı gösterin",
+        "text": "Tasarım, reklam kurulumu ve CRM entegrasyonu gibi yaptığınız işi belirtin."
+      },
+      {
+        "title": "Sonuca bağlam ekleyin",
+        "text": "Ölçtüğünüz sonucu dönem ve veri kaynağıyla paylaşın. Ölçüm yoksa teslim edilen işin kapsamını gösterin."
+      },
+      {
+        "title": "Paylaşım iznini doğrulayın",
+        "text": "Marka adı, ekran görüntüsü ve müşteri yorumundan hangilerini paylaşabileceğinizi netleştirin."
+      }
     ],
-    "hashtags": ["WebSitesi", "Referans", "Güven", "Marka", "GemAgency"]
+    "hashtags": [
+      "VakaÇalışması",
+      "MüşteriReferansı",
+      "WebSitesi",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den PROJE yazıp anlatmak istediğiniz bir işi kısaca paylaşın. Müşterinin göreceği ilk örneği birlikte seçelim.",
+    "caption": "Referans logolarınız var. Müşteri hangi işi yaptığınızı görebiliyor mu?\n\nİyi bir proje örneği, müşterinin sorununu, sizin rolünüzü ve teslim edilen işi anlaşılır biçimde gösterir.\n\n• “Talepler üç ayrı gelen kutusuna düşüyordu” gibi proje öncesindeki durumu yazın.\n• Tasarım, reklam kurulumu ve CRM entegrasyonu gibi yaptığınız işi belirtin.\n• Ölçtüğünüz sonucu dönem ve veri kaynağıyla paylaşın. Ölçüm yoksa teslim edilen işin kapsamını gösterin.\n• Marka adı, ekran görüntüsü ve müşteri yorumundan hangilerini paylaşabileceğinizi netleştirin.\n\nDM’den PROJE yazıp anlatmak istediğiniz bir işi kısaca paylaşın. Müşterinin göreceği ilk örneği birlikte seçelim.\n\n#VakaÇalışması #MüşteriReferansı #WebSitesi #GemAgency"
+  },
+  {
+    "id": "web-gercek-proje-en",
+    "lang": "en",
+    "pillar": "web",
+    "hook": "You have client logos. Can a buyer see what you actually did?",
+    "idea": "A good project example shows the customer’s problem, your role and what you delivered.",
+    "points": [
+      {
+        "title": "Start with the problem",
+        "text": "Describe the starting point, such as “Enquiries landed in three separate inboxes.”"
+      },
+      {
+        "title": "Show your contribution",
+        "text": "Name the work you handled, such as design, ad setup or CRM integration."
+      },
+      {
+        "title": "Give the outcome context",
+        "text": "Share measured results with the period and source. If you have no measurements, show the scope delivered."
+      },
+      {
+        "title": "Confirm what you can share",
+        "text": "Check which names, screenshots and testimonials you have permission to publish."
+      }
+    ],
+    "hashtags": [
+      "CaseStudy",
+      "ClientWork",
+      "Website",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM PROJECT with a short description of a job you want to showcase. Let’s pick the first piece of evidence to show.",
+    "caption": "You have client logos. Can a buyer see what you actually did?\n\nA good project example shows the customer’s problem, your role and what you delivered.\n\n• Describe the starting point, such as “Enquiries landed in three separate inboxes.”\n• Name the work you handled, such as design, ad setup or CRM integration.\n• Share measured results with the period and source. If you have no measurements, show the scope delivered.\n• Check which names, screenshots and testimonials you have permission to publish.\n\nDM PROJECT with a short description of a job you want to showcase. Let’s pick the first piece of evidence to show.\n\n#CaseStudy #ClientWork #Website #GemAgency"
   },
   {
     "id": "software-tek-is",
     "lang": "tr",
     "pillar": "software",
-    "hook": "İlk yazılım sürümü tek bir işi çözüyor mu?",
-    "idea": "Platform vaadiyle açılan ilk sürüm, asıl işi erteler.",
+    "hook": "Bir yazılım yapmadan önce ekibin en sık tekrar ettiği işi bulun.",
+    "idea": "Teklif hazırlamak her gün aynı üç dosyayı açmayı gerektiriyorsa ilk sürümün işi bu akışı baştan sona sadeleştirmek olabilir.",
     "points": [
-      {"title": "Bir sıkışmayı seçin", "text": "Teklif, randevu veya stok. İlk ekran bunlardan yalnız birini bitirsin."},
-      {"title": "İkinci işi listeye yazın", "text": "Sonraki istek kaybolmasın ama ilk sürüme girmesin."},
-      {"title": "Elle yapılan hali yanına koyun", "text": "Yazılım, bugün Excel veya mesajla biten işin yerini almalı."},
-      {"title": "Bitmeden yeni modül açmayın", "text": "İlk iş günlük kullanılmadan ikinci ekrana geçmeyin."}
+      {
+        "title": "Gerçek bir işle başlayın",
+        "text": "Ekibin son hazırladığı teklifi açın ve hangi bilgiyi nereden aldığını görün."
+      },
+      {
+        "title": "İlk sürümün sınırını belirleyin",
+        "text": "Örneğin müşteri kaydından teklif PDF’ine kadar olan kısmı kapsama alın."
+      },
+      {
+        "title": "İstisnaları sorun",
+        "text": "İndirim, revizyon ve yönetici onayı gibi durumları gerçek kullanıcılarla test edin."
+      },
+      {
+        "title": "Günlük kullanımı doğrulayın",
+        "text": "Süreyi ve tekrar girişi ölçüp sonraki modülü bu sonuçlara göre seçin."
+      }
     ],
-    "hashtags": ["ÖzelYazılım", "Ürün", "İşletme", "Yazılım", "GemAgency"]
+    "hashtags": [
+      "ÖzelYazılım",
+      "MVP",
+      "İşSüreçleri",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den MVP yazıp ekibinizin her gün tekrarladığı bir işi anlatın. İlk sürüme hangi adımları koyabileceğinizi konuşalım.",
+    "caption": "Bir yazılım yapmadan önce ekibin en sık tekrar ettiği işi bulun.\n\nTeklif hazırlamak her gün aynı üç dosyayı açmayı gerektiriyorsa ilk sürümün işi bu akışı baştan sona sadeleştirmek olabilir.\n\n• Ekibin son hazırladığı teklifi açın ve hangi bilgiyi nereden aldığını görün.\n• Örneğin müşteri kaydından teklif PDF’ine kadar olan kısmı kapsama alın.\n• İndirim, revizyon ve yönetici onayı gibi durumları gerçek kullanıcılarla test edin.\n• Süreyi ve tekrar girişi ölçüp sonraki modülü bu sonuçlara göre seçin.\n\nDM’den MVP yazıp ekibinizin her gün tekrarladığı bir işi anlatın. İlk sürüme hangi adımları koyabileceğinizi konuşalım.\n\n#ÖzelYazılım #MVP #İşSüreçleri #GemAgency"
+  },
+  {
+    "id": "software-tek-is-en",
+    "lang": "en",
+    "pillar": "software",
+    "hook": "Before you build software, find the task your team repeats most.",
+    "idea": "If every quote starts with opening the same three files, the first release can simplify that workflow from start to finish.",
+    "points": [
+      {
+        "title": "Start with a real job",
+        "text": "Open the last quote your team prepared and trace where each piece of information came from."
+      },
+      {
+        "title": "Set the first release’s scope",
+        "text": "For example, cover the steps from the customer record to a finished quote PDF."
+      },
+      {
+        "title": "Ask about exceptions",
+        "text": "Test discounts, revisions and manager approvals with the people who handle them."
+      },
+      {
+        "title": "Verify daily use",
+        "text": "Measure time and repeated data entry before picking the next module."
+      }
+    ],
+    "hashtags": [
+      "CustomSoftware",
+      "MVP",
+      "BusinessProcess",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM MVP with a task your team repeats every day. Let’s work out what a first release could cover.",
+    "caption": "Before you build software, find the task your team repeats most.\n\nIf every quote starts with opening the same three files, the first release can simplify that workflow from start to finish.\n\n• Open the last quote your team prepared and trace where each piece of information came from.\n• For example, cover the steps from the customer record to a finished quote PDF.\n• Test discounts, revisions and manager approvals with the people who handle them.\n• Measure time and repeated data entry before picking the next module.\n\nDM MVP with a task your team repeats every day. Let’s work out what a first release could cover.\n\n#CustomSoftware #MVP #BusinessProcess #GemAgency"
   },
   {
     "id": "software-form-kaydi",
     "lang": "tr",
     "pillar": "software",
-    "hook": "Form e-postada kalıyorsa satış ekibi onu görüyor mu?",
-    "idea": "Gelen kutusuna düşen talep, kimse sahip çıkmadan kaybolur.",
+    "hook": "Dün gelen son talebe kim döndü?",
+    "idea": "Talep yalnızca gelen kutusuna düşüyorsa sorumluyu, ilk yanıtı ve müşterinin hangi aşamada kaldığını geriye dönüp bulmak zorlaşır.",
     "points": [
-      {"title": "Tek listeye düşürün", "text": "Web formu, reklam formu ve telefon notu aynı listede birikmeli."},
-      {"title": "Sahip atanın", "text": "Her kaydın bir sorumlusu ve bir sonraki adımı olsun."},
-      {"title": "Aynı kişiyi iki kez açmayın", "text": "Telefon numarası varsa eski kayıtla eşleştirin."},
-      {"title": "Cevap süresini görün", "text": "Ne zaman düştüğü ile ne zaman dönüldüğü aynı satırda durmalı."}
+      {
+        "title": "Talepleri CRM’de toplayın",
+        "text": "Web formu, reklam formu ve telefon kaydı aynı satış akışına girsin."
+      },
+      {
+        "title": "Sorumlu ve sonraki adımı atayın",
+        "text": "Kaydı satış bölgesine veya hizmete göre doğru kişiye yönlendirin."
+      },
+      {
+        "title": "Kişi ve talebi ayrı tutun",
+        "text": "Aynı kişinin ikinci projesi yeni bir talep olabilir. İletişim kaydını eşleştirirken yeni fırsatı koruyun."
+      },
+      {
+        "title": "İlk yanıt süresini görün",
+        "text": "Talebin geldiği ve ekibin yanıt verdiği zamanı kaydedin."
+      }
     ],
-    "hashtags": ["CRM", "ÖzelYazılım", "Satış", "İşletme", "GemAgency"]
+    "hashtags": [
+      "CRM",
+      "TalepTakibi",
+      "SatışOtomasyonu",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den CRM yazıp taleplerinizin hangi kanallardan geldiğini paylaşın. İlk aktarımı nereden başlatabileceğinizi konuşalım.",
+    "caption": "Dün gelen son talebe kim döndü?\n\nTalep yalnızca gelen kutusuna düşüyorsa sorumluyu, ilk yanıtı ve müşterinin hangi aşamada kaldığını geriye dönüp bulmak zorlaşır.\n\n• Web formu, reklam formu ve telefon kaydı aynı satış akışına girsin.\n• Kaydı satış bölgesine veya hizmete göre doğru kişiye yönlendirin.\n• Aynı kişinin ikinci projesi yeni bir talep olabilir. İletişim kaydını eşleştirirken yeni fırsatı koruyun.\n• Talebin geldiği ve ekibin yanıt verdiği zamanı kaydedin.\n\nDM’den CRM yazıp taleplerinizin hangi kanallardan geldiğini paylaşın. İlk aktarımı nereden başlatabileceğinizi konuşalım.\n\n#CRM #TalepTakibi #SatışOtomasyonu #GemAgency"
+  },
+  {
+    "id": "software-form-kaydi-en",
+    "lang": "en",
+    "pillar": "software",
+    "hook": "Who followed up on yesterday’s last lead?",
+    "idea": "When a lead sits only in an inbox, it’s hard to see who owned it, when they replied and where the enquiry stalled.",
+    "points": [
+      {
+        "title": "Bring leads into the CRM",
+        "text": "Send website forms, ad forms and phone enquiries into one sales workflow."
+      },
+      {
+        "title": "Assign an owner and next step",
+        "text": "Route each enquiry to the right person by service or territory."
+      },
+      {
+        "title": "Keep contacts and enquiries distinct",
+        "text": "An existing customer’s second project may be a new opportunity. Match the contact and keep the new enquiry."
+      },
+      {
+        "title": "Track time to first response",
+        "text": "Record when the enquiry arrived and when the team replied."
+      }
+    ],
+    "hashtags": [
+      "CRM",
+      "LeadManagement",
+      "SalesAutomation",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM CRM with the channels that bring in leads. Let’s decide where to start connecting them.",
+    "caption": "Who followed up on yesterday’s last lead?\n\nWhen a lead sits only in an inbox, it’s hard to see who owned it, when they replied and where the enquiry stalled.\n\n• Send website forms, ad forms and phone enquiries into one sales workflow.\n• Route each enquiry to the right person by service or territory.\n• An existing customer’s second project may be a new opportunity. Match the contact and keep the new enquiry.\n• Record when the enquiry arrived and when the team replied.\n\nDM CRM with the channels that bring in leads. Let’s decide where to start connecting them.\n\n#CRM #LeadManagement #SalesAutomation #GemAgency"
   },
   {
     "id": "software-cift-yazim",
     "lang": "tr",
     "pillar": "software",
-    "hook": "Aynı müşteriyi iki yere elle mi yazıyorsunuz?",
-    "idea": "Çift yazılan kayıt, bir süre sonra iki farklı müşteriye dönüşür.",
+    "hook": "Aynı sipariş CRM’de, Excel’de ve faturada yeniden mi yazılıyor?",
+    "idea": "Her elle aktarımda iletişim bilgisi veya tutar farklılaşabilir. Önce hangi sistemin hangi bilgiyi sahiplenmesi gerektiğini belirleyin.",
     "points": [
-      {"title": "İlk girişi tek yere alın", "text": "Sipariş bir yerde açılsın, diğeri oradan okusun."},
-      {"title": "Kopyalanan alanı bulun", "text": "Ad, telefon ve tutar iki kez giriliyorsa biri fazla."},
-      {"title": "Gece aktarımı kurmayın", "text": "Elle dosya taşımak, entegrasyonun ertelenmiş halidir."},
-      {"title": "Hata olursa kaynak belli olsun", "text": "Hangi sistemin güncel olduğu yazılı olmalı."}
+      {
+        "title": "Tekrarı bulun",
+        "text": "Son siparişi alıp aynı bilgilerin hangi ekranlara girildiğini işaretleyin."
+      },
+      {
+        "title": "Alan bazında ana kaynağı belirleyin",
+        "text": "Örneğin müşteri bilgisini CRM, fatura bilgisini muhasebe sistemi yönetsin."
+      },
+      {
+        "title": "Aktarımı ihtiyaca göre kurun",
+        "text": "Stok için anlık, dönemsel rapor için planlı senkronizasyon uygun olabilir."
+      },
+      {
+        "title": "Tekrar denemeyi test edin",
+        "text": "Aktarım kesilip yeniden çalıştığında aynı siparişin ikinci kez oluşmadığını doğrulayın."
+      }
     ],
-    "hashtags": ["ÖzelYazılım", "Operasyon", "İşletme", "Veri", "GemAgency"]
+    "hashtags": [
+      "Entegrasyon",
+      "İşOtomasyonu",
+      "ÖzelYazılım",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM’den ENTEGRASYON yazıp aynı bilgiyi girdiğiniz iki sistemi gönderin. Otomasyona hangi alandan başlayabileceğinizi konuşalım.",
+    "caption": "Aynı sipariş CRM’de, Excel’de ve faturada yeniden mi yazılıyor?\n\nHer elle aktarımda iletişim bilgisi veya tutar farklılaşabilir. Önce hangi sistemin hangi bilgiyi sahiplenmesi gerektiğini belirleyin.\n\n• Son siparişi alıp aynı bilgilerin hangi ekranlara girildiğini işaretleyin.\n• Örneğin müşteri bilgisini CRM, fatura bilgisini muhasebe sistemi yönetsin.\n• Stok için anlık, dönemsel rapor için planlı senkronizasyon uygun olabilir.\n• Aktarım kesilip yeniden çalıştığında aynı siparişin ikinci kez oluşmadığını doğrulayın.\n\nDM’den ENTEGRASYON yazıp aynı bilgiyi girdiğiniz iki sistemi gönderin. Otomasyona hangi alandan başlayabileceğinizi konuşalım.\n\n#Entegrasyon #İşOtomasyonu #ÖzelYazılım #GemAgency"
+  },
+  {
+    "id": "software-cift-yazim-en",
+    "lang": "en",
+    "pillar": "software",
+    "hook": "Do you type the same order into your CRM, spreadsheet and invoicing tool?",
+    "idea": "Every manual handoff creates another opportunity for contact details or amounts to drift. Start by deciding which system owns each piece of data.",
+    "points": [
+      {
+        "title": "Find the repeated work",
+        "text": "Follow a recent order and note where the same details are entered again."
+      },
+      {
+        "title": "Set a source of truth by field",
+        "text": "The CRM may own contact details, while the accounting system owns invoice information."
+      },
+      {
+        "title": "Choose a sync schedule that fits the work",
+        "text": "Inventory may call for real-time updates. Periodic reporting may work with scheduled syncs."
+      },
+      {
+        "title": "Test retries",
+        "text": "If a sync fails and runs again, verify that it doesn’t create a second order."
+      }
+    ],
+    "hashtags": [
+      "Integration",
+      "BusinessAutomation",
+      "CustomSoftware",
+      "GemAgency"
+    ],
+    "format": "reel",
+    "cta": "DM INTEGRATION with two tools where you enter the same information. Let’s identify the first field to automate.",
+    "caption": "Do you type the same order into your CRM, spreadsheet and invoicing tool?\n\nEvery manual handoff creates another opportunity for contact details or amounts to drift. Start by deciding which system owns each piece of data.\n\n• Follow a recent order and note where the same details are entered again.\n• The CRM may own contact details, while the accounting system owns invoice information.\n• Inventory may call for real-time updates. Periodic reporting may work with scheduled syncs.\n• If a sync fails and runs again, verify that it doesn’t create a second order.\n\nDM INTEGRATION with two tools where you enter the same information. Let’s identify the first field to automate.\n\n#Integration #BusinessAutomation #CustomSoftware #GemAgency"
   },
   {
     "id": "software-yetki",
     "lang": "tr",
     "pillar": "software",
-    "hook": "Müşteri ile yönetici aynı ekranı mı görüyor?",
-    "idea": "Aynı panel, fiyatı ve iç notu yanlış kişiye açar.",
+    "hook": "Müşteri portalında bir kullanıcı hangi bilgileri görebiliyor?",
+    "idea": "Bir müşteri kendi teklifini görebilmeli. İç maliyet, ekip notları ve diğer müşterilerin kayıtları rolüne kapalı kalmalı.",
     "points": [
-      {"title": "İki giriş ayırın", "text": "Müşteri kendi kaydını, ekip tüm işi görsün."},
-      {"title": "İç notu dışarı çıkarmayın", "text": "Teklifin hazırlık notu müşteri ekranında durmasın."},
-      {"title": "Silme hakkını sınırlayın", "text": "Herkes kayıt silebiliyorsa geçmiş de silinir."},
-      {"title": "Çıkan kişinin girişini kapatın", "text": "İşten ayrılan hesabı aynı gün kapatmak listenin parçası olsun."}
+      {
+        "title": "Rolleri işe göre tanımlayın",
+        "text": "Müşteri, satış, operasyon ve yönetici için okuma, düzenleme ve silme yetkilerini belirleyin."
+      },
+      {
+        "title": "Erişimi sunucuda doğrulayın",
+        "text": "Her istekte kullanıcının ilgili kayda erişme hakkını kontrol edin."
+      },
+      {
+        "title": "Farklı hesaplarla test edin",
+        "text": "İki müşteri hesabı ve bir ekip hesabıyla hangi kayıtların açıldığını doğrulayın."
+      },
+      {
+        "title": "Çıkış sürecini belirleyin",
+        "text": "Ekipten ayrılan kişinin erişimini kapatmayı sorumlusu belli bir adıma bağlayın."
+      }
     ],
-    "hashtags": ["ÖzelYazılım", "Yetki", "Güvenlik", "İşletme", "GemAgency"]
+    "hashtags": [
+      "MüşteriPortalı",
+      "RolTabanlıErişim",
+      "ÖzelYazılım",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den PORTAL yazıp kullanıcı rollerinizi paylaşın. Hangi rolün hangi bilgiye ihtiyaç duyduğunu konuşalım.",
+    "caption": "Müşteri portalında bir kullanıcı hangi bilgileri görebiliyor?\n\nBir müşteri kendi teklifini görebilmeli. İç maliyet, ekip notları ve diğer müşterilerin kayıtları rolüne kapalı kalmalı.\n\n• Müşteri, satış, operasyon ve yönetici için okuma, düzenleme ve silme yetkilerini belirleyin.\n• Her istekte kullanıcının ilgili kayda erişme hakkını kontrol edin.\n• İki müşteri hesabı ve bir ekip hesabıyla hangi kayıtların açıldığını doğrulayın.\n• Ekipten ayrılan kişinin erişimini kapatmayı sorumlusu belli bir adıma bağlayın.\n\nDM’den PORTAL yazıp kullanıcı rollerinizi paylaşın. Hangi rolün hangi bilgiye ihtiyaç duyduğunu konuşalım.\n\n#MüşteriPortalı #RolTabanlıErişim #ÖzelYazılım #GemAgency"
+  },
+  {
+    "id": "software-yetki-en",
+    "lang": "en",
+    "pillar": "software",
+    "hook": "What can a customer actually see in your portal?",
+    "idea": "A customer should be able to see their own quote. Internal costs, team notes and other customers’ records should stay outside that role’s access.",
+    "points": [
+      {
+        "title": "Define roles around the work",
+        "text": "Decide what customers, sales, operations and admins can view, edit and delete."
+      },
+      {
+        "title": "Enforce access on the server",
+        "text": "Verify on each request that the user has permission to access the record."
+      },
+      {
+        "title": "Test with different accounts",
+        "text": "Use two customer accounts and a staff account to confirm which records each can open."
+      },
+      {
+        "title": "Make offboarding explicit",
+        "text": "Assign responsibility for revoking access when someone leaves the team."
+      }
+    ],
+    "hashtags": [
+      "CustomerPortal",
+      "RoleBasedAccess",
+      "CustomSoftware",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM PORTAL with the user roles you need. Let’s map what information each role should be able to access.",
+    "caption": "What can a customer actually see in your portal?\n\nA customer should be able to see their own quote. Internal costs, team notes and other customers’ records should stay outside that role’s access.\n\n• Decide what customers, sales, operations and admins can view, edit and delete.\n• Verify on each request that the user has permission to access the record.\n• Use two customer accounts and a staff account to confirm which records each can open.\n• Assign responsibility for revoking access when someone leaves the team.\n\nDM PORTAL with the user roles you need. Let’s map what information each role should be able to access.\n\n#CustomerPortal #RoleBasedAccess #CustomSoftware #GemAgency"
   },
   {
     "id": "software-olcum",
     "lang": "tr",
     "pillar": "software",
-    "hook": "Ölçmediğiniz bir işi yazılım hızlandırır mı?",
-    "idea": "Bugünkü adım belli değilse yeni ekran sadece o belirsizliği çoğaltır.",
+    "hook": "“Yazılım işleri hızlandırdı.” Kaç dakika kazandınız?",
+    "idea": "Teklif hazırlama süresinin 22 dakikadan 9 dakikaya indiği bir örnekte, fark işlem başına 13 dakika. Aynı kapsamı ölçtüğünüzden emin olun.",
     "points": [
-      {"title": "Bugünkü süreyi yazın", "text": "İş şu an kaç adım ve kimin elinde, bunu not edin."},
-      {"title": "Tek ölçüt seçin", "text": "Süre, hata veya kaçan kayıt. Üçünü birden ilk sürümde kovalamayın."},
-      {"title": "Ekranı ölçüte göre sadeleştirin", "text": "Rapor, seçtiğiniz tek soruyu yanıtlamıyorsa erken."},
-      {"title": "Sayı uydurmayın", "text": "Yazılım vaadini henüz tutmadığınız bir yüzdeyle anlatmayın."}
+      {
+        "title": "Başlangıç ve bitişi tanımlayın",
+        "text": "Örneğin müşteri kaydını açma ile onaylı teklifi gönderme arasını ölçün."
+      },
+      {
+        "title": "Benzer işleri karşılaştırın",
+        "text": "Standart teklifle özel fiyat onayı gereken teklifi ayrı değerlendirin."
+      },
+      {
+        "title": "Bekleme süresini de görün",
+        "text": "İşlem süresi azalırken onay kuyruğu uzuyorsa toplam süre aynı kalabilir."
+      },
+      {
+        "title": "Yeni akışı aynı yöntemle ölçün",
+        "text": "Birkaç gerçek işi takip edip süre ve hata kayıtlarını karşılaştırın."
+      }
     ],
-    "hashtags": ["ÖzelYazılım", "Ölçüm", "Operasyon", "İşletme", "GemAgency"]
+    "hashtags": [
+      "SüreçOptimizasyonu",
+      "ÖzelYazılım",
+      "İşOtomasyonu",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den SÜRE yazıp ekibinizin en çok vakit harcadığı işi paylaşın. Başlangıç ölçümünü birlikte tanımlayalım.",
+    "caption": "“Yazılım işleri hızlandırdı.” Kaç dakika kazandınız?\n\nTeklif hazırlama süresinin 22 dakikadan 9 dakikaya indiği bir örnekte, fark işlem başına 13 dakika. Aynı kapsamı ölçtüğünüzden emin olun.\n\n• Örneğin müşteri kaydını açma ile onaylı teklifi gönderme arasını ölçün.\n• Standart teklifle özel fiyat onayı gereken teklifi ayrı değerlendirin.\n• İşlem süresi azalırken onay kuyruğu uzuyorsa toplam süre aynı kalabilir.\n• Birkaç gerçek işi takip edip süre ve hata kayıtlarını karşılaştırın.\n\nDM’den SÜRE yazıp ekibinizin en çok vakit harcadığı işi paylaşın. Başlangıç ölçümünü birlikte tanımlayalım.\n\n#SüreçOptimizasyonu #ÖzelYazılım #İşOtomasyonu #GemAgency"
+  },
+  {
+    "id": "software-olcum-en",
+    "lang": "en",
+    "pillar": "software",
+    "hook": "“The software made us faster.” How much time did it save?",
+    "idea": "If preparing a quote goes from 22 minutes to nine, that’s 13 minutes saved per quote in this example. Make sure both measurements cover the same work.",
+    "points": [
+      {
+        "title": "Define the start and finish",
+        "text": "For example, measure from opening the customer record to sending the approved quote."
+      },
+      {
+        "title": "Compare like with like",
+        "text": "Measure standard quotes separately from those that need special pricing approval."
+      },
+      {
+        "title": "Include wait time",
+        "text": "If hands-on work takes less time but approvals take longer, the overall turnaround may stay the same."
+      },
+      {
+        "title": "Measure the new flow the same way",
+        "text": "Track several real jobs and compare their timing and error records."
+      }
+    ],
+    "hashtags": [
+      "ProcessOptimization",
+      "CustomSoftware",
+      "BusinessAutomation",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM TIME with the task that takes your team the longest. Let’s define the baseline.",
+    "caption": "“The software made us faster.” How much time did it save?\n\nIf preparing a quote goes from 22 minutes to nine, that’s 13 minutes saved per quote in this example. Make sure both measurements cover the same work.\n\n• For example, measure from opening the customer record to sending the approved quote.\n• Measure standard quotes separately from those that need special pricing approval.\n• If hands-on work takes less time but approvals take longer, the overall turnaround may stay the same.\n• Track several real jobs and compare their timing and error records.\n\nDM TIME with the task that takes your team the longest. Let’s define the baseline.\n\n#ProcessOptimization #CustomSoftware #BusinessAutomation #GemAgency"
   },
   {
     "id": "software-ayni-kayit",
     "lang": "tr",
     "pillar": "software",
-    "hook": "Reklam, site ve müşteri listesi aynı kaydı mı konuşuyor?",
-    "idea": "Üç sistem üç sayı veriyorsa rapor değil, üç ayrı hikâye vardır.",
+    "hook": "Reklam panelinde 40 dönüşüm, CRM’de 31 talep. Kalan dokuz nerede?",
+    "idea": "Farkı anlamanın ilk adımı, iki sistemin neyi saydığını ve sayımı hangi tarihe yazdığını kontrol etmektir.",
     "points": [
-      {"title": "Ortak bir kimlik verin", "text": "Form numarası reklam panelinde ve listede aynı kalsın."},
-      {"title": "Hangi sayının esas olduğuna karar verin", "text": "Toplantıda tek liste okunsun, diğerleri ona uysun."},
-      {"title": "Eksik kaydı gizlemeyin", "text": "Düşmeyen form, raporda sıfır diye değil, eksik diye görünsün."},
-      {"title": "Haftada bir eşleştirin", "text": "Üç ekranı yan yana açıp aynı günün kayıt sayısını karşılaştırın."}
+      {
+        "title": "Tanımları eşleştirin",
+        "text": "Reklam dönüşümü, başarılı form, benzersiz kişi ve satış fırsatını ayrı metrikler olarak yazın."
+      },
+      {
+        "title": "İzlenebilir bir kimlik kullanın",
+        "text": "Form gönderimine benzersiz bir kimlik verip CRM’de saklayın. Uygun olduğunda kaynak bilgisini de kaydedin."
+      },
+      {
+        "title": "Tarih ve ilişkilendirmeyi kontrol edin",
+        "text": "Saat dilimi ve dönüşüm ilişkilendirme kuralları günlük farklara yol açabilir."
+      },
+      {
+        "title": "Birkaç kaydı uçtan uca izleyin",
+        "text": "Test kaydının formdan CRM’e ulaştığını ve başarısız aktarımın görülebildiğini doğrulayın."
+      }
     ],
-    "hashtags": ["ÖzelYazılım", "Ölçüm", "Reklam", "CRM", "GemAgency"]
+    "hashtags": [
+      "CRM",
+      "DönüşümTakibi",
+      "PazarlamaRaporu",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM’den RAPOR yazıp karşılaştırdığınız iki sistemi paylaşın. Önce hangi metrik tanımlarına bakacağınızı konuşalım.",
+    "caption": "Reklam panelinde 40 dönüşüm, CRM’de 31 talep. Kalan dokuz nerede?\n\nFarkı anlamanın ilk adımı, iki sistemin neyi saydığını ve sayımı hangi tarihe yazdığını kontrol etmektir.\n\n• Reklam dönüşümü, başarılı form, benzersiz kişi ve satış fırsatını ayrı metrikler olarak yazın.\n• Form gönderimine benzersiz bir kimlik verip CRM’de saklayın. Uygun olduğunda kaynak bilgisini de kaydedin.\n• Saat dilimi ve dönüşüm ilişkilendirme kuralları günlük farklara yol açabilir.\n• Test kaydının formdan CRM’e ulaştığını ve başarısız aktarımın görülebildiğini doğrulayın.\n\nDM’den RAPOR yazıp karşılaştırdığınız iki sistemi paylaşın. Önce hangi metrik tanımlarına bakacağınızı konuşalım.\n\n#CRM #DönüşümTakibi #PazarlamaRaporu #GemAgency"
+  },
+  {
+    "id": "software-ayni-kayit-en",
+    "lang": "en",
+    "pillar": "software",
+    "hook": "The ad dashboard says 40 conversions. The CRM shows 31 leads. Where’s the gap?",
+    "idea": "Start by checking what each system counts and which date it assigns to the event.",
+    "points": [
+      {
+        "title": "Align your definitions",
+        "text": "Document ad conversions, successful submissions, unique contacts and sales opportunities as separate metrics."
+      },
+      {
+        "title": "Use a traceable ID",
+        "text": "Give each submission a unique ID and store it in the CRM. Record source information where available."
+      },
+      {
+        "title": "Check dates and attribution",
+        "text": "Time zones and conversion attribution rules can create day-by-day differences."
+      },
+      {
+        "title": "Trace a few records end to end",
+        "text": "Verify that a test submission reaches the CRM and that failed transfers are visible."
+      }
+    ],
+    "hashtags": [
+      "CRM",
+      "ConversionTracking",
+      "MarketingReporting",
+      "GemAgency"
+    ],
+    "format": "carousel",
+    "cta": "DM REPORT with the two systems you’re comparing. Let’s find which metric definitions to check first.",
+    "caption": "The ad dashboard says 40 conversions. The CRM shows 31 leads. Where’s the gap?\n\nStart by checking what each system counts and which date it assigns to the event.\n\n• Document ad conversions, successful submissions, unique contacts and sales opportunities as separate metrics.\n• Give each submission a unique ID and store it in the CRM. Record source information where available.\n• Time zones and conversion attribution rules can create day-by-day differences.\n• Verify that a test submission reaches the CRM and that failed transfers are visible.\n\nDM REPORT with the two systems you’re comparing. Let’s find which metric definitions to check first.\n\n#CRM #ConversionTracking #MarketingReporting #GemAgency"
   }
 ]

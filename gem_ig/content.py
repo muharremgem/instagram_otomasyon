@@ -119,6 +119,12 @@ def reel_template(history: list[dict]) -> str:
 
 
 def build_caption(topic: dict, brand: dict) -> str:
+    ready = str(topic.get("caption") or "").strip()
+    if ready:
+        site = brand["website"]
+        if site not in ready:
+            return f"{ready}\n\n{site}"
+        return ready
     steps = "\n".join(
         f"{index}. {point['title']}" for index, point in enumerate(topic["points"], start=1)
     )

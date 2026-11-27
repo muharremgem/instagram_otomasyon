@@ -534,7 +534,7 @@ def frames_for(topic: dict, brand: dict, kind: str) -> list[dict]:
         {
             "kind": "cta",
             "kicker": "BU HAFTA",
-            "title": "Bugün bir adımı uygulayın.",
+            "title": topic.get("cta") or "Bugün bir adımı uygulayın.",
             "body": "",
             "items": [point["title"] for point in topic["points"]],
             "index": 6,
