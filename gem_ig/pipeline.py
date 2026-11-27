@@ -64,6 +64,18 @@ def render_package(
     caption = build_caption(topic, brand)
     folder.mkdir(parents=True, exist_ok=True)
     _write_caption(folder / "caption.txt", caption)
+    from gem_ig.pack import pack_slides
+
+    designed = pack_slides(root, topic["id"]) if fmt in {"carousel", "image"} else None
+    if designed:
+        files = designed if fmt == "carousel" else designed[:1]
+        return {
+            "format": fmt,
+            "theme": theme,
+            "files": [str(path) for path in files],
+            "caption": str(folder / "caption.txt"),
+            "source": "campaign",
+        }
     frame_seconds = float(settings.get("reel_frame_seconds", 4.3))
     if fmt == "carousel":
         files = render_slides(topic, brand, folder / "build", "square", theme, 1080, 1080, True)
@@ -159,7 +171,11 @@ def dry_run(root: Path, day: date | None) -> dict:
         save_json(folder / "result.json", result)
         return result
     history = _history(root)
-    topic = choose_topic(
+    from gem_ig.pack import next_pack_topic
+
+    topic = next_pack_topic(
+        root, topics, history, today, int(settings["lookback_days"])
+    ) or choose_topic(
         topics,
         history,
         today,
@@ -171,6 +187,10 @@ def dry_run(root: Path, day: date | None) -> dict:
         result = {"mode": "dry-run", "date": today.isoformat(), "skipped": "taze_konu_yok"}
         save_json(folder / "result.json", result)
         return result
+    from gem_ig.pack import pack_slides
+
+    if pack_slides(root, topic["id"]):
+        fmt = "carousel"
     template = reel_template(history) if fmt == "reel" else None
     theme = visual_theme(today)
     rendered = render_package(root, topic, brand, settings, fmt, template, folder, theme)
@@ -265,8 +285,12 @@ def _ensure_story(root, ledger, client, slot, day, topic, brand, settings, fmt, 
         _save_ledger(root, ledger)
         client.upload_reel_bytes(container_id, video)
     else:
-        total = 1 if fmt == "image" else 6
-        image = render_story(topic, brand, folder / "story", theme, total)
+        from gem_ig.pack import pack_story
+
+        image = pack_story(root, topic["id"])
+        if image is None:
+            total = 1 if fmt == "image" else 6
+            image = render_story(topic, brand, folder / "story", theme, total)
         public_url = client.upload_unpublished_photo(image)
         container_id = client.create_story_image(public_url)
         slot.update({"story_container_id": container_id, "story_status": "container_ready"})
@@ -410,7 +434,11 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
         except PublishError as error:
             return _record_stop(root, today, "status_uncertain", {"detail": str(error)})
         if topic is None:
-            topic = choose_topic(
+            from gem_ig.pack import next_pack_topic
+
+            topic = next_pack_topic(
+                root, topics, history, today, int(settings["lookback_days"])
+            ) or choose_topic(
                 topics,
                 history,
                 today,
@@ -497,6 +525,10 @@ def run_daily(root: Path, day: date | None, cli_publish: bool) -> dict:
             {"date": today.isoformat(), "status": "published", "media_id": media_id, "topic_id": topic["id"]},
         )
 
+    from gem_ig.pack import pack_slides
+
+    if pack_slides(root, topic["id"]):
+        fmt = "carousel"
     template = slot.get("template") or (reel_template(history) if fmt == "reel" else None)
     folder = root / "output" / "live" / today.isoformat()
     theme = visual_theme(today)

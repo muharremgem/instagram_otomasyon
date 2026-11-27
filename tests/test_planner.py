@@ -3,6 +3,7 @@ import unittest
 from datetime import date, timedelta
 from pathlib import Path
 
+from gem_ig.pack import next_pack_topic, pack_slides, pack_story
 from gem_ig.render import THEMES, visual_theme
 from gem_ig.content import (
     choose_topic,
@@ -46,6 +47,23 @@ class PlannerTests(unittest.TestCase):
         self.assertEqual(format_for(self.schedule, thursday), "carousel")
         friday = date(2026, 11, 27)
         self.assertEqual(format_for(self.schedule, friday), "carousel")
+
+    def test_campaign_keeps_day_order_and_skips_recent_topics(self):
+        today = date(2026, 11, 28)
+        first = next_pack_topic(ROOT, self.topics, [], today, 30)
+        self.assertEqual(first["id"], "ads-form-boslugu")
+        self.assertEqual(len(pack_slides(ROOT, first["id"])), 6)
+        self.assertTrue(pack_story(ROOT, first["id"]).exists())
+        history = [
+            {
+                "date": today.isoformat(),
+                "topic_id": "ads-form-boslugu",
+                "hook": first["hook"],
+                "pillar": "ads",
+            }
+        ]
+        nxt = next_pack_topic(ROOT, self.topics, history, today, 30)
+        self.assertEqual(nxt["id"], "seo-niyet")
 
     def test_topics_cover_a_month_without_repeat(self):
         self.assertGreaterEqual(len(self.topics), 31)
