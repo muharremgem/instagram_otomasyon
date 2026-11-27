@@ -29,18 +29,12 @@
       "topic_id": "geo-kaynak-cumle",
       "hook": "Sayfanızda iddia var, dayanak var mı?",
       "pillar": "geo",
-      "format": "reel",
-      "template": "kinetic",
-      "theme": "ticket",
-      "status": "published",
-      "updated_at": "2026-11-26T19:06:08.337461+00:00",
-      "container_id": "17967089634239242",
-      "remote_status": "FINISHED",
-      "media_id": "18142697089624281",
-      "story_container_id": "17967089640239242",
-      "story_status": "published",
-      "story_remote_status": "FINISHED",
-      "story_media_id": "18148574308618948"
+      "format": "carousel",
+      "template": null,
+      "status": "stopped",
+      "reason": "quota_unknown",
+      "updated_at": "2026-11-27T15:05:43.502186+00:00",
+      "detail": "Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AszluBkuBG2P2RgnrMxd5xN\"}}"
     }
   }
 }

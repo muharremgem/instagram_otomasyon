@@ -35,14 +35,17 @@ class PlannerTests(unittest.TestCase):
         self.assertEqual(set(seen), set(THEMES))
         self.assertEqual(visual_theme(start), seen[0])
 
-    def test_week_has_three_reels_three_carousels_one_image(self):
+    def test_week_is_posts_and_carousels(self):
         counts = {}
         for name, fmt in self.schedule["formats_by_weekday"].items():
             counts[fmt] = counts.get(fmt, 0) + 1
-        self.assertEqual(counts, {"reel": 3, "carousel": 3, "image": 1})
+        self.assertEqual(counts, {"carousel": 4, "image": 3})
+        self.assertNotIn("reel", counts)
         thursday = date(2026, 11, 26)
         self.assertEqual(thursday.strftime("%A"), "Thursday")
         self.assertEqual(format_for(self.schedule, thursday), "carousel")
+        friday = date(2026, 11, 27)
+        self.assertEqual(format_for(self.schedule, friday), "carousel")
 
     def test_topics_cover_a_month_without_repeat(self):
         self.assertGreaterEqual(len(self.topics), 31)
