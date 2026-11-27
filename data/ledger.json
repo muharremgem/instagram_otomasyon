@@ -31,10 +31,24 @@
       "pillar": "geo",
       "format": "carousel",
       "template": null,
-      "status": "stopped",
-      "reason": "quota_unknown",
-      "updated_at": "2026-11-27T15:05:43.502186+00:00",
-      "detail": "Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AszluBkuBG2P2RgnrMxd5xN\"}}"
+      "status": "published",
+      "updated_at": "2026-11-27T15:21:42.728939+00:00",
+      "theme": "ticket",
+      "container_id": "17967198675239242",
+      "children": [
+        "17967198426239242",
+        "17967198450239242",
+        "17967198468239242",
+        "17967198507239242",
+        "17967198537239242",
+        "17967198645239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18354269809269866",
+      "story_container_id": "17967198801239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18120537221001600"
     }
   }
 }

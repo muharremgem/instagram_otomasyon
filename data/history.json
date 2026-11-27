@@ -15,9 +15,9 @@
       "topic_id": "geo-kaynak-cumle",
       "hook": "Sayfanızda iddia var, dayanak var mı?",
       "pillar": "geo",
-      "format": "reel",
-      "template": "kinetic",
-      "media_id": "18142697089624281",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18354269809269866",
       "source": null
     }
   ]
