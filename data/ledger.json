@@ -49,6 +49,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18120537221001600"
+    },
+    "2026-11-28": {
+      "topic_id": "ads-form-boslugu",
+      "hook": "Google Ads tıklanıyor. Peki form nerede kayboluyor?",
+      "pillar": "ads",
+      "format": "carousel",
+      "template": null,
+      "theme": "atelier",
+      "status": "published",
+      "updated_at": "2026-11-28T16:20:19.460209+00:00",
+      "container_id": "17967318654239242",
+      "children": [
+        "17967318516239242",
+        "17967318534239242",
+        "17967318555239242",
+        "17967318582239242",
+        "17967318600239242",
+        "17967318636239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18104416196451713",
+      "story_container_id": "17967318708239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18133582759829579"
     }
   }
 }
