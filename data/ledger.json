@@ -74,6 +74,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18133582759829579"
+    },
+    "2026-11-29": {
+      "topic_id": "seo-niyet",
+      "hook": "Google’da üst sıradasınız. Peki sizi bulan kişi ne arıyor?",
+      "pillar": "seo",
+      "format": "carousel",
+      "template": null,
+      "theme": "midnight",
+      "status": "published",
+      "updated_at": "2026-11-29T16:28:05.399709+00:00",
+      "container_id": "17967461433239242",
+      "children": [
+        "17967461265239242",
+        "17967461295239242",
+        "17967461322239242",
+        "17967461352239242",
+        "17967461370239242",
+        "17967461388239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "17929474806437797",
+      "story_container_id": "17967461478239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18344725903259597"
     }
   }
 }
