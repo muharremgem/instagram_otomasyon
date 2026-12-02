@@ -124,6 +124,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18126598613516777"
+    },
+    "2026-12-02": {
+      "topic_id": "brand-tek-cumle",
+      "hook": "Biri sizi bir arkadaşına önerse markanızı nasıl anlatır?",
+      "pillar": "brand",
+      "format": "carousel",
+      "template": null,
+      "theme": "atelier",
+      "status": "published",
+      "updated_at": "2026-12-02T04:52:46.956272+00:00",
+      "container_id": "17967799746239242",
+      "children": [
+        "17967799614239242",
+        "17967799632239242",
+        "17967799656239242",
+        "17967799674239242",
+        "17967799695239242",
+        "17967799713239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18488479069115753",
+      "story_container_id": "17967799794239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "17976862884076524"
     }
   }
 }
