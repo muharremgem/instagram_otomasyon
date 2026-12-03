@@ -59,6 +59,16 @@
       "template": null,
       "media_id": "18488479069115753",
       "source": null
+    },
+    {
+      "date": "2026-12-03",
+      "topic_id": "web-ilk-ekran",
+      "hook": "Web sitenizi beş saniye açın. Ne iş yaptığınız anlaşılıyor mu?",
+      "pillar": "web",
+      "format": "carousel",
+      "template": null,
+      "media_id": "17969776667983307",
+      "source": null
     }
   ]
 }
