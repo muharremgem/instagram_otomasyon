@@ -69,6 +69,16 @@
       "template": null,
       "media_id": "17969776667983307",
       "source": null
+    },
+    {
+      "date": "2026-12-04",
+      "topic_id": "software-tek-is",
+      "hook": "Bir yazılım yapmadan önce ekibin en sık tekrar ettiği işi bulun.",
+      "pillar": "software",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18142112389640476",
+      "source": null
     }
   ]
 }
