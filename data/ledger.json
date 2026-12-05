@@ -199,6 +199,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "17928544029441843"
+    },
+    "2026-12-05": {
+      "topic_id": "ads-tek-sayfa",
+      "hook": "Bir reklamda beş hizmet varsa müşteri neye tıklıyor?",
+      "pillar": "ads",
+      "format": "carousel",
+      "template": null,
+      "theme": "ticket",
+      "status": "published",
+      "updated_at": "2026-12-05T16:30:14.341356+00:00",
+      "container_id": "17968196748239242",
+      "children": [
+        "17968196592239242",
+        "17968196619239242",
+        "17968196643239242",
+        "17968196664239242",
+        "17968196703239242",
+        "17968196727239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18156343360546469",
+      "story_container_id": "17968196961239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18063020399594323"
     }
   }
 }
