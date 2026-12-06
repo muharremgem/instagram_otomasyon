@@ -224,6 +224,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18063020399594323"
+    },
+    "2026-12-06": {
+      "topic_id": "seo-baslik-sozu",
+      "hook": "Google’da “fiyatlar” yazıyor. Sayfanızda fiyatla ilgili ne var?",
+      "pillar": "seo",
+      "format": "carousel",
+      "template": null,
+      "theme": "atelier",
+      "status": "published",
+      "updated_at": "2026-12-06T16:31:06.287136+00:00",
+      "container_id": "17968315488239242",
+      "children": [
+        "17968315359239242",
+        "17968315389239242",
+        "17968315413239242",
+        "17968315434239242",
+        "17968315452239242",
+        "17968315470239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "17935457115167424",
+      "story_container_id": "17968315545239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18609106270066955"
     }
   }
 }
