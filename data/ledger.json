@@ -274,6 +274,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18150066400579889"
+    },
+    "2026-12-08": {
+      "topic_id": "brand-teklif-hatti",
+      "hook": "“Reklam yönetiyoruz” diyorsunuz. Müşteri tam olarak ne alıyor?",
+      "pillar": "brand",
+      "format": "carousel",
+      "template": null,
+      "theme": "split",
+      "status": "published",
+      "updated_at": "2026-12-08T19:41:20.653464+00:00",
+      "container_id": "17968554738239242",
+      "children": [
+        "17968554558239242",
+        "17968554579239242",
+        "17968554612239242",
+        "17968554672239242",
+        "17968554699239242",
+        "17968554720239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "17984481339131258",
+      "story_container_id": "17968554789239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18111097652347550"
     }
   }
 }
