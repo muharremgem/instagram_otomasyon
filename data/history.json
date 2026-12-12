@@ -149,6 +149,16 @@
       "template": null,
       "media_id": "18131870581908768",
       "source": null
+    },
+    {
+      "date": "2026-12-13",
+      "topic_id": "seo-sehir-sayfasi",
+      "hook": "Şehir adını silince sayfanız hâlâ o şehre ait mi?",
+      "pillar": "seo",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18117655901207640",
+      "source": null
     }
   ]
 }
