@@ -349,6 +349,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18008374224002132"
+    },
+    "2026-12-12": {
+      "topic_id": "ads-hedef-daralt",
+      "hook": "Ucuz tıklama pahalı müşteriye dönüşebilir.",
+      "pillar": "ads",
+      "format": "carousel",
+      "template": null,
+      "theme": "split",
+      "status": "published",
+      "updated_at": "2026-12-12T00:44:35.087359+00:00",
+      "container_id": "17968953690239242",
+      "children": [
+        "17968953417239242",
+        "17968953522239242",
+        "17968953540239242",
+        "17968953561239242",
+        "17968953639239242",
+        "17968953663239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18131870581908768",
+      "story_container_id": "17968953759239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18665252470062996"
     }
   }
 }
