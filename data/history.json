@@ -159,6 +159,16 @@
       "template": null,
       "media_id": "18117655901207640",
       "source": null
+    },
+    {
+      "date": "2026-12-14",
+      "topic_id": "geo-soru-baslik",
+      "hook": "Tekliften önce herkes aynı soruyu soruyorsa sayfanız neden susuyor?",
+      "pillar": "geo",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18344083285278990",
+      "source": null
     }
   ]
 }
