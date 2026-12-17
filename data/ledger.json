@@ -474,6 +474,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18220996726318986"
+    },
+    "2026-12-17": {
+      "topic_id": "software-cift-yazim",
+      "hook": "Aynı sipariş CRM’de, Excel’de ve faturada yeniden mi yazılıyor?",
+      "pillar": "software",
+      "format": "carousel",
+      "template": null,
+      "theme": "ticket",
+      "status": "published",
+      "updated_at": "2026-12-17T14:32:48.291696+00:00",
+      "container_id": "17969747610239242",
+      "children": [
+        "17969747493239242",
+        "17969747511239242",
+        "17969747538239242",
+        "17969747556239242",
+        "17969747574239242",
+        "17969747592239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18114950084628248",
+      "story_container_id": "17969747697239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18137757179500403"
     }
   }
 }
