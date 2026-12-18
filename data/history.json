@@ -199,6 +199,16 @@
       "template": null,
       "media_id": "18114950084628248",
       "source": null
+    },
+    {
+      "date": "2026-12-18",
+      "topic_id": "ads-ilk-uc-saniye",
+      "hook": "İlk üç saniyeye teklifinizi mi, logonuzu mu koydunuz?",
+      "pillar": "ads",
+      "format": "carousel",
+      "template": null,
+      "media_id": "17973145194215895",
+      "source": null
     }
   ]
 }
