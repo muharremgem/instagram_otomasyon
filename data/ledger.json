@@ -524,6 +524,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18102997478408718"
+    },
+    "2026-12-19": {
+      "topic_id": "brand-musteri-dili",
+      "hook": "Müşteri “CRO lazım” diyor mu, “Siteye gelen neden aramıyor?” mu?",
+      "pillar": "brand",
+      "format": "carousel",
+      "template": null,
+      "theme": "midnight",
+      "status": "published",
+      "updated_at": "2026-12-19T13:29:47.479746+00:00",
+      "container_id": "17970002730239242",
+      "children": [
+        "17970002523239242",
+        "17970002547239242",
+        "17970002565239242",
+        "17970002589239242",
+        "17970002610239242",
+        "17970002652239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18141109969750726",
+      "story_container_id": "17970002772239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "17888332920527092"
     }
   }
 }
