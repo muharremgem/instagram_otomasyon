@@ -219,6 +219,16 @@
       "template": null,
       "media_id": "18141109969750726",
       "source": null
+    },
+    {
+      "date": "2026-12-20",
+      "topic_id": "web-gorsel-agirlik",
+      "hook": "Telefon 500 piksel gösteriyor. Tarayıcı neden 3.000 piksel indiriyor?",
+      "pillar": "web",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18667938847059651",
+      "source": null
     }
   ]
 }
