@@ -229,6 +229,16 @@
       "template": null,
       "media_id": "18667938847059651",
       "source": null
+    },
+    {
+      "date": "2026-12-22",
+      "topic_id": "software-yetki",
+      "hook": "Müşteri portalında bir kullanıcı hangi bilgileri görebiliyor?",
+      "pillar": "software",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18109988528341433",
+      "source": null
     }
   ]
 }

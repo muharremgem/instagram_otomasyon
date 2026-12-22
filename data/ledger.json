@@ -596,6 +596,31 @@
       "remote_status": "FINISHED",
       "reason": "publish_failed",
       "detail": "Meta 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Medya yayınlanmaya hazır değil. Lütfen biraz bekle\",\"error_user_title\":\"Yayınlanamıyor\",\"fbtrace_id\":\"AXasCqu4GxcHh6acPeIYlhM\"}}"
+    },
+    "2026-12-22": {
+      "topic_id": "software-yetki",
+      "hook": "Müşteri portalında bir kullanıcı hangi bilgileri görebiliyor?",
+      "pillar": "software",
+      "format": "carousel",
+      "template": null,
+      "theme": "atelier",
+      "status": "published",
+      "updated_at": "2026-12-22T15:14:25.908517+00:00",
+      "container_id": "17970437565239242",
+      "children": [
+        "17970437421239242",
+        "17970437442239242",
+        "17970437460239242",
+        "17970437478239242",
+        "17970437517239242",
+        "17970437535239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18109988528341433",
+      "story_container_id": "17970437634239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18043551134891320"
     }
   }
 }
