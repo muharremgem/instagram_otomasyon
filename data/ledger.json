@@ -621,6 +621,31 @@
       "story_status": "published",
       "story_remote_status": "FINISHED",
       "story_media_id": "18043551134891320"
+    },
+    "2026-12-23": {
+      "topic_id": "ads-piksel-olay",
+      "hook": "CRM’de 10 talep var. Meta’da 20. Hangisini raporluyorsunuz?",
+      "pillar": "ads",
+      "format": "carousel",
+      "template": null,
+      "theme": "midnight",
+      "status": "published",
+      "updated_at": "2026-12-23T15:05:29.455225+00:00",
+      "container_id": "17970581349239242",
+      "children": [
+        "17970581190239242",
+        "17970581208239242",
+        "17970581226239242",
+        "17970581283239242",
+        "17970581310239242",
+        "17970581331239242"
+      ],
+      "remote_status": "FINISHED",
+      "media_id": "18183477874449073",
+      "story_container_id": "17970581394239242",
+      "story_status": "published",
+      "story_remote_status": "FINISHED",
+      "story_media_id": "18084946127566082"
     }
   }
 }
