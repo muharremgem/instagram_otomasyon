@@ -259,6 +259,16 @@
       "template": null,
       "media_id": "18493197529114510",
       "source": null
+    },
+    {
+      "date": "2026-12-25",
+      "topic_id": "geo-yazar",
+      "hook": "Bu rehberi yazan kişi hangi deneyime dayanıyor?",
+      "pillar": "geo",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18052477019684545",
+      "source": null
     }
   ]
 }
