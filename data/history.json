@@ -319,6 +319,16 @@
       "template": null,
       "media_id": "18123237923028347",
       "source": null
+    },
+    {
+      "date": "2026-12-31",
+      "topic_id": "geo-ai-cevap",
+      "hook": "“Bu işi bölgemde kim yapıyor?” Yapay zekâ sizin hakkınızda ne söylüyor?",
+      "pillar": "geo",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18393097789233889",
+      "source": null
     }
   ]
 }
