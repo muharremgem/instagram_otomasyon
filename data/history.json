@@ -329,6 +329,16 @@
       "template": null,
       "media_id": "18393097789233889",
       "source": null
+    },
+    {
+      "date": "2027-01-01",
+      "topic_id": "web-tek-cta",
+      "hook": "Ara, WhatsApp’a yaz, form doldur. Sizce müşteri önce hangisini görmeli?",
+      "pillar": "web",
+      "format": "carousel",
+      "template": null,
+      "media_id": "18081401864596479",
+      "source": null
     }
   ]
 }
